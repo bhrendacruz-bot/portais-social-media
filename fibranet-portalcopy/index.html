@@ -1,0 +1,3164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FibraNet · Portal de Copy</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@75..100,400;75..100,500;75..100,600;75..100,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#F7F5F2; --soft:#FAFAF8; --strong:#FFFFFF;
+  --text:#141414; --muted:#6B6459; --line:rgba(20,15,10,.14);
+  --red:#E4241A; --red-soft:rgba(228,36,26,.09); --red-ink:#C21A12;
+  --safe:#1F9254; --care:#B4790C; --danger:#D64545;
+  --safe-soft:rgba(31,146,84,.12); --care-soft:rgba(180,121,12,.13); --danger-soft:rgba(214,69,69,.12);
+  --mark:#FFF0B8; --ins:#D9F5E6; --ins-ink:#0D6B43; --del:#FCE3E3; --del-ink:#9B2C2C;
+  --shadow:0 12px 32px rgba(20,15,10,.08); --r:24px;
+}
+:root[data-theme="dark"]{
+  --bg:#121212; --surface:#1E1E1E; --soft:#181818; --strong:#1A1A1A;
+  --text:#F2F2F2; --muted:rgba(242,242,242,.62); --line:rgba(255,255,255,.12);
+  --red:#FF3B57; --red-soft:rgba(255,59,87,.14); --red-ink:#FF6B80;
+  --safe:#34D399; --care:#F5B942; --danger:#FF6B6B;
+  --safe-soft:rgba(52,211,153,.14); --care-soft:rgba(245,185,66,.14); --danger-soft:rgba(255,107,107,.14);
+  --mark:rgba(245,185,66,.3); --ins:rgba(52,211,153,.2); --ins-ink:#6EE7B7; --del:rgba(255,107,107,.18); --del-ink:#FCA5A5;
+  --shadow:0 12px 32px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:500 15px/1.55 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;min-height:100vh;transition:background .25s,color .25s}
+h1,h2,h3{font-stretch:80%;font-weight:700;letter-spacing:-.02em;margin:0}
+button{font:inherit;cursor:pointer;color:inherit}
+a{color:var(--red)}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+
+/* ===== barra lateral ===== */
+.side{width:256px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--strong)}
+.brand{display:flex;align-items:center;gap:12px;padding:18px 18px 16px;border-bottom:1px solid var(--line)}
+.brand-img{display:block;height:44px;width:auto;max-width:122px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 8px;flex:none}
+.brand-img.cheio{padding:0;width:44px;object-fit:cover}
+.mtop .brand-img{height:32px;max-width:84px}
+.mtop .brand-img.cheio{width:32px}
+.brand-logo{border:1px solid var(--line);border-radius:10px;padding:6px 10px;font:800 19px/1 "IBM Plex Sans";font-stretch:90%;letter-spacing:-.03em;background:var(--strong)}
+.brand-logo span{color:var(--red)}
+.brand b{display:block;font-size:13.5px;line-height:1.2}
+.brand small{font-size:12px;color:var(--muted)}
+.side-scroll{flex:1;overflow:auto;padding:16px 10px}
+.side-lbl{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 12px;margin:4px 0 8px}
+.nav-btn{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:10px 12px;color:var(--muted);font-weight:500;font-size:14px;margin-bottom:2px}
+.nav-btn svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav-btn:hover{color:var(--text);background:var(--soft)}
+.nav-btn.active{background:var(--red-soft);color:var(--red);font-weight:600}
+.nav-btn .n{margin-left:auto;min-width:22px;text-align:center;background:var(--surface);color:var(--muted);font-size:11px;font-weight:700;border-radius:99px;padding:1px 7px}
+.nav-btn.active .n,.nav-btn .n.alerta{background:var(--red);color:#fff}
+.nav-btn .chev{margin-left:6px;font-size:13px;opacity:.5;transition:transform .2s}
+.nav-btn.open .chev{transform:rotate(90deg)}
+.sub{margin:2px 0 10px 21px;padding-left:12px;border-left:1.5px solid var(--line);display:grid;gap:1px}
+.item{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:7px 10px;font-size:13px;line-height:1.3;color:var(--muted);font-weight:500}
+.item:hover{background:var(--soft);color:var(--text)}
+.item.active{background:var(--soft);color:var(--text);font-weight:700}
+.item .it-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;border:1.5px solid var(--muted);opacity:.6}
+.dot.s-aprovado{background:var(--safe);border-color:var(--safe);opacity:1}
+.dot.s-ajustes{background:var(--care);border-color:var(--care);opacity:1}
+.dot.s-naoaprova{background:var(--danger);border-color:var(--danger);opacity:1}
+.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.pcard{display:flex;flex-direction:column;gap:8px;text-align:left;padding:20px 22px;border-radius:20px;cursor:pointer;transition:transform .15s,border-color .15s}
+.pcard:hover{transform:translateY(-2px);border-color:var(--text)}
+.pcard .num{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.pcard h3{font-size:22px;line-height:1.1}
+.pcard .trecho{font-size:13.5px;color:var(--muted);font-weight:400;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:40px}
+.pcard .rod{display:flex;align-items:center;justify-content:space-between;margin-top:6px;padding-top:12px;border-top:1px solid var(--line)}
+.pcard .abrir{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.voltar{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;margin-bottom:14px;font-size:13px;font-weight:600;color:var(--muted)}
+.voltar:hover{color:var(--red)}
+.tag-r{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);border:1px dashed var(--muted);border-radius:6px;padding:0 5px;margin-left:5px;vertical-align:1px}
+.side-foot{border-top:1px solid var(--line);padding:12px 18px 14px;display:grid;gap:10px}
+.side-adm{display:grid;gap:6px;padding:12px 10px 4px;margin-top:16px;border-top:1px dashed var(--line)}
+.adm-pill{justify-self:start;background:var(--text);color:var(--bg);font-size:10.5px;font-weight:700;letter-spacing:.08em;border-radius:99px;padding:3px 10px;margin:0 2px 4px}
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;border:1px solid var(--line);background:var(--soft);border-radius:16px;padding:10px 14px;margin:0 0 20px}
+.fbar.on{border-color:var(--red);background:var(--red-soft)}
+.fbar-t{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.fbar-t svg{width:17px;height:17px;stroke:var(--red);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fbar select,.fbar input{width:auto;padding:7px 10px;font-size:13px;border-radius:10px;background:var(--strong)}
+.fbar label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);font-weight:600}
+.fbar-n{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:600}
+.data-tag{font-size:12px;color:var(--muted);font-weight:500}
+.theme{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700}
+.switch{width:46px;height:24px;border-radius:99px;border:1px solid var(--line);background:var(--surface);position:relative;padding:0}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--red);transition:.2s}
+:root[data-theme="dark"] .switch::after{left:25px}
+.v4{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);letter-spacing:.04em}
+.v4 i{display:grid;place-items:center;width:18px;height:18px;border-radius:4px;background:var(--red);color:#fff;font:800 9px/1 "IBM Plex Sans";font-style:normal}
+
+/* topo no celular */
+.mtop{display:none}
+
+/* ===== área principal ===== */
+main{flex:1;min-width:0;padding:40px 48px 140px}
+.wrap{max-width:1120px;margin:0 auto}
+.card{background:var(--strong);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;padding:11px 20px;font-weight:700;font-size:13.5px;border:1.5px solid transparent;transition:.15s;background:none}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{filter:brightness(.93)}
+.btn.dark{background:var(--text);color:var(--bg)}
+.btn.line{border-color:var(--line);color:var(--text);background:var(--strong)}
+.btn.line:hover{border-color:var(--text)}
+.btn.sm{padding:7px 14px;font-size:12.5px}
+.btn.ghost{color:var(--muted)}
+.btn.ghost:hover{color:var(--text)}
+
+/* home */
+.hero{padding:40px 36px 34px}
+.hero h1{font-size:clamp(30px,4.4vw,44px);line-height:1.02;margin:12px 0 14px}
+.hero p{color:var(--muted);max-width:660px;margin:0 0 22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.step{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--soft);font-size:13px;line-height:1.5;color:var(--muted)}
+.step b{display:block;color:var(--text);font-size:13.5px;margin-bottom:2px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.stat{border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:var(--strong)}
+.stat b{display:block;font-size:30px;font-stretch:80%;line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted)}
+.stat.s-aprovado b{color:var(--safe)} .stat.s-ajustes b{color:var(--care)} .stat.s-naoaprova b{color:var(--danger)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.gcard{display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;cursor:pointer;transition:transform .15s}
+.gcard:hover{transform:translateY(-3px)}
+.ill{aspect-ratio:16/9;background:var(--soft);display:grid;place-items:center;border-bottom:1px solid var(--line)}
+.ill svg{width:46%;height:auto}
+.gbody{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gbody h3{font-size:19px}
+.gbody p{margin:0;font-size:13.5px;color:var(--muted)}
+.gstat{margin-top:auto;padding-top:10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.gstat.ok{color:var(--safe)}
+.sec-h2{font-size:22px;margin:34px 0 14px}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:30px;text-align:center;color:var(--muted)}
+.adm-note{border:1px dashed var(--line);background:var(--soft);border-radius:16px;padding:12px 16px;margin-bottom:18px;font-size:13.5px;color:var(--muted)}
+.adm-note b{color:var(--text)}
+
+/* peça */
+.pc-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.pc-h1{font-size:clamp(28px,3.6vw,38px);line-height:1.05;margin:10px 0 14px}
+.pc-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.pill{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:6px 12px;border:1.5px solid var(--line);color:var(--muted)}
+.pill.s-aprovado{background:var(--safe-soft);border-color:var(--safe);color:var(--safe)}
+.pill.s-ajustes{background:var(--care-soft);border-color:var(--care);color:var(--care)}
+.pill.s-naoaprova{background:var(--danger-soft);border-color:var(--danger);color:var(--danger)}
+.vers{display:inline-flex;border:1.5px solid var(--line);border-radius:99px;padding:3px}
+.vers button{border:0;background:none;border-radius:99px;padding:5px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
+.vers button.on{background:var(--text);color:var(--bg)}
+.tgl{display:inline-flex;align-items:center;gap:7px;font-size:13px;cursor:pointer;user-select:none}
+.tgl input{accent-color:var(--red);width:16px;height:16px;margin:0}
+.ctx{margin-bottom:18px;border-radius:20px}
+.ctx summary{padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--muted)}
+.ctx-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 24px;padding:0 20px 18px}
+.ctx-g div{font-size:14px}
+.ctx-g span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
+.vnote{border-left:3px solid var(--red);background:var(--red-soft);border-radius:0 14px 14px 0;padding:11px 16px;font-size:14px;margin-bottom:16px}
+.old-note{border-left:3px solid var(--care);background:var(--care-soft);border-radius:0 14px 14px 0;padding:11px 16px;font-size:14px;margin-bottom:16px}
+.pc-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;align-items:start}
+.doc{padding:8px 34px 24px}
+.sec{padding:20px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:0}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.sec-n{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.cnt{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cnt.over{color:var(--danger);font-weight:700}
+.cnt.dica{color:var(--care);font-weight:600}
+.txt{font-size:17px;line-height:1.7;white-space:pre-wrap;word-wrap:break-word;font-weight:400}
+.txt mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px;cursor:help}
+.txt ins{background:var(--ins);color:var(--ins-ink);text-decoration:none;border-radius:3px}
+.txt del{background:var(--del);color:var(--del-ink);border-radius:3px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ab-h{font-size:13px;color:var(--muted);margin:-2px 0 10px}
+.opt{border:1.5px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.opt.on{border-color:var(--safe);background:var(--safe-soft)}
+.opt-l{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.opt .txt{font-size:16px;flex:1}
+.opt .btn{align-self:flex-start}
+
+.pc-side{display:grid;gap:16px;position:sticky;top:24px}
+.panel{padding:16px 18px;border-radius:20px}
+.panel-t{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:flex;justify-content:space-between}
+.cm-q{background:var(--mark);border-left:3px solid var(--care);border-radius:6px;padding:6px 10px;font-size:13px;margin-bottom:8px;display:flex;gap:8px}
+.cm-q span{flex:1;font-style:italic}
+.cm-q button{background:none;border:0;color:var(--muted);padding:0 2px}
+textarea,input,select{font:inherit;font-weight:400;color:var(--text);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;width:100%;background:var(--bg)}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--red)}
+textarea{resize:vertical;min-height:80px}
+.cm-row{display:flex;gap:8px;margin-top:8px}
+.hint{font-size:12px;color:var(--muted);margin-top:8px}
+.cms{display:grid;gap:10px;margin-top:14px;max-height:440px;overflow:auto}
+.cm{border-top:1px solid var(--line);padding-top:10px;font-size:14px;font-weight:400}
+.cm-a{font-size:12px;color:var(--muted);margin-bottom:3px;font-weight:500}
+.cm-a b{color:var(--text)}
+.cm-old{opacity:.55}
+.cm-st{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:99px;padding:1px 7px;margin-left:4px}
+.cm-st.s-ajustes{background:var(--care-soft);color:var(--care)}
+.cm-st.s-naoaprova{background:var(--danger-soft);color:var(--danger)}
+
+/* prévias (simulam as plataformas, por isso cores fixas) */
+.pv-meta{border:1px solid #DADDE1;border-radius:12px;overflow:hidden;font:13px/1.4 system-ui,Arial,sans-serif;background:#fff;color:#050505}
+.pv-h{display:flex;gap:8px;align-items:center;padding:10px}
+.pv-av{width:32px;height:32px;border-radius:50%;background:#141414;color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+.pv-h b{display:block;font-size:13px}
+.pv-h small{color:#65676B;font-size:11px}
+.pv-txt{padding:0 10px 10px;white-space:pre-wrap}
+.pv-img{aspect-ratio:4/5;background:linear-gradient(135deg,#F2F2F2,#E5E5E5);display:grid;place-items:center;color:#777;font-size:12px}
+.pv-img.pv-arte{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.pv-arte{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;text-align:center}
+.pv-arte .a-h{font:700 18px/1.15 "IBM Plex Sans",sans-serif;font-stretch:85%}
+.pv-arte .a-s{font-size:12px;opacity:.92;max-width:90%}
+.pv-arte .a-selo{background:rgba(255,255,255,.95);color:#141414;text-shadow:none;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:700}
+.pv-arte .a-cta{border:1.5px solid #fff;border-radius:8px;padding:5px 12px;font-size:12px;font-weight:600}
+.pv-foot{display:flex;align-items:center;gap:8px;background:#F0F2F5;padding:9px 10px}
+.pv-foot div{flex:1;min-width:0}
+.pv-foot small{display:block;color:#65676B;font-size:11px;text-transform:uppercase}
+.pv-foot b{display:block;font-size:14px}
+.pv-foot span{color:#65676B;font-size:12px}
+.pv-cta{background:#E4E6EB;border-radius:6px;padding:7px 10px;font-weight:600;font-size:13px;white-space:nowrap}
+.pv-g{font:14px/1.45 Arial,sans-serif;background:#fff;color:#202124;border-radius:12px;padding:12px}
+.pv-g .u{color:#4D5156;font-size:12px;margin-bottom:2px}
+.pv-g .h{color:#1A0DAB;font-size:18px;line-height:1.3;margin-bottom:3px}
+.pv-g .d{color:#4D5156}
+.pv-wa{background:#E7DED5;border-radius:12px;padding:14px}
+.pv-wa div{background:#fff;color:#111;border-radius:0 8px 8px 8px;padding:8px 10px;font:14px/1.45 system-ui,sans-serif;white-space:pre-wrap;max-width:92%}
+.pv-wa small{display:block;text-align:right;color:#8696A0;font-size:11px;margin-top:2px}
+.pv-em{border:1px solid #DADDE1;border-radius:12px;padding:12px;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#202124}
+.pv-em b{display:block}
+.pv-em .p{color:#5F6368;font-size:13px}
+.pv-cap{font-size:12px;color:var(--muted);margin-top:8px}
+
+/* ===== barra de parecer ===== */
+.decide{position:fixed;left:256px;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 32px}
+.decide-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.decide-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.decide .sp{flex:1}
+.nav-r{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--strong);font-size:20px;display:grid;place-items:center;flex:none}
+.nav-r:disabled{opacity:.35;cursor:default}
+.pos{font-size:12.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+.st-btn{display:inline-flex;align-items:center;gap:7px;padding:12px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--strong);font-weight:700;font-size:13.5px;transition:.15s;white-space:nowrap}
+.st-btn i{font-style:normal;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:12px;border:1.5px solid currentColor}
+.st-btn[data-s="aprovado"]{color:var(--safe)}
+.st-btn[data-s="ajustes"]{color:var(--care)}
+.st-btn[data-s="naoaprova"]{color:var(--danger)}
+.st-btn:hover{border-color:currentColor}
+.st-btn.on[data-s="aprovado"]{background:var(--safe);border-color:var(--safe);color:#fff}
+.st-btn.on[data-s="ajustes"]{background:var(--care);border-color:var(--care);color:#fff}
+.st-btn.on[data-s="naoaprova"]{background:var(--danger);border-color:var(--danger);color:#fff}
+
+.sel-btn{position:fixed;z-index:50;background:var(--red);color:#fff;border:0;border-radius:99px;padding:9px 16px;font-size:13px;font-weight:700;box-shadow:0 8px 24px rgba(228,36,26,.35)}
+
+/* ajustes */
+.aj{padding:18px 22px;margin-bottom:14px;border-radius:20px}
+.aj h3{font-size:20px;margin:6px 0 6px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(10,10,10,.55);display:flex;justify-content:center;align-items:flex-start;padding:30px 16px;overflow:auto}
+.modal[hidden]{display:none}
+.mbox{background:var(--strong);border-radius:24px;width:100%;max-width:820px;padding:26px 28px}
+.mbox h2{font-size:26px;margin:4px 0 16px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg .full{grid-column:1/-1}
+label.f{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.ed-sec{border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;background:var(--soft)}
+.ed-row{display:grid;grid-template-columns:1fr 170px 90px auto;gap:8px;align-items:end;margin-bottom:8px}
+.m-act{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:20px}
+.ed-h{font-size:18px;margin:22px 0 4px}
+
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:70;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%)}
+.loading{padding:80px;text-align:center;color:var(--muted)}
+
+@media (max-width:1180px){ .pc-grid{grid-template-columns:1fr} .pc-side{position:static} main{padding:32px 28px 150px} }
+@media (max-width:900px){
+  body{flex-direction:column}
+  .mtop{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:30;padding:10px 16px;background:var(--strong);border-bottom:1px solid var(--line)}
+  .mtop .brand-logo{font-size:16px;padding:5px 8px}
+  .mtop b{font-size:13px;flex:1}
+  .menu-btn{border:1.5px solid var(--line);background:var(--strong);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700}
+  .side{position:fixed;left:0;top:0;bottom:0;z-index:45;height:auto;transform:translateX(-100%);visibility:hidden;transition:.25s;max-width:85vw}
+  body.side-open .side{transform:none;visibility:visible;box-shadow:0 0 50px rgba(0,0,0,.25)}
+  body.side-open::after{content:"";position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:44}
+  main{padding:20px 16px 190px}
+  .hero{padding:26px 20px}
+  .steps,.stats{grid-template-columns:1fr 1fr}
+  .doc{padding:4px 18px 18px}
+  .ab,.fg,.ed-row{grid-template-columns:1fr}
+  .txt{font-size:16px}
+  .decide{left:0;padding:10px 12px}
+  .decide-in{flex-wrap:wrap;gap:8px}
+  .decide-lbl,.decide .sp{display:none}
+  .st-btn{flex:1 1 30%;justify-content:center;padding:11px 6px;font-size:12.5px}
+  .st-btn i{display:none}
+  .nav-r{width:36px;height:36px}
+  .pos{flex:1;text-align:center}
+  .nav-wrap{order:-1;display:flex!important;align-items:center;width:100%;gap:8px}
+}
+@media print{
+  .side,.mtop,.decide,.no-print,.sel-btn{display:none!important}
+  body{display:block;background:#fff;color:#000} main{padding:0}
+  .card{box-shadow:none}
+  .aj{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="mtop">
+  <button class="menu-btn" onclick="document.body.classList.toggle('side-open')">☰ Menu</button>
+  <img class="brand-img" src="logo.png" alt="FibraNet"><b>Portal de Copy</b>
+</div>
+<aside class="side" id="side">
+  <div class="brand"><img class="brand-img" src="logo.png" alt="FibraNet"><div><b>FibraNet</b><small>Portal de Copy</small></div></div>
+  <div class="side-scroll" id="sideNav"></div>
+  <div class="side-foot">
+    <div class="theme">Tema escuro <button class="switch" onclick="trocaTema()" aria-label="Alternar tema escuro"></button></div>
+    <div class="v4"><i>V4</i>V4 Company</div>
+  </div>
+</aside>
+<main><div class="wrap" id="main"><div class="loading">Carregando as copies…</div></div></main>
+<div id="decide" class="decide" hidden></div>
+<button id="selBtn" class="sel-btn" hidden>💬 Comentar este trecho</button>
+<div id="modal" class="modal" hidden></div>
+<div id="toast"></div>
+
+<script>
+/* ============================================================
+   Portal de aprovação de COPY · FibraNet
+   - Peças-base ficam em PECAS_BASE. Peças criadas/editadas pelo link V4
+     ficam no Supabase (post_fields, campo "peca") e têm prioridade.
+   - Status (post_status): '' aguardando · aprovado · ajustes · naoaprova
+     (mesmas chaves do portal de social media e da Central).
+   - Comentários: post_comments · Escolhas A/B: post_fields "escolhas".
+   - Peças com rascunho: true só aparecem no link V4 (?adm=TOKEN).
+   ============================================================ */
+const SLUG = 'fibranet-copy';
+const PORTAL_ADM_TOKEN = 'e85d0b4a';
+const SUPABASE_URL = 'https://srbhcspdixyxbffwrngo.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_0PgHqyX6Ifi7UChTGaJmKQ_nLFLCfNH';
+const SB_H = { apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json' };
+
+const TIPOS = {
+  meta:     { nome: 'Feed e anúncio', grupo: 'Feed e anúncios',  desc: 'Texto da arte e legenda dos posts e anúncios no Instagram e Facebook.' },
+  stories:  { nome: 'Stories',        grupo: 'Stories',          desc: 'Sequência de telas dos stories, com o texto de cada uma.' },
+  motion:   { nome: 'Vídeo curto',    grupo: 'Vídeos curtos',    desc: 'Roteiro cena a cena, com fala e texto que aparece na tela.' },
+  google:   { nome: 'Anúncio Google', grupo: 'Google Demand Gen', desc: 'Títulos e descrições dos anúncios no Google.' },
+  email:    { nome: 'E-mail',         grupo: 'E-mails',          desc: 'Assunto, pré-cabeçalho e banner dos e-mails para a base.' },
+  whatsapp: { nome: 'WhatsApp',       grupo: 'WhatsApp',         desc: 'Disparos para a base e mensagens prontas para o comercial.' },
+  offline:  { nome: 'Cartaz',         grupo: 'Cartaz de loja',   desc: 'Peças impressas para as lojas.' },
+  lp:       { nome: 'Página',         grupo: 'Páginas do site',  desc: 'Textos das páginas do site, bloco por bloco.' },
+  roteiro:  { nome: 'Roteiro de captação', grupo: 'Roteiros de captação', desc: 'Perguntas para gravar com cliente real.' },
+  outro:    { nome: 'Regras',         grupo: 'Regras e pendências', desc: 'Condições, rodapé legal e pontos que a FibraNet precisa confirmar antes de ir para o Design.' }
+};
+const ILUS = {
+  meta: '<svg viewBox="0 0 160 120" fill="none"><rect x="44" y="6" width="72" height="108" rx="10" stroke="var(--red)" stroke-width="5"/><rect x="54" y="18" width="52" height="52" rx="6" fill="var(--red)" opacity=".85"/><rect x="62" y="34" width="36" height="6" rx="3" fill="#fff"/><rect x="68" y="46" width="24" height="10" rx="5" fill="#fff" opacity=".9"/><rect x="54" y="80" width="52" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="54" y="92" width="34" height="6" rx="3" fill="var(--red)" opacity=".35"/></svg>',
+  motion: '<svg viewBox="0 0 160 120" fill="none"><rect x="52" y="4" width="56" height="112" rx="10" stroke="var(--red)" stroke-width="5"/><circle cx="80" cy="54" r="18" fill="var(--red)"/><path d="M75 45 L90 54 L75 63 Z" fill="#fff"/><rect x="62" y="86" width="36" height="6" rx="3" fill="var(--red)" opacity=".4"/><rect x="62" y="98" width="20" height="6" rx="3" fill="var(--red)" opacity=".85"/><rect x="18" y="40" width="22" height="6" rx="3" fill="var(--red)" opacity=".3"/><rect x="120" y="70" width="22" height="6" rx="3" fill="var(--red)" opacity=".3"/></svg>',
+  google: '<svg viewBox="0 0 160 120" fill="none"><rect x="14" y="20" width="132" height="26" rx="13" stroke="var(--red)" stroke-width="5"/><circle cx="32" cy="33" r="6" stroke="var(--red)" stroke-width="4"/><rect x="14" y="60" width="90" height="8" rx="4" fill="var(--red)"/><rect x="14" y="76" width="132" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="14" y="88" width="110" height="6" rx="3" fill="var(--red)" opacity=".35"/></svg>',
+  lp: '<svg viewBox="0 0 160 120" fill="none"><rect x="14" y="10" width="132" height="100" rx="10" stroke="var(--red)" stroke-width="5"/><path d="M14 28 H146" stroke="var(--red)" stroke-width="5"/><rect x="28" y="42" width="70" height="9" rx="4" fill="var(--red)"/><rect x="28" y="58" width="56" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="28" y="76" width="40" height="14" rx="7" fill="var(--red)" opacity=".85"/><rect x="106" y="40" width="28" height="52" rx="6" fill="var(--red)" opacity=".2"/></svg>',
+  email: '<svg viewBox="0 0 160 120" fill="none"><rect x="24" y="22" width="112" height="76" rx="10" stroke="var(--red)" stroke-width="5"/><path d="M28 28 L80 66 L132 28" stroke="var(--red)" stroke-width="5" stroke-linejoin="round"/></svg>',
+  whatsapp: '<svg viewBox="0 0 160 120" fill="none"><rect x="16" y="14" width="88" height="40" rx="14" fill="var(--red)" opacity=".25"/><rect x="56" y="62" width="88" height="40" rx="14" fill="var(--red)"/><rect x="70" y="76" width="56" height="6" rx="3" fill="#fff"/><rect x="30" y="28" width="56" height="6" rx="3" fill="var(--red)"/></svg>',
+  roteiro: '<svg viewBox="0 0 160 120" fill="none"><rect x="36" y="8" width="88" height="104" rx="10" stroke="var(--red)" stroke-width="5"/><rect x="48" y="24" width="50" height="8" rx="4" fill="var(--red)"/><rect x="48" y="42" width="64" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="48" y="54" width="56" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="48" y="72" width="64" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="48" y="84" width="40" height="6" rx="3" fill="var(--red)" opacity=".35"/></svg>'
+};
+ILUS.outro = ILUS.roteiro; ILUS.stories = ILUS.motion; ILUS.offline = ILUS.lp;
+const CHAVES = { '': '—', arteTitulo: 'Headline da arte', arteSub: 'Sub da arte', arteSelo: 'Selo da arte', arteCta: 'Botão da arte', principal: 'Legenda / texto principal (Meta)', titulo: 'Título', descricao: 'Descrição', cta: 'Botão (CTA)', assunto: 'Assunto (e-mail)', preheader: 'Pré-cabeçalho', mensagem: 'Mensagem (WhatsApp)' };
+const MODELOS = {
+  meta: [ { nome: 'Headline (na arte)', chave: 'arteTitulo' }, { nome: 'Sub (na arte)', chave: 'arteSub' }, { nome: 'Selo (na arte)', chave: 'arteSelo' }, { nome: 'Botão (na arte)', chave: 'arteCta' }, { nome: 'Legenda', chave: 'principal', limite: 125, dica: true }, { nome: 'Direcionamento visual' } ],
+  motion: [ { nome: 'Referência' }, { nome: '0 a 2s' }, { nome: '2 a 6s' }, { nome: '6 a 9s' }, { nome: '9 a 12s' } ],
+  google: [ { nome: 'Título 1', chave: 'titulo', limite: 30 }, { nome: 'Título 2', chave: 'titulo', limite: 30 }, { nome: 'Título 3', chave: 'titulo', limite: 30 }, { nome: 'Descrição 1', chave: 'descricao', limite: 90 }, { nome: 'Descrição 2', chave: 'descricao', limite: 90 } ],
+  lp: [ { nome: 'Título (H1)' }, { nome: 'Subtítulo' }, { nome: 'Botão' }, { nome: 'Seção 2' } ],
+  email: [ { nome: 'Assunto', chave: 'assunto', limite: 50, dica: true }, { nome: 'Pré-cabeçalho', chave: 'preheader', limite: 90, dica: true }, { nome: 'Corpo do e-mail' } ],
+  whatsapp: [ { nome: 'Mensagem', chave: 'mensagem' } ],
+  roteiro: [ { nome: 'Gancho (0–3s)' }, { nome: 'Desenvolvimento' }, { nome: 'Chamada final (CTA)' }, { nome: 'Notas de gravação' } ],
+  stories: [ { nome: 'Tela 1' }, { nome: 'Tela 2' }, { nome: 'Tela 3' }, { nome: 'Botão / link' } ],
+  offline: [ { nome: 'Título' }, { nome: 'Destaque' }, { nome: 'Apoio' }, { nome: 'Rodapé' } ],
+  outro: [ { nome: 'Texto' } ]
+};
+
+/* ---------- Peças-base ---------- */
+const PECAS_BASE = [
+ {
+  "id": "l1-meta-a",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Meta A Será que chega na minha rua?",
+  "contexto": {
+   "objetivo": "Tirar o lead do \"some na hora do endereço\": toda copy manda consultar o CEP no WhatsApp, sem prometer que \"tem na sua rua\".",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp · estático ou carrossel",
+   "observacao": "Sem preços, velocidades ou nomes de planos neste lote (tabela ainda não confirmada). Sem instalação grátis e sem Black."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Mora na Zona Norte e tá cansado de internet que cai bem na hora que você mais precisa?\nA FibraNet é provedor daqui da região, com rede e suporte aqui do lado.\nAntes de qualquer coisa, a gente checa se a fibra chega no seu endereço. Manda seu CEP no WhatsApp e descubra em poucos minutos."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Tem FibraNet na sua rua? Descubra agora"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulta grátis pelo WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l1-meta-b",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Meta B Brasilândia",
+  "contexto": {
+   "objetivo": "Tirar o lead do \"some na hora do endereço\": toda copy manda consultar o CEP no WhatsApp, sem prometer que \"tem na sua rua\".",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp · estático ou carrossel",
+   "observacao": "Sem preços, velocidades ou nomes de planos neste lote (tabela ainda não confirmada). Sem instalação grátis e sem Black."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Brasilândia, essa é pra você.\nInternet de fibra óptica de quem conhece o bairro de verdade. Nada de central lá do outro lado do país: aqui o suporte é local.\nChama no WhatsApp, manda seu CEP e em poucos minutos a gente te diz se atende o seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Fibra óptica na Brasilândia"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulte seu endereço no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l1-meta-c",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Meta C Freguesia do Ó",
+  "contexto": {
+   "objetivo": "Tirar o lead do \"some na hora do endereço\": toda copy manda consultar o CEP no WhatsApp, sem prometer que \"tem na sua rua\".",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp · estático ou carrossel",
+   "observacao": "Sem preços, velocidades ou nomes de planos neste lote (tabela ainda não confirmada). Sem instalação grátis e sem Black."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Freguesia do Ó, sua internet anda te deixando na mão?\nA FibraNet é da Zona Norte, com rede e equipe aqui na região.\nManda seu CEP no WhatsApp: em poucos minutos você sabe se a fibra chega até você."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Fibra óptica na Freguesia do Ó"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulta rápida pelo WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l1-meta-d",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Meta D Internet que trava",
+  "contexto": {
+   "objetivo": "Tirar o lead do \"some na hora do endereço\": toda copy manda consultar o CEP no WhatsApp, sem prometer que \"tem na sua rua\".",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp · estático ou carrossel",
+   "observacao": "Sem preços, velocidades ou nomes de planos neste lote (tabela ainda não confirmada). Sem instalação grátis e sem Black."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Reunião travando. Filme carregando. Todo mundo em casa brigando pelo Wi-Fi.\nIsso não é azar: é internet que não dá conta.\nA FibraNet leva fibra óptica pra Zona Norte de São Paulo, com suporte local que resolve.\nManda seu CEP no WhatsApp e veja se a gente atende sua rua."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Chega de internet que trava"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Fibra óptica na Zona Norte de SP"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l1-meta-e",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Meta E Suporte local",
+  "contexto": {
+   "objetivo": "Tirar o lead do \"some na hora do endereço\": toda copy manda consultar o CEP no WhatsApp, sem prometer que \"tem na sua rua\".",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp · estático ou carrossel",
+   "observacao": "Sem preços, velocidades ou nomes de planos neste lote (tabela ainda não confirmada). Sem instalação grátis e sem Black."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Sabe aquele atendimento que te deixa 40 minutos na espera pra ouvir \"reinicia o modem\"?\nNa FibraNet o suporte é daqui da Zona Norte. Gente da região, que conhece a rede e resolve.\nQuer saber se atendemos seu endereço? Chama no WhatsApp e manda o CEP."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Internet com suporte de verdade"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Provedor local da Zona Norte"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l1-meta-24h",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Variante opcional Instalação rápida",
+  "contexto": {
+   "objetivo": "Tirar o lead do \"some na hora do endereço\": toda copy manda consultar o CEP no WhatsApp, sem prometer que \"tem na sua rua\".",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp · estático ou carrossel",
+   "observacao": "Só com validação da FibraNet: o prazo de 24 h ainda não foi aprovado e depende de capacidade (sábado com equipe reduzida; perto da sexta pode levar até 48 h). Aprovar ou descartar."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Deu certo no seu endereço? Aí é rápido: a instalação costuma acontecer em até 24 horas em dias úteis.\nFibraNet, fibra óptica feita na Zona Norte de São Paulo.\nManda seu CEP no WhatsApp e comece hoje."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Consultou, aprovou, instalou"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Instalação rápida em dias úteis"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l1-google",
+  "tipo": "google",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Anúncios gerais · Google Search cobertura e bairros",
+  "contexto": {
+   "objetivo": "Aparecer para quem busca cobertura de internet fibra nos bairros da Zona Norte.",
+   "publico": "Quem busca internet fibra na Zona Norte de SP",
+   "canal": "Google Search · anúncio responsivo · grupo Cobertura / bairros. Título até 30 caracteres, descrição até 90.",
+   "observacao": "A descrição 4 só pode rodar se o atendimento apresentar mensalidade, taxa de instalação e fidelidade antes da ficha."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Título 1",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Internet Fibra na Zona Norte"
+     },
+     {
+      "nome": "Título 2",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "FibraNet: Provedor Local"
+     },
+     {
+      "nome": "Título 3",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Consulte Seu Endereço Agora"
+     },
+     {
+      "nome": "Título 4",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Fibra Óptica na Brasilândia"
+     },
+     {
+      "nome": "Título 5",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Fibra na Freguesia do Ó"
+     },
+     {
+      "nome": "Título 6",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Suporte Local que Resolve"
+     },
+     {
+      "nome": "Título 7",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Tem Fibra na Sua Rua?"
+     },
+     {
+      "nome": "Título 8",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Fale com a Gente no WhatsApp"
+     },
+     {
+      "nome": "Título 9",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Provedor de Internet Fibra"
+     },
+     {
+      "nome": "Título 10",
+      "chave": "titulo",
+      "limite": 30,
+      "texto": "Internet Estável Pra Casa"
+     },
+     {
+      "nome": "Descrição 1",
+      "chave": "descricao",
+      "limite": 90,
+      "texto": "Provedor da Zona Norte de SP, com rede e suporte locais. Consulte seu endereço agora."
+     },
+     {
+      "nome": "Descrição 2",
+      "chave": "descricao",
+      "limite": 90,
+      "texto": "Manda seu CEP no WhatsApp e descubra em poucos minutos se a fibra chega até você."
+     },
+     {
+      "nome": "Descrição 3",
+      "chave": "descricao",
+      "limite": 90,
+      "texto": "Internet de fibra óptica pra casa e pra trabalhar, com atendimento aqui da região."
+     },
+     {
+      "nome": "Descrição 4",
+      "chave": "descricao",
+      "limite": 90,
+      "texto": "Planos, valores e condições explicados antes de você fechar. Sem surpresa."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l2-regras",
+  "tipo": "outro",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Padrões e pendências",
+  "contexto": {
+   "objetivo": "Desdobrar o criativo campeão \"Três planos\" (preço na tela, três planos lado a lado, nome do bairro) em 4 famílias, mudando uma variável por família.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · campanha de conversa no WhatsApp",
+   "observacao": "Só a família Bairro sai publicável assim que a tabela de preços for confirmada. 1 Giga, Combo e Black dependem de definição comercial."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Mensagem pré-preenchida no WhatsApp (por família)",
+      "texto": "1 Giga: Oi! Vi o anúncio do 1 Giga e quero saber se chega no meu endereço.\nCombo: Oi! Vi o anúncio do combo e quero saber se chega no meu endereço.\nBlack: Oi! Vi a oferta Black e quero saber se chega no meu endereço.\nBairro: Oi! Moro na {BAIRRO} e quero saber se a FibraNet chega no meu endereço."
+     },
+     {
+      "nome": "Rodapé legal (todas as famílias)",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica no endereço. Taxa de instalação, fidelidade e condições no WhatsApp.\nAjustar quando a FibraNet enviar o rodapé padrão oficial."
+     },
+     {
+      "nome": "Fica de fora nesta etapa",
+      "texto": "\"instalação grátis\", \"instala em 24 h\", \"tem na sua rua\", \"a mais rápida\", \"a melhor da Zona Norte\" e qualquer número de desempenho de campanha."
+     },
+     {
+      "nome": "Cadência sugerida (material novo a cada 15 dias)",
+      "texto": "Onda 1, assim que a tabela for confirmada: Bairro (Brasilândia e Freguesia do Ó) estático + 1 Giga (ou 900 MEGA no topo) estático.\nOnda 2, +15 dias: Black estático + vídeo de 15s; Bairro em vídeo de 15s.\nOnda 3, +15 dias: Combo estático (depende da liberação comercial).\nA Black tem prazo natural (novembro): se a oferta fechar antes, a onda 2 vira prioridade."
+     },
+     {
+      "nome": "Pontos para a FibraNet confirmar",
+      "texto": "☐ Tabela oficial de planos e preços (o site traz 200/400/700/900 Mbps de R$ 79,90 a R$ 159,90; outra fonte fala em 300/500/700 Mega e 1 Giga) e quais três planos vão na tela.\n☐ 1 Giga: existe? Qual o preço? Se não existir, usamos 900 MEGA no topo.\n☐ Combo: liberado para venda? Composição (TV ou chip) e preço.\n☐ Black: oferta, regra e data final.\n☐ Lista de bairros atendidos e grafia (a cobertura é por mapa, não por bairro inteiro).\n☐ Rodapé legal padrão da FibraNet.\n☐ Escolha dos três planos: 400/700/900 deixa o de entrada (200 Mbps, R$ 79,90) de fora para puxar ticket perto dos R$ 100. Para ancorar pelo preço mais baixo, trocar para 200/400/700."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l2-bairro",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Família Bairro estático",
+  "contexto": {
+   "objetivo": "Repetir o campeão \"Três planos\" trocando só o bairro. Um criativo por bairro da lista validada (hoje: Brasilândia e Freguesia do Ó).",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · estático 1:1 e 4:5",
+   "observacao": "Preços candidatos do site (29/10), a validar com a FibraNet: 400 MEGA R$ 99,90 · 700 MEGA R$ 129,90 · 900 MEGA R$ 159,90. {BAIRRO} = nome do bairro como o morador fala."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "{BAIRRO}, ZONA NORTE"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Fibra na {BAIRRO}? Olha o preço."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "Card A: 400 MEGA · R$ 99,90/mês · Wi-Fi Premium 5G\nCard B (destaque): 700 MEGA · R$ 129,90/mês · Wi-Fi Premium 5G\nCard C: 900 MEGA · R$ 159,90/mês · Wi-Fi Premium 5G"
+     },
+     {
+      "nome": "Faixa abaixo dos cards",
+      "texto": "100% fibra óptica • Sem franquia"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Manda seu CEP no WhatsApp"
+     },
+     {
+      "nome": "Rodapé",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica no endereço. Taxa de instalação, fidelidade e condições no WhatsApp."
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Brasilândia, chega de pagar caro em internet que cai.\nA FibraNet é daqui da Zona Norte e mostra o preço na cara, sem enrolação:\n400 MEGA por R$ 99,90\n700 MEGA por R$ 129,90\n900 MEGA por R$ 159,90\nManda seu CEP no WhatsApp e em poucos minutos a gente te diz se a fibra chega no seu endereço."
+     },
+     {
+      "nome": "Texto principal · versão Freguesia do Ó",
+      "limite": 125,
+      "texto": "Freguesia do Ó, quanto você paga hoje na sua internet?\nCompara aqui: 400 MEGA por R$ 99,90, 700 MEGA por R$ 129,90 e 900 MEGA por R$ 159,90.\nFibra óptica de provedor da região, com suporte aqui do lado.\nChama no WhatsApp, manda o CEP e descobre se atende sua rua."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Fibra na {BAIRRO} a partir de R$ 99,90"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulte seu endereço no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l2-bairro-video",
+  "tipo": "motion",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Família Bairro vídeo 15s",
+  "contexto": {
+   "objetivo": "Versão em vídeo da família Bairro.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Reels e Stories 9:16, 15s",
+   "observacao": "Preços candidatos do site (29/10), a validar com a FibraNet: 400 MEGA R$ 99,90 · 700 MEGA R$ 129,90 · 900 MEGA R$ 159,90."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "0 a 2s",
+      "texto": "Tela: {BAIRRO} gigante, cara de placa de rua\nLocução / legenda: \"Ô, {BAIRRO}!\""
+     },
+     {
+      "nome": "2 a 6s",
+      "texto": "Tela: Os três cards entram um por um com o preço\nLocução / legenda: \"400 mega, 99,90. 700 mega, 129,90. 900 mega, 159,90.\""
+     },
+     {
+      "nome": "6 a 10s",
+      "texto": "Tela: Faixa \"100% fibra • sem franquia\"\nLocução / legenda: \"Fibra de verdade, de quem é da Zona Norte.\""
+     },
+     {
+      "nome": "10 a 15s",
+      "texto": "Tela: Botão de WhatsApp + rodapé\nLocução / legenda: \"Manda seu CEP no WhatsApp e vê se chega aí.\""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l2-1giga",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Família 1 Giga estático",
+  "contexto": {
+   "objetivo": "Mesmo campeão com o 1 Giga no topo, em destaque.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · estático 1:1 e 4:5",
+   "observacao": "Só roda se a FibraNet confirmar que o 1 Giga existe e o preço ({PRECO_1G}). Se não existir, a versão equivalente é \"900 MEGA no topo\"."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "ZONA NORTE (ou {BAIRRO} se cruzar com a família Bairro)"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "1 GIGA na sua casa. Com preço na cara."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "Card A: 400 MEGA · R$ 99,90/mês · Pra casa do dia a dia\nCard B: 700 MEGA · R$ 129,90/mês · Pra família toda conectada\nCard C (destaque, maior): 1 GIGA · {PRECO_1G}/mês · Pra quem não aceita travar"
+     },
+     {
+      "nome": "Faixa",
+      "texto": "100% fibra óptica • Sem franquia"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Manda seu CEP no WhatsApp"
+     },
+     {
+      "nome": "Rodapé",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica no endereço. Taxa de instalação, fidelidade e condições no WhatsApp."
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Casa cheia, todo mundo no celular, alguém jogando e outro em reunião? Aí só 1 GIGA dá conta.\nNa FibraNet o preço tá na tela: 1 GIGA por {PRECO_1G}. E se quiser começar menor, tem 400 e 700 MEGA também.\nFibra óptica de provedor da Zona Norte. Manda seu CEP no WhatsApp e veja se chega no seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "1 GIGA de fibra por {PRECO_1G}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulte seu endereço no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l2-1giga-video",
+  "tipo": "motion",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Família 1 Giga vídeo 15s",
+  "contexto": {
+   "objetivo": "Versão em vídeo da família 1 Giga.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Reels e Stories 9:16, 15s",
+   "observacao": "Depende da confirmação do 1 Giga e do preço."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "0 a 3s",
+      "texto": "Tela: Casa com várias telas ligadas ao mesmo tempo\nLocução / legenda: \"Todo mundo online e a internet aguenta?\""
+     },
+     {
+      "nome": "3 a 8s",
+      "texto": "Tela: Cards 400 e 700 entram; o 1 GIGA entra maior, por último\nLocução / legenda: \"400, 700... ou 1 GIGA por {PRECO_1G}.\""
+     },
+     {
+      "nome": "8 a 15s",
+      "texto": "Tela: WhatsApp + rodapé\nLocução / legenda: \"Manda o CEP no WhatsApp e descobre se chega aí.\""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l2-combo",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Família Combo (estrutura)",
+  "contexto": {
+   "objetivo": "Cards com internet + item do combo numa conta só.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · estático 1:1 e 4:5",
+   "observacao": "Bloqueada: em 20/10 o Fábio disse que combos ainda não podem ser vendidos. Estrutura pronta, sem valor inventado. Combo pode gerar \"burburinho\" na base (\"eu pago mais caro\"): alinhar com o comercial a resposta para cliente atual antes de subir."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "ZONA NORTE"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Internet + {ITEM_COMBO} numa conta só."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "{PLANO_A} + {ITEM_COMBO} {PRECO_COMBO_A}/mês\n{PLANO_B} + {ITEM_COMBO} {PRECO_COMBO_B}/mês (destaque)\n{PLANO_C} + {ITEM_COMBO} {PRECO_COMBO_C}/mês"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Manda seu CEP no WhatsApp"
+     },
+     {
+      "nome": "Rodapé",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica no endereço. Taxa de instalação, fidelidade e condições no WhatsApp. + condições do combo (fidelidade, franquia do chip ou grade de canais, conforme o caso)."
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Pra que pagar uma conta de internet e outra de {ITEM_COMBO}?\nNa FibraNet você junta tudo e vê o preço antes de decidir: {PLANO_B} + {ITEM_COMBO} por {PRECO_COMBO_B}.\nManda seu CEP no WhatsApp e a gente te mostra se chega no seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Internet + {ITEM_COMBO} por {PRECO_COMBO_A}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulte seu endereço no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l2-black",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Três planos · Família Black (estrutura)",
+  "contexto": {
+   "objetivo": "Os três cards ganham preço Black.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · estático 1:1 e 4:5",
+   "observacao": "Bloqueada até a oferta Black November ter condição final. Estrutura pronta, sem desconto inventado. \"Só até\" e \"volta ao normal\" só vão ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "BLACK FIBRANET (ajustar ao nome oficial da ação)"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Black na Zona Norte: preço que não volta."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "Velocidade + de {PRECO_DE_X} riscado + por {PRECO_BLACK_X}/mês"
+     },
+     {
+      "nome": "Faixa de condição",
+      "texto": "{CONDICAO_BLACK}. Válido até {DATA_FIM}."
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Garante no WhatsApp"
+     },
+     {
+      "nome": "Rodapé",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica no endereço. Taxa de instalação, fidelidade e condições no WhatsApp. + regra da oferta."
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Black de verdade é preço que você vê na hora.\n{PLANO_B} de {PRECO_DE_B} por {PRECO_BLACK_B}. {CONDICAO_BLACK}.\nSó até {DATA_FIM}. Depois volta ao normal.\nManda seu CEP no WhatsApp e garante antes que acabe."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Black FibraNet: {PLANO_B} por {PRECO_BLACK_B}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Só até {DATA_FIM}. Chama no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-regras",
+  "tipo": "outro",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Condições e pendências",
+  "contexto": {
+   "objetivo": "Primeira Black da FibraNet (esquenta 03 a 19/11, Black 20 a 30/11) + Indique e Ganhe: quem indica ganha 1 mês grátis quando o indicado instalar.",
+   "publico": "Novos clientes da Zona Norte, base de clientes e leads que não fecharam",
+   "canal": "Meta (feed e stories), disparos de WhatsApp, mensagens do comercial e página Indique e Ganhe",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Rodapé legal (toda peça com preço)",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica e análise de crédito. Condições válidas de {DATA_INICIO} a 30/11/2026. {REGRA_INSTALACAO}. Consulte no WhatsApp.\nTrocar pelo rodapé padrão da FibraNet quando ele vier."
+     },
+     {
+      "nome": "Regras de uso",
+      "texto": "Fica de fora das peças: \"aprovação garantida\", \"instala garantido\", \"tem na sua rua\", \"a melhor/mais rápida da Zona Norte\", números de desempenho de campanha.\nDisparos de WhatsApp só para contatos que aceitam receber mensagens da FibraNet pelo canal.\nSe a instalação grátis não for aprovada, o valor da taxa aparece claro no atendimento antes da ficha.\nAgenda técnica reservada na semana da Black não vira promessa: a copy fala em \"a gente reservou agenda\", nunca \"instala garantido\"."
+     },
+     {
+      "nome": "Pontos para a FibraNet confirmar",
+      "texto": "1. Oferta Black: desconto aprovado (os 10% citados são só exemplo), por quanto tempo vale, se a instalação grátis entra, data de início da condição e texto da regra para a base (mesma condição para clientes atuais).\n2. Tabela de planos e preços: qual vale e quais três planos vão na tela.\n3. Crédito: a política de análise mudou ou não? Em 10/09 se falou em avisar que a análise foi flexibilizada; em 20/10, que a revisão fica para o próximo ano. Por isso a copy só convida para uma nova análise, sem dizer que ficou mais fácil. Isso libera as mensagens W4 e C9.\n4. Indique e Ganhe: URL da página atual (não encontramos no site) ou se ela será nova, canal de indicação, quem pode indicar, se acumula e como o mês grátis é aplicado.\n5. Bairros: lista validada e grafia.\n6. Rodapé legal padrão da FibraNet."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-e1",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Esquenta E1 Primeira Black",
+  "contexto": {
+   "objetivo": "Esquenta (03 a 19/11): avisar que vem a primeira Black e já colocar o lead na lista.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "VEM AÍ"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "A primeira Black da FibraNet tá chegando."
+     },
+     {
+      "nome": "Apoio (na arte)",
+      "chave": "arteSub",
+      "texto": "20 a 30 de novembro. Preço na cara, do jeito da Zona Norte."
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Entra na lista pelo WhatsApp"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Nunca teve Black na FibraNet. Esse ano vai ter.\nDe 20 a 30 de novembro, condição especial em fibra óptica pra Zona Norte.\nQuer saber antes de todo mundo? Chama no WhatsApp, manda seu CEP e a gente já confere se a fibra chega no seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "A 1ª Black da FibraNet vem aí"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Garanta seu lugar no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-e2",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Esquenta E2 Já confere o CEP",
+  "contexto": {
+   "objetivo": "Esquenta (03 a 19/11): adiantar a consulta de cobertura antes da Black.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Não deixa pra última hora."
+     },
+     {
+      "nome": "Apoio (na arte)",
+      "chave": "arteSub",
+      "texto": "Confere agora se a FibraNet chega na sua rua e chega na Black pronto pra fechar."
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Manda seu CEP"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Na Black todo mundo corre e a agenda aperta.\nFaz o seguinte: manda seu CEP hoje no WhatsApp. Se a fibra chegar no seu endereço, você já fica na lista e recebe a condição assim que abrir, no dia 20."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Confira seu CEP antes da Black"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Consulta grátis no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-e3",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Esquenta E3 Bairro",
+  "contexto": {
+   "objetivo": "Esquenta (03 a 19/11), versão por bairro da lista validada.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "{BAIRRO}, ZONA NORTE"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "{BAIRRO}, a Black da FibraNet começa dia 20."
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Entra na lista"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "{BAIRRO}, anota aí: dia 20 de novembro começa a primeira Black da FibraNet.\nFibra óptica de provedor daqui da região, com preço mostrado sem enrolação.\nManda seu CEP no WhatsApp e já fica sabendo se atende o seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Black FibraNet na {BAIRRO}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Começa 20/11. Chama no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-b1",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Black FibraNet · Black B1 Três planos Black",
+  "contexto": {
+   "objetivo": "Black (20 a 30/11): o campeão \"Três planos\" com preço Black.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais. A versão com instalação grátis só roda se ela for validada."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "BLACK FIBRANET • ATÉ 30/11"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Black de verdade é preço que você vê."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "Card A: {PLANO_A} · de {PRECO_DE_A} por {PRECO_BLACK_A}/mês · {CONDICAO_BLACK}\nCard B (destaque): {PLANO_B} · de {PRECO_DE_B} por {PRECO_BLACK_B}/mês · {CONDICAO_BLACK}\nCard C: {PLANO_C} · de {PRECO_DE_C} por {PRECO_BLACK_C}/mês · {CONDICAO_BLACK}"
+     },
+     {
+      "nome": "Faixa",
+      "texto": "[SE VALIDADA] + INSTALAÇÃO GRÁTIS\nSem validação: 100% fibra óptica • Sem franquia"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Garante no WhatsApp até 30/11"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "A primeira Black da FibraNet chegou e o preço tá na cara:\n{PLANO_A} por {PRECO_BLACK_A}\n{PLANO_B} por {PRECO_BLACK_B}\n{PLANO_C} por {PRECO_BLACK_C}\nE a instalação sai de graça. Só até 30 de novembro.\nManda seu CEP no WhatsApp e veja se chega no seu endereço."
+     },
+     {
+      "nome": "Texto principal · versão sem instalação grátis",
+      "limite": 125,
+      "texto": "A primeira Black da FibraNet chegou e o preço tá na cara:\n{PLANO_A} por {PRECO_BLACK_A}, {PLANO_B} por {PRECO_BLACK_B}, {PLANO_C} por {PRECO_BLACK_C}.\n{CONDICAO_BLACK}. Só até 30 de novembro.\nManda seu CEP no WhatsApp e veja se chega no seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Black FibraNet: {PLANO_B} por {PRECO_BLACK_B}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Só até 30/11. Chama no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-b2",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Black FibraNet · Black B2 Bairro",
+  "contexto": {
+   "objetivo": "Black (20 a 30/11), versão por bairro.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "{BAIRRO}"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "{BAIRRO}, a Black chegou."
+     },
+     {
+      "nome": "Cards (na arte)",
+      "chave": "arteSub",
+      "texto": "Três cards como na B1"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Confere seu CEP"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "{BAIRRO}, a Black da FibraNet tá valendo até 30/11.\n{PLANO_B} por {PRECO_BLACK_B}. {CONDICAO_BLACK}.\nA gente separou agenda de instalação pra semana da Black. Manda seu CEP no WhatsApp e vê se a fibra chega aí."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Black FibraNet na {BAIRRO}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Até 30/11. Consulte seu endereço"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-b3",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-27",
+  "titulo": "Black FibraNet · Black B3 Últimos dias",
+  "contexto": {
+   "objetivo": "Últimos dias da Black (27 a 30/11).",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Acaba dia 30."
+     },
+     {
+      "nome": "Apoio (na arte)",
+      "chave": "arteSub",
+      "texto": "Depois disso, volta o preço normal."
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Fecha no WhatsApp"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Últimos dias da Black FibraNet.\nDia 30 de novembro acaba e o preço volta ao normal.\nAinda dá tempo: manda seu CEP no WhatsApp agora."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Últimos dias da Black FibraNet"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Termina 30/11"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "l3-b4",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Indique e Ganhe feed",
+  "contexto": {
+   "objetivo": "Clientes indicarem vizinhos, parentes e amigos: quando o indicado instalar, quem indicou ganha 1 mês grátis. Roda no esquenta e na Black.",
+   "publico": "Clientes FibraNet",
+   "canal": "Meta · feed 1:1 e 4:5",
+   "observacao": "Regras da indicação (quem pode indicar, acúmulo, como o mês grátis é aplicado) ainda a confirmar."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Indicou, instalou, ganhou."
+     },
+     {
+      "nome": "Apoio (na arte)",
+      "chave": "arteSub",
+      "texto": "1 mês grátis pra você quando seu indicado instalar a FibraNet."
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Indica pelo WhatsApp"
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "Já é cliente FibraNet e gosta da sua internet? Então espalha.\nIndica um vizinho, um parente ou um amigo. Quando ele instalar, você ganha 1 mês grátis.\nChama no WhatsApp e manda o contato de quem você quer indicar."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "limite": 40,
+      "texto": "Indique e ganhe 1 mês grátis"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Quando seu indicado instalar"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A1A3A,#1C6FD8)"
+ },
+ {
+  "id": "l3-s1",
+  "tipo": "stories",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Stories S1 Esquenta",
+  "contexto": {
+   "objetivo": "Esquenta (03 a 19/11).",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Stories 9:16 · frames de 5s · deixar livre o topo e a base da tela",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Tela 1",
+      "texto": "Psiu, Zona Norte."
+     },
+     {
+      "nome": "Tela 2",
+      "texto": "A FibraNet nunca fez Black."
+     },
+     {
+      "nome": "Tela 3",
+      "texto": "Esse ano vai ter. De 20 a 30/11."
+     },
+     {
+      "nome": "Tela 4",
+      "texto": "Manda seu CEP e entra na lista. + adesivo WhatsApp"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-s2",
+  "tipo": "stories",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Black FibraNet · Stories S2 Black",
+  "contexto": {
+   "objetivo": "Black (20 a 30/11).",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Stories 9:16 · frames de 5s",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Tela 1",
+      "texto": "Chegou a Black FibraNet."
+     },
+     {
+      "nome": "Tela 2",
+      "texto": "{PLANO_A} {PRECO_BLACK_A} | {PLANO_B} {PRECO_BLACK_B} | {PLANO_C} {PRECO_BLACK_C} (três cards)"
+     },
+     {
+      "nome": "Tela 3",
+      "texto": "[SE VALIDADA] Instalação grátis.\nSem validação: {CONDICAO_BLACK}"
+     },
+     {
+      "nome": "Tela 4",
+      "texto": "Só até 30/11. Manda seu CEP. + adesivo WhatsApp + rodapé"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-s3",
+  "tipo": "stories",
+  "rascunho": false,
+  "entrega": "2026-11-27",
+  "titulo": "Black FibraNet · Stories S3 Contagem final",
+  "contexto": {
+   "objetivo": "Contagem final (27 a 30/11).",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Stories 9:16 · frames de 5s",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Tela 1",
+      "texto": "Faltam {N} dias."
+     },
+     {
+      "nome": "Tela 2",
+      "texto": "Dia 30 o preço volta ao normal."
+     },
+     {
+      "nome": "Tela 3",
+      "texto": "Confere seu CEP agora. + adesivo WhatsApp"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-s4",
+  "tipo": "stories",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Stories S4 Indique e Ganhe",
+  "contexto": {
+   "objetivo": "Indique e Ganhe para a base.",
+   "publico": "Clientes FibraNet",
+   "canal": "Stories 9:16 · frames de 5s",
+   "observacao": "Regras da indicação a confirmar."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Tela 1",
+      "texto": "Gosta da sua FibraNet?"
+     },
+     {
+      "nome": "Tela 2",
+      "texto": "Indica quem mora perto."
+     },
+     {
+      "nome": "Tela 3",
+      "texto": "Instalou? Você ganha 1 mês grátis. + adesivo WhatsApp"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-w1",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Black FibraNet · Disparo W1 Base: Black + indicação",
+  "contexto": {
+   "objetivo": "Avisar a base da Black e lembrar da indicação.",
+   "publico": "Clientes FibraNet",
+   "canal": "WhatsApp · lista/transmissão · a partir de 20/11, só depois de aprovada a condição para a base",
+   "observacao": "Só para contatos que aceitam receber mensagens da FibraNet. Uma mensagem por fase."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Mensagem",
+      "chave": "mensagem",
+      "texto": "Oi, {NOME}! Aqui é da FibraNet.\nTá rolando a nossa primeira Black, até 30/11. {CONDICAO_BASE}\nE tem mais: indicou alguém e a pessoa instalou a FibraNet, você ganha 1 mês grátis.\nÉ só responder aqui com o nome e o telefone de quem você quer indicar."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-w2",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-10",
+  "titulo": "Black FibraNet · Disparo W2 Prospects: esquenta",
+  "contexto": {
+   "objetivo": "Reativar leads que conversaram e não fecharam.",
+   "publico": "Leads que conversaram e não fecharam",
+   "canal": "WhatsApp · lista/transmissão · entre 10 e 19/11",
+   "observacao": "Só para contatos que aceitam receber mensagens da FibraNet."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Mensagem",
+      "chave": "mensagem",
+      "texto": "Oi, {NOME}! Aqui é da FibraNet. Você falou com a gente sobre internet um tempo atrás.\nDia 20 começa a nossa primeira Black, com condição especial até 30/11.\nQuer que eu já confira se a fibra chega no seu endereço? Me manda seu CEP aqui."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-w3",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Black FibraNet · Disparo W3 Prospects: abertura",
+  "contexto": {
+   "objetivo": "Avisar os leads que a Black começou.",
+   "publico": "Leads que conversaram e não fecharam",
+   "canal": "WhatsApp · lista/transmissão · 20/11",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Mensagem",
+      "chave": "mensagem",
+      "texto": "{NOME}, começou a Black FibraNet!\n{PLANO_B} por {PRECO_BLACK_B}. {CONDICAO_BLACK}. Vale até 30/11.\nMe manda seu CEP que eu confiro seu endereço agora."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-w4",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Black FibraNet · Disparo W4 Nova análise de crédito",
+  "contexto": {
+   "objetivo": "Convidar quem foi reprovado no crédito para uma nova análise, sem prometer aprovação.",
+   "publico": "Quem foi reprovado no crédito",
+   "canal": "WhatsApp · lista/transmissão",
+   "observacao": "Envio só depois de a FibraNet confirmar se a política de crédito mudou (ver Condições e pendências, item 3)."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Mensagem",
+      "chave": "mensagem",
+      "texto": "Oi, {NOME}! Aqui é da FibraNet.\nDa outra vez não deu pra seguir com a sua instalação. Como a gente tá na nossa primeira Black, queremos te dar a chance de fazer uma nova análise.\nNão dá pra garantir o resultado, mas a gente refaz com todo cuidado e te responde rapidinho.\nQuer tentar de novo? É só responder \"QUERO\"."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-w5",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Disparo W5 Lembrete de indicação",
+  "contexto": {
+   "objetivo": "Lembrar a base do Indique e Ganhe.",
+   "publico": "Clientes FibraNet",
+   "canal": "WhatsApp · lista/transmissão · esquenta e Black",
+   "observacao": "Só para contatos que aceitam receber mensagens da FibraNet."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Mensagem",
+      "chave": "mensagem",
+      "texto": "{NOME}, sabia que dá pra ganhar 1 mês grátis na FibraNet?\nIndica alguém que mora perto. Quando a pessoa instalar, o mês grátis é seu.\nResponde aqui com o nome e o telefone do seu indicado."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-comercial",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Mensagens prontas do comercial",
+  "contexto": {
+   "objetivo": "Mensagens para o atendimento 1 a 1 durante a Black.",
+   "publico": "Leads e clientes que chamam no WhatsApp",
+   "canal": "WhatsApp · atendimento do comercial",
+   "observacao": "{REGRA_INSTALACAO} = \"grátis na Black\" só se validada; senão, o valor da taxa. Nunca deixar de informar antes da ficha. C6 só depois de aprovada a condição para a base."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "C1 · Boas-vindas para lead da campanha",
+      "chave": "mensagem",
+      "texto": "Oi, {NOME}! Que bom que você chamou. Aqui é {ATENDENTE}, da FibraNet.\nAntes de tudo, me manda seu CEP e o número da casa? Assim eu confiro se a fibra chega no seu endereço e já te passo a condição da Black."
+     },
+     {
+      "nome": "C2 · Pedido de cobertura (se o lead não mandou o CEP)",
+      "texto": "{NOME}, pra eu te passar certinho, só preciso do CEP e do número da casa. Leva menos de um minuto e já te digo se atende aí."
+     },
+     {
+      "nome": "C3 · Com cobertura: explicação da oferta",
+      "texto": "Boa notícia, {NOME}: a FibraNet chega no seu endereço!\nNa Black, até 30/11, fica assim:\n• {PLANO_A}: {PRECO_BLACK_A}/mês\n• {PLANO_B}: {PRECO_BLACK_B}/mês\n• {PLANO_C}: {PRECO_BLACK_C}/mês\n{CONDICAO_BLACK}\nInstalação: {REGRA_INSTALACAO}\nFidelidade: {REGRA_FIDELIDADE}\nQual combina mais com a sua casa?"
+     },
+     {
+      "nome": "C4 · Sem cobertura",
+      "texto": "{NOME}, conferi aqui e, por enquanto, a fibra da FibraNet ainda não chega no seu endereço. Posso guardar seu contato e te avisar se a rede chegar aí?"
+     },
+     {
+      "nome": "C5 · Agenda (sem prometer data)",
+      "texto": "A gente reservou agenda de instalação pra semana da Black, mas ela é limitada. Fechando hoje, eu já te passo o primeiro horário disponível pro seu endereço."
+     },
+     {
+      "nome": "C6 · Cliente atual pergunta se tem direito",
+      "texto": "{NOME}, {RESPOSTA_BASE}"
+     },
+     {
+      "nome": "C7 · Indicação: como registrar",
+      "texto": "Que demais, {NOME}! Me passa o nome e o telefone de quem você quer indicar. Quando a pessoa instalar a FibraNet, você ganha 1 mês grátis."
+     },
+     {
+      "nome": "C8 · Contato do indicado",
+      "texto": "Oi, {NOME_INDICADO}! Aqui é {ATENDENTE}, da FibraNet. O(a) {NOME_INDICADOR} indicou a gente pra você.\nPosso conferir se a fibra chega no seu endereço? Me manda o CEP e o número da casa."
+     },
+     {
+      "nome": "C9 · Nova análise de crédito (resposta ao \"QUERO\" do W4)",
+      "texto": "Combinado, {NOME}! Vou pedir seus dados pra uma nova análise. Só pra ser transparente: o resultado depende da análise e eu não consigo garantir antes. Assim que sair, te aviso aqui."
+     },
+     {
+      "nome": "C10 · Objeção da taxa de instalação (só se a instalação grátis não for aprovada)",
+      "texto": "Entendo, {NOME}. A taxa de instalação é {VALOR_TAXA}{FORMA_PAGAMENTO}. Prefiro te falar agora pra não ter surpresa depois."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-followup",
+  "tipo": "whatsapp",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Follow-up do comercial",
+  "contexto": {
+   "objetivo": "Retomar o lead que parou no meio da conversa (mínimo 3 toques).",
+   "publico": "Leads da campanha que pararam de responder",
+   "canal": "WhatsApp · atendimento do comercial",
+   "observacao": "Tudo entre {chaves} depende da condição Black aprovada pela FibraNet. Urgência (\"só até\", \"volta ao normal\") só vai ao ar com data e regra reais."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "F1 · Mesmo dia ou dia seguinte",
+      "chave": "mensagem",
+      "texto": "{NOME}, conseguiu ver o CEP? Me manda que eu confiro rapidinho pra você."
+     },
+     {
+      "nome": "F2 · 2 dias depois",
+      "texto": "{NOME}, a Black da FibraNet vai até 30/11. Quer que eu reserve o primeiro horário que tiver pro seu endereço?"
+     },
+     {
+      "nome": "F3 · Último toque, até 30/11",
+      "texto": "{NOME}, último aviso: a condição da Black acaba dia 30. Se ainda fizer sentido pra você, é só responder aqui que eu sigo com seu atendimento."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l3-pagina-indique",
+  "tipo": "lp",
+  "rascunho": false,
+  "entrega": "2026-11-03",
+  "titulo": "Black FibraNet · Página Indique e Ganhe",
+  "contexto": {
+   "objetivo": "Texto da página Indique e Ganhe do site.",
+   "publico": "Clientes FibraNet",
+   "canal": "Site · URL de destino {URL_PAGINA}",
+   "observacao": "Não encontramos a página atual no site (/indique-e-ganhe/, /indique/ e /indicacao/ dão erro). Se ela já existe com regras próprias, as regras confirmadas pela FibraNet prevalecem."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Hero",
+      "texto": "Headline: Indicou, instalou, ganhou.\nSubheadline: Indique a FibraNet pra quem mora perto. Quando seu indicado instalar, você ganha 1 mês grátis de internet.\nBotão: Quero indicar"
+     },
+     {
+      "nome": "Como funciona",
+      "texto": "1. Você indica. Manda o nome e o telefone de quem você quer indicar {CANAL_INDICACAO}.\n2. A gente confere o endereço. Nossa equipe fala com seu indicado e checa se a fibra chega lá.\n3. Instalou, você ganhou. Quando seu indicado instalar a FibraNet, você ganha 1 mês grátis."
+     },
+     {
+      "nome": "Bloco de reforço",
+      "texto": "Quem conhece a FibraNet indica pra quem mora do lado. Internet de fibra óptica de provedor da Zona Norte, com suporte aqui da região."
+     },
+     {
+      "nome": "Bloco Black (só de 03 a 30/11)",
+      "texto": "Seu indicado ainda aproveita a primeira Black da FibraNet, até 30/11. {CONDICAO_BLACK}"
+     },
+     {
+      "nome": "Perguntas frequentes",
+      "texto": "Quem pode indicar? {REGRA_ELEGIBILIDADE}\nQuando eu ganho o mês grátis? Quando a pessoa que você indicou instalar a FibraNet. {COMO_O_BENEFICIO_E_APLICADO}\nPosso indicar mais de uma pessoa? {REGRA_ACUMULO}\nE se meu indicado não tiver cobertura? A gente avisa você e ele. A indicação só vale quando a instalação acontecer."
+     },
+     {
+      "nome": "CTA final",
+      "texto": "Headline: Bora indicar?\nBotão: Indicar pelo WhatsApp\nRodapé: {REGULAMENTO_OU_LINK}"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l4-tres-planos",
+  "tipo": "motion",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Motions · Três planos animado",
+  "contexto": {
+   "objetivo": "Versão animada do criativo campeão \"Três planos\". Funciona no mudo: o texto de tela conta a história sozinho.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Reels e Stories 9:16 (principal) + feed 4:5 com a mesma linha do tempo · até 10s · botão Enviar mensagem",
+   "observacao": "Preços candidatos do site (29/10), a validar com a FibraNet: 400 MEGA R$ 99,90 · 700 MEGA R$ 129,90 · 900 MEGA R$ 159,90. Se o bairro mudar, troca só o selo e a headline ({BAIRRO}). Sem selo Black e sem instalação grátis."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "0,0 a 1,5s",
+      "texto": "Entra: selo do bairro no topo + headline, entrada rápida (ficam até o fim)\nTexto de tela: Selo BRASILÂNDIA, ZONA NORTE · Headline: Fibra na Brasilândia? Olha o preço."
+     },
+     {
+      "nome": "1,5 a 3,0s",
+      "texto": "Entra: card A desliza de baixo e assenta à esquerda; o preço \"carimba\" por último\nTexto de tela: 400 MEGA · R$ 99,90/mês"
+     },
+     {
+      "nome": "3,0 a 4,5s",
+      "texto": "Entra: card B no centro, um pouco maior (destaque)\nTexto de tela: 700 MEGA · R$ 129,90/mês"
+     },
+     {
+      "nome": "4,5 a 6,0s",
+      "texto": "Entra: card C à direita\nTexto de tela: 900 MEGA · R$ 159,90/mês"
+     },
+     {
+      "nome": "6,0 a 8,5s",
+      "texto": "Composição final: três cards lado a lado, parados. Faixa abaixo dos cards. Rodapé aparece.\nTexto de tela: 100% fibra óptica • Sem franquia · rodapé padrão"
+     },
+     {
+      "nome": "8,5 a 10,0s",
+      "texto": "Entra: CTA embaixo, com ícone do WhatsApp; leve pulso no botão\nTexto de tela: Manda seu CEP no WhatsApp"
+     },
+     {
+      "nome": "Variante de ordem (teste opcional)",
+      "texto": "Entrar do mais caro para o mais barato (900 → 700 → 400) ancora o preço alto primeiro e faz o 400 parecer barato. A versão padrão (crescente) segue a lógica de \"subir de plano\"."
+     },
+     {
+      "nome": "Som e locução (opcionais)",
+      "texto": "Sem locução: batida curta a cada card que entra e um \"plim\" no CTA.\nCom locução (voz direta, sotaque de São Paulo): \"Brasilândia, olha o preço: 400 mega, 99,90. 700 mega, 129,90. 900 mega, 159,90. Manda seu CEP no WhatsApp.\""
+     },
+     {
+      "nome": "Texto do anúncio",
+      "texto": "Texto principal: Brasilândia, preço na cara e sem enrolação: 400 MEGA por R$ 99,90, 700 MEGA por R$ 129,90 e 900 MEGA por R$ 159,90. Fibra óptica de provedor da Zona Norte. Manda seu CEP no WhatsApp e descobre se chega no seu endereço.\nTítulo: Fibra na Brasilândia a partir de R$ 99,90\nDescrição: Consulte seu endereço no WhatsApp"
+     },
+     {
+      "nome": "Teste sugerido",
+      "texto": "Uma variante com dor no primeiro segundo (\"Pagando caro em internet que trava?\") antes do selo do bairro, para medir contra a versão só de preço."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l4-alo-brasilandia",
+  "tipo": "motion",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Motions · Alô, Brasilândia animado",
+  "contexto": {
+   "objetivo": "O bairro é chamado pelo nome no primeiro segundo, como alguém gritando da janela. Aqui o bairro é o herói e os preços entram juntos, numa faixa só.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "Reels e Stories 9:16 + feed 4:5 · até 10s",
+   "observacao": "Preços candidatos do site (29/10), a validar com a FibraNet: 400 MEGA R$ 99,90 · 700 MEGA R$ 129,90 · 900 MEGA R$ 159,90. \"A fibra da FibraNet tá no bairro\" fala do bairro, não da rua (a cobertura não é integral); por isso a pergunta seguinte manda conferir a rua. Se preferirem mais cautela, trocar por \"Fibra óptica de provedor da Zona Norte\"."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "0,0 a 2,0s",
+      "texto": "Tela cheia, letra enorme, entrada com tremida curta (efeito de grito). Encolhe e sobe para o topo aos 2,0s.\nTexto de tela: ALÔ, BRASILÂNDIA!"
+     },
+     {
+      "nome": "2,0 a 4,0s",
+      "texto": "Frase de apoio no centro (sai aos 4,0s)\nTexto de tela: A fibra da FibraNet tá no bairro."
+     },
+     {
+      "nome": "4,0 a 6,5s",
+      "texto": "Três preços entram em sequência rápida, numa faixa horizontal (0,3s entre um e outro)\nTexto de tela: 400 MEGA R$ 99,90 · 700 MEGA R$ 129,90 · 900 MEGA R$ 159,90"
+     },
+     {
+      "nome": "6,5 a 8,0s",
+      "texto": "Pergunta acima do CTA\nTexto de tela: Será que chega na sua rua?"
+     },
+     {
+      "nome": "8,0 a 10,0s",
+      "texto": "CTA com ícone do WhatsApp + rodapé\nTexto de tela: Manda seu CEP no WhatsApp · rodapé padrão"
+     },
+     {
+      "nome": "Som e locução (opcionais)",
+      "texto": "Sem locução: som de chamada (tipo \"alô\" de rádio ou buzina curta) no 0s, batidas leves nos preços.\nCom locução: \"Alô, Brasilândia! A fibra da FibraNet tá no bairro. 400, 700 ou 900 mega. Será que chega na sua rua? Manda seu CEP no WhatsApp.\""
+     },
+     {
+      "nome": "Texto do anúncio",
+      "texto": "Texto principal: Alô, Brasilândia! Fibra óptica de quem é da Zona Norte, com preço mostrado na hora: 400 MEGA por R$ 99,90, 700 MEGA por R$ 129,90 e 900 MEGA por R$ 159,90. Manda seu CEP no WhatsApp e a gente confere se chega no seu endereço.\nTítulo: Alô, Brasilândia! Fibra a partir de R$ 99,90\nDescrição: Confira seu endereço no WhatsApp"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l4-tecnico",
+  "tipo": "motion",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Motions · Vídeo com técnico FibraNet",
+  "contexto": {
+   "objetivo": "Reconhecimento local: um técnico real da FibraNet mostra quem leva a fibra até a casa de quem mora na Zona Norte.",
+   "publico": "Moradores da Zona Norte de SP (Brasilândia e Freguesia do Ó como bairros confirmados)",
+   "canal": "9:16 · 25 a 30s + corte de 15s · celular na vertical, luz do dia, microfone de lapela",
+   "observacao": "Técnico escolhido pela FibraNet, com nome real e autorização de imagem. Falas com [CONFIRMAR] só ficam se forem verdade. Cena no poste gravada do chão, durante trabalho normal, com EPI. Casa de cliente só com autorização do morador. Sem teste de velocidade com número na tela."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "0 a 3s",
+      "texto": "Cena: Técnico no alto da escada, no poste, olha para a câmera (gravado do chão)\nFala: \"Sabe quem traz a fibra até a sua casa? Sou eu.\"\nTexto de tela: QUEM LEVA A FIBRA ATÉ VOCÊ"
+     },
+     {
+      "nome": "3 a 8s",
+      "texto": "Cena: Close nas mãos mexendo no cabo / caixa de emenda\nFala: \"Meu nome é {NOME}, sou técnico da FibraNet. Isso aqui é fibra óptica de verdade.\"\nTexto de tela: {NOME}, técnico FibraNet"
+     },
+     {
+      "nome": "8 a 15s",
+      "texto": "Cena: Técnico caminhando até o carro da FibraNet, rua do bairro ao fundo\nFala: \"Eu rodo a Zona Norte todo dia instalando. [CONFIRMAR] Brasilândia, Freguesia...\"\nTexto de tela: Zona Norte de SP"
+     },
+     {
+      "nome": "15 a 22s",
+      "texto": "Cena: Dentro de uma casa (com autorização), técnico ligando o roteador, morador ao fundo sem fala\nFala: \"E não tem mistério: antes de tudo, a gente confere se a fibra chega no seu endereço. [CONFIRMAR] Na instalação eu deixo o Wi-Fi funcionando e te mostro como usar.\"\nTexto de tela: Primeiro a gente confere seu endereço"
+     },
+     {
+      "nome": "22 a 30s",
+      "texto": "Cena: Técnico de volta à rua, apontando para a câmera\nFala: \"Quer saber se chega na sua rua? Manda seu CEP no WhatsApp.\"\nTexto de tela: Três preços entrando (iguais ao motion Três planos) + Manda seu CEP no WhatsApp + rodapé"
+     },
+     {
+      "nome": "Fala corrida",
+      "texto": "Sabe quem traz a fibra até a sua casa? Sou eu. Meu nome é {NOME}, sou técnico da FibraNet. Isso aqui é fibra óptica de verdade. Eu rodo a Zona Norte todo dia instalando. E não tem mistério: antes de tudo, a gente confere se a fibra chega no seu endereço. Quer saber se chega na sua rua? Manda seu CEP no WhatsApp.\nO técnico pode falar do jeito dele, desde que não acrescente promessa."
+     },
+     {
+      "nome": "Corte de 15s",
+      "texto": "Cenas 1 (0 a 3s), 2 (3 a 8s) e 5 encurtada (8 a 15s).\nFala: \"Sabe quem traz a fibra até a sua casa? Sou eu. Sou o {NOME}, técnico da FibraNet. Quer saber se chega na sua rua? Manda seu CEP no WhatsApp.\""
+     },
+     {
+      "nome": "Texto do anúncio",
+      "texto": "Texto principal: Esse é o {NOME}, técnico da FibraNet. É ele que sobe no poste e leva a fibra até a casa de quem mora na Zona Norte. Quer saber se chega no seu endereço? Manda seu CEP no WhatsApp.\nTítulo: Quem instala sua fibra é daqui\nDescrição: Consulte seu endereço no WhatsApp"
+     },
+     {
+      "nome": "Orientação de gravação",
+      "texto": "Gravar 3 a 4 vezes cada cena; o melhor take é o mais natural, não o mais \"certinho\".\nUniforme e carro da FibraNet aparecendo; nada de dado de cliente visível (endereço, fachada identificável sem autorização)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l4-morador",
+  "tipo": "roteiro",
+  "rascunho": false,
+  "entrega": "",
+  "titulo": "Motions · Versão morador (só com cliente real)",
+  "contexto": {
+   "objetivo": "Alternativa ao vídeo do técnico, se a FibraNet tiver um cliente que topa gravar.",
+   "publico": "Clientes FibraNet da Zona Norte",
+   "canal": "Reels e Stories 9:16",
+   "observacao": "Nenhuma fala foi escrita para o morador: a gravação colhe a fala dele, com autorização de imagem. Usar só o que o cliente disse de verdade; se ele citar algo que vira promessa (ex.: \"nunca caiu\"), cortar esse trecho."
+  },
+  "versoes": [
+   {
+    "data": "2026-10-29",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Perguntas-guia",
+      "texto": "1. Há quanto tempo você tem a FibraNet?\n2. Como era sua internet antes?\n3. O que mudou no seu dia a dia?\n4. Como foi a instalação?\n5. Você indicaria? Pra quem?"
+     },
+     {
+      "nome": "Fechamento",
+      "texto": "Mesmo CTA de tela: Manda seu CEP no WhatsApp"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s2-esquenta",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-13",
+  "titulo": "Safra 2 · Esquenta Três planos + Black vem aí",
+  "contexto": {
+   "objetivo": "Safra 2: desdobrar o campeão \"Três planos\" (preço na tela, três planos lado a lado e o nome do bairro) para a Black. Meta: custo por conversa até R$ 6.",
+   "publico": "Moradores da Zona Norte de SP, por bairro da lista validada",
+   "canal": "Meta · conversa no WhatsApp · estático 1:1 e 4:5 · roda até 19/11",
+   "observacao": "Ranking da safra 1 ainda não lido: se outro criativo tiver vendido mais que o \"Três planos\", a estrutura muda. Preços são os candidatos do site, a validar."
+  },
+  "versoes": [
+   {
+    "data": "2026-11-05",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "{BAIRRO} · BLACK COMEÇA DIA 20"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "Fibra na {BAIRRO}? Olha o preço."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "400 MEGA · R$ 99,90/mês\n700 MEGA · R$ 129,90/mês (destaque)\n900 MEGA · R$ 159,90/mês"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Confere seu CEP antes da Black"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica no endereço. Taxa de instalação, fidelidade e condições no WhatsApp."
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "{BAIRRO}, o preço já tá na cara: 400 MEGA por R$ 99,90, 700 MEGA por R$ 129,90 e 900 MEGA por R$ 159,90.\nE no dia 20 começa a primeira Black da FibraNet. Manda seu CEP no WhatsApp agora e já fica sabendo se a fibra chega no seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "texto": "Fibra na {BAIRRO} a partir de R$ 99,90"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Black começa 20/11. Consulte seu CEP"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     },
+     {
+      "nome": "Mensagem pré-preenchida",
+      "texto": "Oi! Moro na {BAIRRO} e quero saber se a FibraNet chega no meu endereço."
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ },
+ {
+  "id": "s2-black",
+  "tipo": "meta",
+  "rascunho": false,
+  "entrega": "2026-11-20",
+  "titulo": "Safra 2 · Black Três planos com preço Black",
+  "contexto": {
+   "objetivo": "Safra 2: desdobrar o campeão \"Três planos\" (preço na tela, três planos lado a lado e o nome do bairro) para a Black. Meta: custo por conversa até R$ 6.",
+   "publico": "Moradores da Zona Norte de SP, por bairro da lista validada",
+   "canal": "Meta · conversa no WhatsApp · estático 1:1 e 4:5 + 9:16 · 20 a 30/11",
+   "observacao": "Só sobe com a oferta Black aprovada pela FibraNet: os campos {PRECO_BLACK_X} e {CONDICAO_BLACK} entram no lugar dos marcadores. Preço \"de\" riscado só se for o preço real de tabela."
+  },
+  "versoes": [
+   {
+    "data": "2026-11-05",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Selo (na arte)",
+      "chave": "arteSelo",
+      "texto": "BLACK FIBRANET · {BAIRRO} · ATÉ 30/11"
+     },
+     {
+      "nome": "Headline (na arte)",
+      "chave": "arteTitulo",
+      "texto": "{BAIRRO}, a Black chegou. Olha o preço."
+     },
+     {
+      "nome": "Três cards (na arte)",
+      "chave": "arteSub",
+      "texto": "{PLANO_A} · de {PRECO_DE_A} por {PRECO_BLACK_A}/mês\n{PLANO_B} · de {PRECO_DE_B} por {PRECO_BLACK_B}/mês (destaque)\n{PLANO_C} · de {PRECO_DE_C} por {PRECO_BLACK_C}/mês"
+     },
+     {
+      "nome": "Faixa",
+      "texto": "{CONDICAO_BLACK}"
+     },
+     {
+      "nome": "CTA (na arte)",
+      "chave": "arteCta",
+      "texto": "Garante no WhatsApp até 30/11"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Valores mensais. Sujeito a viabilidade técnica e análise de crédito. Condições válidas de 20 a 30/11/2026. {REGRA_INSTALACAO}. Consulte no WhatsApp."
+     },
+     {
+      "nome": "Texto principal",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true,
+      "texto": "{BAIRRO}, a primeira Black da FibraNet chegou e o preço tá na cara:\n{PLANO_A} por {PRECO_BLACK_A}, {PLANO_B} por {PRECO_BLACK_B}, {PLANO_C} por {PRECO_BLACK_C}.\n{CONDICAO_BLACK}. Só até 30 de novembro. Manda seu CEP no WhatsApp e veja se chega no seu endereço."
+     },
+     {
+      "nome": "Título",
+      "chave": "titulo",
+      "texto": "Black na {BAIRRO}: {PLANO_B} por {PRECO_BLACK_B}"
+     },
+     {
+      "nome": "Descrição",
+      "chave": "descricao",
+      "texto": "Só até 30/11. Chama no WhatsApp"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "chave": "cta",
+      "texto": "Enviar mensagem"
+     },
+     {
+      "nome": "Versão 9:16 (Stories e Reels)",
+      "texto": "Tela 1: {BAIRRO}, a Black chegou.\nTela 2: os três cards entram um por um, com o preço Black.\nTela 3: Só até 30/11. Manda seu CEP no WhatsApp. + rodapé"
+     }
+    ]
+   }
+  ],
+  "pagina": "FibraNet",
+  "dominio": "fibranetbr.com.br",
+  "fundo": "linear-gradient(160deg,#0A0A0A,#E4241A)"
+ }
+];
+
+/* ---------- utilidades ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const K = id => 'cp-' + id;
+const hoje = () => new Date().toISOString().slice(0, 10);
+const fmtD = iso => { if (!iso) return ''; const p = String(iso).slice(0, 10).split('-'); return p[2] + '/' + p[1]; };
+const fmtDH = iso => { try { const d = new Date(iso); return d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } };
+const clone = o => JSON.parse(JSON.stringify(o));
+const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), 2600); }
+
+/* tema */
+if (ls.get('cp-tema') === 'dark') document.documentElement.dataset.theme = 'dark';
+function trocaTema() {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  if (dark) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme;
+  ls.set('cp-tema', dark ? 'dark' : 'light');
+}
+
+const isAdm = new URLSearchParams(location.search).get('adm') === PORTAL_ADM_TOKEN;
+
+/* ---------- estado ---------- */
+let pecas = {}, statusMap = {}, comentarios = {}, escolhas = {};
+let verVersao = {}, mostrarDiff = {}, trechoPendente = null;
+let filtroMes = ls.get('cp-mes') || '';   // '' = todos · 'AAAA-MM'
+let filtroDe = ls.get('cp-de') || '', filtroAte = ls.get('cp-ate') || '';
+const MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const dataDe = p => p.entrega || (p.versoes[0] && p.versoes[0].data) || '';
+const nomeMes = m => m ? MESES[+m.slice(5, 7) - 1] + ' ' + m.slice(0, 4) : 'Todos os meses';
+const rotuloData = p => p.entrega ? 'Entrega ' + fmtD(p.entrega) : (dataDe(p) ? 'Enviada em ' + fmtD(dataDe(p)) : '');
+const filtroAtivo = () => !!(filtroMes || filtroDe || filtroAte);
+function passaFiltro(p) {
+  const d = dataDe(p);
+  if (filtroMes && d.slice(0, 7) !== filtroMes) return false;
+  if (filtroDe && (!d || d < filtroDe)) return false;
+  if (filtroAte && (!d || d > filtroAte)) return false;
+  return true;
+}
+function mesesDisponiveis() {
+  const set = new Set(Object.values(pecas).filter(p => !p.removido && (isAdm || !p.rascunho)).map(p => dataDe(p).slice(0, 7)).filter(Boolean));
+  return [...set].sort().reverse();
+}
+function setFiltro(qual, v) {
+  if (qual === 'mes') { filtroMes = v; ls.set('cp-mes', v); }
+  if (qual === 'de') { filtroDe = v; ls.set('cp-de', v); }
+  if (qual === 'ate') { filtroAte = v; ls.set('cp-ate', v); }
+  rota();
+}
+function limpaFiltro() { filtroMes = filtroDe = filtroAte = ''; ['cp-mes', 'cp-de', 'cp-ate'].forEach(k => ls.set(k, '')); rota(); }
+function barraFiltro(qtd) {
+  const meses = mesesDisponiveis(), n = qtd == null ? visiveis().length : qtd;
+  return '<div class="fbar no-print' + (filtroAtivo() ? ' on' : '') + '"><span class="fbar-t"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Filtrar por data</span>' +
+    '<select onchange="setFiltro(\'mes\', this.value)" aria-label="Mês"><option value="">Todos os meses</option>' + meses.map(m => '<option value="' + m + '"' + (m === filtroMes ? ' selected' : '') + '>' + nomeMes(m) + '</option>').join('') + '</select>' +
+    '<label>De <input type="date" value="' + esc(filtroDe) + '" onchange="setFiltro(\'de\', this.value)"></label>' +
+    '<label>Até <input type="date" value="' + esc(filtroAte) + '" onchange="setFiltro(\'ate\', this.value)"></label>' +
+    (filtroAtivo() ? '<button class="btn line sm" onclick="limpaFiltro()">Limpar filtro</button>' : '') +
+    '<span class="fbar-n">' + n + (n === 1 ? ' peça' : ' peças') + '</span></div>';
+}
+
+/* ---------- Supabase ---------- */
+async function sbGet(path) {
+  try { const r = await fetch(SUPABASE_URL + '/rest/v1/' + path, { headers: SB_H }); return r.ok ? await r.json() : []; } catch (e) { return []; }
+}
+async function sbPost(table, body, upsert) {
+  try {
+    const r = await fetch(SUPABASE_URL + '/rest/v1/' + table, { method: 'POST', headers: Object.assign({}, SB_H, upsert ? { Prefer: 'resolution=merge-duplicates' } : {}), body: JSON.stringify(body) });
+    if (!r.ok) throw new Error(r.status);
+    return true;
+  } catch (e) { toast('Não consegui salvar agora. Confira a internet e tente de novo.'); return false; }
+}
+const campo = (id, nome, valor) => sbPost('post_fields', { client_slug: SLUG, post_key: K(id), field_name: nome, field_value: valor, updated_at: new Date().toISOString() }, true);
+
+function lerComentario(r) {
+  const m = /^(?:\[v(\d+)\]\s)?(?:\[(Em ajuste|Não aprovado)\]\s)?(?:“([\s\S]*?)”\s→\s)?([\s\S]*)$/.exec(r.comment_text || '');
+  return { versao: m[1] ? +m[1] : null, motivo: m[2] || '', trecho: m[3] || '', texto: m[4] || '', autor: r.author || '', data: r.created_at };
+}
+const montarComentario = c => '[v' + c.versao + '] ' + (c.motivo ? '[' + c.motivo + '] ' : '') + (c.trecho ? '“' + c.trecho + '” → ' : '') + c.texto;
+
+async function carregar() {
+  PECAS_BASE.forEach(p => { pecas[p.id] = clone(p); });
+  const q = 'client_slug=eq.' + encodeURIComponent(SLUG);
+  const [st, cm, fs] = await Promise.all([
+    sbGet('post_status?' + q + '&select=post_key,status'),
+    sbGet('post_comments?' + q + '&select=post_key,author,comment_text,created_at&order=created_at.asc'),
+    sbGet('post_fields?' + q + '&select=post_key,field_name,field_value')
+  ]);
+  st.forEach(r => { statusMap[r.post_key] = r.status || ''; });
+  cm.forEach(r => { if (/\[TESTE\]/.test(r.comment_text || '')) return; (comentarios[r.post_key] = comentarios[r.post_key] || []).push(lerComentario(r)); });
+  fs.forEach(r => {
+    try {
+      if (r.field_name === 'peca') { const p = JSON.parse(r.field_value); if (p && p.id) pecas[p.id] = p; }
+      else if (r.field_name === 'escolhas') escolhas[r.post_key] = JSON.parse(r.field_value) || {};
+    } catch (e) {}
+  });
+  rota();
+}
+
+/* ---------- dados derivados ---------- */
+const ORDEM = Object.keys(TIPOS);
+function visiveis() {
+  return Object.values(pecas).filter(p => !p.removido && (isAdm || !p.rascunho) && passaFiltro(p))
+    .sort((a, b) => ORDEM.indexOf(a.tipo) - ORDEM.indexOf(b.tipo) || String(a.entrega || '').localeCompare(String(b.entrega || '')) || a.titulo.localeCompare(b.titulo));
+}
+const st = id => statusMap[K(id)] || '';
+const ST_LABEL = { '': 'Aguardando avaliação', aprovado: 'Aprovado', ajustes: 'Em ajuste', naoaprova: 'Não aprovado' };
+const ST_BTN = [ ['aprovado', '✓', 'Aprovado'], ['ajustes', '↻', 'Em ajuste'], ['naoaprova', '✕', 'Não aprovado'] ];
+const ultima = p => p.versoes.length - 1;
+const versaoAberta = p => Math.min(verVersao[p.id] != null ? verVersao[p.id] : ultima(p), ultima(p));
+function escolhaDe(p, sec) { const e = escolhas[K(p.id)] || {}; return e[sec.nome]; }
+function textoFinal(p, sec) { return sec.opcoes ? sec.opcoes[escolhaDe(p, sec) || 0] || '' : sec.texto || ''; }
+function contagem(lista) { const n = { '': 0, aprovado: 0, ajustes: 0, naoaprova: 0 }; lista.forEach(p => { n[st(p.id)] = (n[st(p.id)] || 0) + 1; }); return n; }
+
+/* ---------- rotas ---------- */
+function ir(hash) { location.hash = hash; }
+window.addEventListener('hashchange', rota);
+document.addEventListener('click', e => { if (document.body.classList.contains('side-open') && !e.target.closest('.side') && !e.target.closest('.menu-btn')) document.body.classList.remove('side-open'); });
+function rota() {
+  document.body.classList.remove('side-open');
+  esconderSelBtn();
+  const h = location.hash.replace(/^#\/?/, '');
+  const [r, id] = h.split('/');
+  renderSide(r === 'p' ? id : r);
+  if (r === 'p' && pecas[id] && !pecas[id].removido && (isAdm || !pecas[id].rascunho)) renderPeca(id);
+  else if (r === 'ajustes') renderAjustes();
+  else if (r === 'g' && TIPOS[id]) renderGrupo(id);
+  else renderHome();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- barra lateral ---------- */
+const ICO = {
+  home: '<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>',
+  meta: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><rect x="7" y="6" width="10" height="8" rx="1.5"/><path d="M7 17h6"/></svg>',
+  motion: '<svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 9.5l4 2.5-4 2.5z"/></svg>',
+  google: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>',
+  lp: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18"/></svg>',
+  email: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>',
+  whatsapp: '<svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5z"/></svg>',
+  roteiro: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+  ajustes: '<svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>'
+};
+ICO.outro = ICO.roteiro; ICO.stories = ICO.motion; ICO.offline = ICO.lp;
+function renderSide() {
+  const [r, id] = location.hash.replace(/^#\/?/, '').split('/');
+  const pecaAtiva = r === 'p' ? id : null;
+  const grupoAtivo = r === 'g' ? id : (pecaAtiva && pecas[pecaAtiva] ? pecas[pecaAtiva].tipo : null);
+  const lista = visiveis(), n = contagem(lista);
+  const pendAj = n.ajustes + n.naoaprova;
+  let h = '<div class="side-lbl">Navegação</div>' +
+    '<button class="nav-btn' + (!r ? ' active' : '') + '" onclick="ir(\'\')">' + ICO.home + 'Home</button>';
+  ORDEM.forEach(t => {
+    const g = lista.filter(p => p.tipo === t);
+    if (!g.length) return;
+    const pend = g.filter(p => pendente(p.id)).length, aberto = grupoAtivo === t;
+    h += '<button class="nav-btn' + (r === 'g' && aberto ? ' active' : '') + (aberto ? ' open' : '') + '" onclick="ir(\'/g/' + t + '\')" title="' + (pend ? pend + ' aguardando avaliação' : 'Tudo avaliado') + '">' + ICO[t] + TIPOS[t].grupo +
+      '<span class="n">' + (pend || '✓') + '</span><span class="chev">›</span></button>';
+    if (aberto) {
+      h += '<div class="sub">' + g.map(p => '<button class="item' + (pecaAtiva === p.id ? ' active' : '') + '" onclick="ir(\'/p/' + p.id + '\')" title="' + esc(p.titulo + ' · ' + ST_LABEL[st(p.id)]) + '"><span class="dot s-' + st(p.id) + '"></span><span class="it-t">' + esc(p.titulo) + '</span>' + (p.rascunho ? '<span class="tag-r">R</span>' : '') + '</button>').join('') + '</div>';
+    }
+  });
+  h += '<button class="nav-btn' + (r === 'ajustes' ? ' active' : '') + '" onclick="ir(\'/ajustes\')">' + ICO.ajustes + 'Ajustes' + (pendAj ? '<span class="n alerta">' + pendAj + '</span>' : '') + '</button>';
+  if (isAdm) {
+    h += '<div class="side-adm"><span class="adm-pill">MODO V4</span><button class="btn red sm" onclick="abrirEditor()">+ Nova peça</button>' +
+      '<button class="btn line sm" onclick="copiar(linkCliente(), \'Link do cliente copiado\')">Copiar link do cliente</button>' +
+      '<button class="btn line sm" onclick="copiar(mensagemWhats(), \'Mensagem copiada, é só colar no WhatsApp\')">Copiar mensagem para o cliente</button></div>';
+  }
+  $('#sideNav').innerHTML = h;
+}
+
+/* ---------- home ---------- */
+function renderHome() {
+  $('#decide').hidden = true;
+  const lista = visiveis(), n = contagem(lista);
+  let h = '';
+  if (isAdm) h += '<div class="adm-note"><b>Você está no link da V4.</b> Peças em <b>rascunho</b> só aparecem aqui. Para liberar ao cliente, abra a peça → <b>Editar</b> → desmarque “Rascunho”.</div>';
+  h += '<section class="card hero"><div class="eyebrow">FibraNet · Portal de Copy</div><h1>Bem-vindo ao seu portal</h1>' +
+    '<p>Aqui você lê e avalia os textos dos anúncios, vídeos e materiais antes de eles irem para o ar. Seus comentários chegam direto para o time da V4.</p>' +
+    '<div class="steps"><div class="step"><b>1. Leia a peça</b>Veja o texto, o objetivo e a prévia de como fica.</div>' +
+    '<div class="step"><b>2. Comente</b>Selecione um trecho com o mouse para comentar só ele.</div>' +
+    '<div class="step"><b>3. Dê seu parecer</b>Aprovado, Em ajuste ou Não aprovado.</div></div>' +
+    (n[''] ? '<div style="margin-top:22px"><button class="btn red" onclick="ir(\'/p/' + lista.find(p => pendente(p.id)).id + '\')">Começar a avaliar →</button></div>' : '') + '</section>';
+  h += '<div style="margin-top:22px"></div>' + barraFiltro();
+  h += '<div class="stats" style="margin-top:0"><div class="stat"><b>' + n[''] + '</b><span>Aguardando avaliação</span></div><div class="stat s-aprovado"><b>' + n.aprovado + '</b><span>Aprovadas</span></div><div class="stat s-ajustes"><b>' + n.ajustes + '</b><span>Em ajuste</span></div><div class="stat s-naoaprova"><b>' + n.naoaprova + '</b><span>Não aprovadas</span></div></div>';
+  const grupos = ORDEM.filter(t => lista.some(p => p.tipo === t));
+  if (!grupos.length) h += filtroAtivo() ? '<div class="empty">Nenhuma peça nesse período. <button class="btn line sm" onclick="limpaFiltro()">Limpar filtro</button></div>' : '<div class="empty">Ainda não há copies para avaliar. Assim que o time da V4 publicar, elas aparecem aqui.</div>';
+  else {
+    h += '<div class="cards">' + grupos.map(t => {
+      const g = lista.filter(p => p.tipo === t), pend = g.filter(p => pendente(p.id)).length;
+      return '<button class="card gcard" onclick="ir(\'/g/' + t + '\')"><div class="ill">' + ILUS[t] + '</div><div class="gbody"><h3>' + TIPOS[t].grupo + '</h3><p>' + TIPOS[t].desc + '</p>' +
+        '<div class="gstat' + (pend ? '' : ' ok') + '">' + (pend ? pend + ' aguardando sua avaliação →' : 'Tudo avaliado ✓') + '</div></div></button>';
+    }).join('') + '</div>';
+  }
+  $('#main').innerHTML = h;
+}
+
+/* ---------- grupo ---------- */
+function renderGrupo(t) {
+  $('#decide').hidden = true;
+  const g = visiveis().filter(p => p.tipo === t), n = contagem(g);
+  let h = '<button class="voltar" onclick="ir(\'\')">‹ Home</button><div class="eyebrow">FibraNet · Portal de Copy</div><h1 class="pc-h1">' + esc(TIPOS[t].grupo) + '</h1>' +
+    '<p style="color:var(--muted);margin:-6px 0 6px">' + TIPOS[t].desc + '</p>' +
+    barraFiltro(g.length) + '<p style="font-size:13px;color:var(--muted);margin:0 0 18px"><b style="color:var(--text)">' + n[''] + '</b> aguardando · <b style="color:var(--safe)">' + n.aprovado + '</b> aprovadas · <b style="color:var(--care)">' + n.ajustes + '</b> em ajuste · <b style="color:var(--danger)">' + n.naoaprova + '</b> não aprovadas</p>';
+  if (!g.length) h += '<div class="empty">Nenhuma peça neste grupo' + (filtroAtivo() ? ' nesse período' : '') + '.</div>';
+  h += '<div class="pcards">' + g.map(p => {
+    const s = st(p.id), partes = p.titulo.split(' · ');
+    const num = partes.length > 1 ? partes[0] : TIPOS[p.tipo].nome, nome = partes.length > 1 ? partes.slice(1).join(' · ') : p.titulo;
+    const v = p.versoes[ultima(p)], prim = v.secoes.find(x => x.chave === 'arteTitulo') || v.secoes.find(x => (x.texto || '').trim() && x.nome !== 'Referência') || v.secoes[0];
+    const trecho = prim ? textoFinal(p, prim).replace(/^Texto na tela:\s*/, '').split('\n')[0] : '';
+    return '<button class="card pcard" onclick="ir(\'/p/' + p.id + '\')"><span class="num">' + esc(num) + (p.versoes.length > 1 ? ' · versão ' + p.versoes.length : '') + (p.rascunho ? ' <span class="tag-r">RASCUNHO</span>' : '') + '</span><h3>' + esc(nome) + '</h3>' +
+      '<div class="trecho">' + esc(trecho) + '</div><div class="data-tag">' + rotuloData(p) + '</div><div class="rod"><span class="pill s-' + s + '">' + ST_LABEL[s] + '</span><span class="abrir">' + (s ? 'Ver →' : 'Avaliar →') + '</span></div></button>';
+  }).join('') + '</div>';
+  $('#main').innerHTML = h;
+}
+
+/* ---------- peça ---------- */
+function renderPeca(id) {
+  const p = pecas[id];
+  let lista = visiveis(), pos = lista.findIndex(x => x.id === id);
+  if (pos < 0) { lista = [pecas[id]]; pos = 0; }
+  const vi = versaoAberta(p), v = p.versoes[vi], anterior = vi > 0 ? p.versoes[vi - 1] : null;
+  const diff = !!(mostrarDiff[id] && anterior);
+  const s = st(id);
+  const cms = comentarios[K(id)] || [];
+  const cmsVersao = cms.filter(c => (c.versao || 1) === vi + 1);
+
+  let h = '<button class="voltar no-print" onclick="ir(\'/g/' + p.tipo + '\')">‹ ' + TIPOS[p.tipo].grupo + '</button>' +
+    '<div class="pc-top"><span class="eyebrow">' + TIPOS[p.tipo].nome + ' · peça ' + (pos + 1) + ' de ' + lista.length + '</span>' +
+    (rotuloData(p) ? '<span class="data-tag">' + rotuloData(p) + '</span>' : '') +
+    (p.rascunho ? '<span class="tag-r">RASCUNHO · só a V4 vê</span>' : '') + '</div>';
+  h += '<h1 class="pc-h1">' + esc(p.titulo) + '</h1><div class="pc-meta"><span class="pill s-' + s + '">' + ST_LABEL[s] + '</span>';
+  if (p.versoes.length > 1) {
+    h += '<span class="vers">' + p.versoes.map((x, i) => '<button class="' + (i === vi ? 'on' : '') + '" onclick="trocaVersao(\'' + id + '\',' + i + ')">Versão ' + (i + 1) + '</button>').join('') + '</span>';
+    if (anterior) h += '<label class="tgl"><input type="checkbox" ' + (diff ? 'checked' : '') + ' onchange="mostrarDiff[\'' + id + '\']=this.checked;renderPeca(\'' + id + '\')"> Mostrar o que mudou</label>';
+  }
+  if (isAdm) h += '<span style="flex:1"></span><button class="btn line sm" onclick="abrirEditor(\'' + id + '\')">Editar</button><button class="btn ghost sm" onclick="removerPeca(\'' + id + '\')">Remover</button>';
+  h += '</div>';
+
+  const c = p.contexto || {};
+  const ctxItens = [['Situação atual', c.situacao], ['Mecanismo', c.mecanismo], ['Resultado esperado', c.resultado], ['Objetivo', c.objetivo], ['Para quem', c.publico], ['Onde vai aparecer', c.canal], ['Observação', c.observacao]].filter(x => x[1]);
+  if (ctxItens.length) h += '<details class="card ctx" open><summary>Sobre esta peça</summary><div class="ctx-g">' + ctxItens.map(x => '<div><span>' + x[0] + '</span>' + esc(x[1]) + '</div>').join('') + '</div></details>';
+
+  if (vi < ultima(p)) h += '<div class="old-note">Você está vendo a versão ' + (vi + 1) + ', que já foi substituída. <a href="javascript:trocaVersao(\'' + id + '\',' + ultima(p) + ')">Ver a versão atual</a></div>';
+  if (v.nota) h += '<div class="vnote"><b>O que mudou nesta versão:</b> ' + esc(v.nota) + '</div>';
+
+  h += '<div class="pc-grid"><article class="card doc" id="doc">';
+  v.secoes.forEach((sec, si) => {
+    const antes = anterior ? anterior.secoes.find(x => x.nome === sec.nome) : null;
+    h += '<section class="sec"><div class="sec-h"><span class="sec-n">' + esc(sec.nome) + '</span>' + (sec.opcoes ? '' : contador(sec, sec.texto)) + '</div>';
+    if (sec.opcoes) {
+      const e = escolhaDe(p, sec);
+      h += '<div class="ab-h">Teste com ' + sec.opcoes.length + ' opções. ' + (e == null ? 'Qual você prefere?' : 'Você escolheu a opção ' + 'AB'[e] + '.') + '</div><div class="ab">';
+      sec.opcoes.forEach((o, oi) => {
+        const ant = antes ? (antes.opcoes ? antes.opcoes[oi] : (oi === 0 ? antes.texto : null)) : null;
+        h += '<div class="opt' + (e === oi ? ' on' : '') + '"><div class="opt-l">Opção ' + 'AB'[oi] + contador(sec, o) + '</div><div class="txt">' + corpo(o, ant, diff, cmsVersao) + '</div>' +
+          (vi === ultima(p) ? '<button class="btn sm ' + (e === oi ? 'dark' : 'line') + '" onclick="escolher(\'' + id + '\',' + si + ',' + oi + ')">' + (e === oi ? '✓ Escolhida' : 'Escolher esta') + '</button>' : '') + '</div>';
+      });
+      h += '</div>';
+    } else {
+      const ant = antes ? (antes.opcoes ? antes.opcoes[0] : antes.texto) : null;
+      h += '<div class="txt">' + corpo(sec.texto, ant, diff, cmsVersao) + '</div>';
+    }
+    h += '</section>';
+  });
+  h += '</article><aside class="pc-side">';
+  const pv = previa(p, v);
+  if (pv) h += '<div class="card panel no-print"><div class="panel-t">Prévia</div>' + pv + '<div class="pv-cap">Simulação aproximada. A arte final é feita pelo design.</div></div>';
+  h += '<div class="card panel" id="cmPanel"><div class="panel-t"><span>Comentários</span><span>' + cms.length + '</span></div>' +
+    '<div id="cmQ"></div><textarea id="cmTxt" placeholder="Escreva aqui o que você quer mudar…"></textarea>' +
+    '<div class="cm-row"><input id="cmAutor" placeholder="Seu nome" value="' + esc(ls.get('cp-autor') || (isAdm ? 'V4' : '')) + '"><button class="btn dark sm" onclick="enviarComentario(\'' + id + '\')">Enviar</button></div>' +
+    '<div class="hint">Dica: selecione um trecho do texto para comentar só ele.</div>' +
+    '<div class="cms">' + cms.slice().reverse().map(c => '<div class="cm' + ((c.versao || 1) !== vi + 1 ? ' cm-old' : '') + '"><div class="cm-a"><b>' + esc(c.autor || 'Sem nome') + '</b> · ' + fmtDH(c.data) + ' · versão ' + (c.versao || 1) +
+      (c.motivo ? '<span class="cm-st s-' + (c.motivo === 'Em ajuste' ? 'ajustes' : 'naoaprova') + '">' + esc(c.motivo) + '</span>' : '') + '</div>' + (c.trecho ? '<div class="cm-q"><span>“' + esc(c.trecho) + '”</span></div>' : '') + esc(c.texto) + '</div>').join('') + '</div></div>';
+  h += '</aside></div>';
+  $('#main').innerHTML = h;
+  renderTrecho();
+  renderDecide(id);
+}
+
+function contador(sec, txt) {
+  if (!sec.limite) return '';
+  const n = (txt || '').length, over = n > sec.limite;
+  return '<span class="cnt' + (over ? (sec.dica ? ' dica' : ' over') : '') + '" title="' + (sec.dica ? 'Limite recomendado (o texto não é cortado, mas pode aparecer com “Ver mais”)' : 'Limite da plataforma') + '">' + n + ' / ' + sec.limite + (over && sec.dica ? ' · aparece com “Ver mais”' : '') + '</span>';
+}
+
+function corpo(txt, anterior, diff, cms) {
+  txt = txt || '';
+  if (diff && anterior != null && anterior !== txt) return diffHtml(anterior, txt);
+  let out = esc(txt);
+  cms.forEach(c => {
+    if (!c.trecho) return;
+    const t = esc(c.trecho), i = out.indexOf(t);
+    if (i < 0 || /<mark[^>]*>[^<]*$/.test(out.slice(0, i))) return;
+    out = out.slice(0, i) + '<mark title="' + esc(c.autor + ': ' + c.texto) + '">' + t + '</mark>' + out.slice(i + t.length);
+  });
+  return out;
+}
+
+function diffHtml(a, b) {
+  const A = a.split(/(\s+)/).filter(x => x !== ''), B = b.split(/(\s+)/).filter(x => x !== '');
+  const n = A.length, m = B.length, W = m + 1, dp = new Int32Array((n + 1) * W);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i * W + j] = A[i] === B[j] ? dp[(i + 1) * W + j + 1] + 1 : Math.max(dp[(i + 1) * W + j], dp[i * W + j + 1]);
+  const ops = [];
+  let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (A[i] === B[j]) { ops.push(['=', A[i]]); i++; j++; }
+    else if (dp[(i + 1) * W + j] >= dp[i * W + j + 1]) ops.push(['-', A[i++]]);
+    else ops.push(['+', B[j++]]);
+  }
+  while (i < n) ops.push(['-', A[i++]]);
+  while (j < m) ops.push(['+', B[j++]]);
+  // Junta trechos alterados vizinhos num bloco "antes" riscado + "depois" novo.
+  let out = '', k = 0;
+  const muda = x => x && x[0] !== '=';
+  while (k < ops.length) {
+    if (!muda(ops[k])) { out += esc(ops[k][1]); k++; continue; }
+    let del = '', ins = '';
+    while (k < ops.length && (muda(ops[k]) || (/^\s+$/.test(ops[k][1]) && muda(ops[k + 1]) && (del || ins)))) {
+      const [t, s] = ops[k];
+      if (t !== '+') del += s;
+      if (t !== '-') ins += s;
+      k++;
+    }
+    if (del.trim()) out += '<del>' + esc(del) + '</del>' + (ins.trim() ? ' ' : '');
+    if (ins.trim()) out += '<ins>' + esc(ins) + '</ins>';
+  }
+  return out;
+}
+
+function previa(p, v) {
+  const val = ch => v.secoes.filter(s => s.chave === ch).map(s => textoFinal(p, s)).filter(Boolean);
+  if (p.tipo === 'meta') {
+    const pri = val('principal')[0] || '';
+    const curto = pri.length > 125 ? esc(pri.slice(0, 125).trimEnd()) + '… <b style="color:#65676B">Ver mais</b>' : esc(pri);
+    const pag = p.pagina || 'FibraNet';
+    const temArte = val('arteTitulo').length || val('arteSub').length || val('arteSelo').length;
+    const arte = temArte
+      ? '<div class="pv-img pv-arte" style="background:' + esc(p.fundo || 'linear-gradient(135deg,#141414,#E4241A)') + '">' +
+        (val('arteSelo')[0] ? '<span class="a-selo">' + esc(val('arteSelo')[0]) + '</span>' : '') +
+        '<div class="a-h">' + esc(val('arteTitulo')[0] || '') + '</div>' + (val('arteSub')[0] ? '<div class="a-s">' + esc(val('arteSub')[0]) + '</div>' : '') +
+        (val('arteCta')[0] ? '<span class="a-cta">' + esc(val('arteCta')[0]) + '</span>' : '') + '</div>'
+      : '<div class="pv-img">Arte do anúncio</div>';
+    return '<div class="pv-meta"><div class="pv-h"><div class="pv-av">' + esc(pag[0]) + '</div><div><b>' + esc(pag) + '</b><small>Patrocinado</small></div></div><div class="pv-txt">' + curto + '</div>' + arte +
+      '<div class="pv-foot"><div><small>' + esc(p.dominio || 'fibranetbr.com.br') + '</small><b>' + esc(val('titulo')[0] || '') + '</b><span>' + esc(val('descricao')[0] || '') + '</span></div><span class="pv-cta">' + esc(val('cta')[0] || 'Saiba mais') + '</span></div></div>';
+  }
+  if (p.tipo === 'google') return '<div class="pv-g"><small><b>Patrocinado</b></small><div class="u">fibranetbr.com.br</div><div class="h">' + esc(val('titulo').join(' | ')) + '</div><div class="d">' + esc(val('descricao').join(' ')) + '</div></div>';
+  if (p.tipo === 'whatsapp') { const m = val('mensagem')[0]; return m ? '<div class="pv-wa"><div>' + esc(m) + '<small>10:32</small></div></div>' : ''; }
+  if (p.tipo === 'email') return '<div class="pv-em"><b>FibraNet</b><b>' + esc(val('assunto')[0] || '') + '</b><div class="p">' + esc(val('preheader')[0] || '') + '</div></div>';
+  return '';
+}
+
+/* ---------- barra de parecer ---------- */
+function renderDecide(id) {
+  let lista = visiveis(), i = lista.findIndex(p => p.id === id); const p = pecas[id];
+  if (i < 0) { lista = [p]; i = 0; }
+  const prev = lista[i - 1], next = lista[i + 1];
+  const atual = versaoAberta(p) === ultima(p), s = st(id);
+  let h = '<div class="decide-in"><div class="nav-wrap" style="display:contents">' +
+    '<button class="nav-r" ' + (prev ? 'onclick="ir(\'/p/' + prev.id + '\')"' : 'disabled') + ' aria-label="Peça anterior">‹</button>' +
+    '<span class="pos">' + (i + 1) + ' de ' + lista.length + '</span>' +
+    '<button class="nav-r" ' + (next ? 'onclick="ir(\'/p/' + next.id + '\')"' : 'disabled') + ' aria-label="Próxima peça">›</button></div><span class="sp"></span>';
+  if (atual) {
+    h += '<span class="decide-lbl">Seu parecer</span>' + ST_BTN.map(b => '<button class="st-btn' + (s === b[0] ? ' on' : '') + '" data-s="' + b[0] + '" onclick="parecer(\'' + id + '\',\'' + b[0] + '\')"><i>' + b[1] + '</i>' + b[2] + '</button>').join('');
+  } else {
+    h += '<span class="pos">Volte para a versão atual para dar seu parecer.</span>';
+  }
+  h += '</div>';
+  const bar = $('#decide'); bar.innerHTML = h; bar.hidden = false;
+}
+function trocaVersao(id, i) { verVersao[id] = i; renderPeca(id); }
+
+/* ---------- ações ---------- */
+async function setStatus(id, s) {
+  statusMap[K(id)] = s;
+  renderSide(id);
+  if (location.hash.indexOf('/p/' + id) >= 0) renderPeca(id);
+  return sbPost('post_status', { client_slug: SLUG, post_key: K(id), status: s, updated_at: new Date().toISOString() }, true);
+}
+function proximaPendente(id) {
+  const lista = visiveis(), i = lista.findIndex(x => x.id === id);
+  return lista.slice(i + 1).concat(lista.slice(0, i)).find(x => pendente(x.id));
+}
+async function parecer(id, s) {
+  const p = pecas[id], vAtual = ultima(p) + 1;
+  if (st(id) === s) { await setStatus(id, ''); toast('Parecer desfeito'); return; }
+  const txt = $('#cmTxt').value.trim();
+  if (s === 'aprovado') {
+    const faltaEscolha = p.versoes[ultima(p)].secoes.some(x => x.opcoes && escolhaDe(p, x) == null);
+    if (faltaEscolha && !confirm('Tem uma parte com opção A e B sem escolha. Aprovar mesmo assim? (Vamos considerar a opção A.)')) return;
+    if (txt && !(await enviarComentario(id))) return;
+    if (!(await setStatus(id, 'aprovado'))) return;
+    const prox = proximaPendente(id);
+    toast(prox ? 'Aprovado ✓ Indo para a próxima' : 'Aprovado ✓ Tudo avaliado, obrigada!');
+    setTimeout(() => ir(prox ? '/p/' + prox.id : ''), 700);
+    return;
+  }
+  // Em ajuste e Não aprovado pedem um comentário
+  const temComentario = (comentarios[K(id)] || []).some(c => (c.versao || 1) === vAtual);
+  if (!txt && !temComentario) {
+    const t = $('#cmTxt');
+    t.placeholder = s === 'ajustes' ? 'Conte o que precisa ajustar…' : 'Conte por que não foi aprovado…';
+    t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.focus();
+    toast(s === 'ajustes' ? 'Escreva o que precisa ajustar e clique de novo em “Em ajuste”.' : 'Escreva o motivo e clique de novo em “Não aprovado”.');
+    return;
+  }
+  if (txt && !(await enviarComentario(id, ST_LABEL[s]))) return;
+  if (!(await setStatus(id, s))) return;
+  toast(s === 'ajustes' ? 'Ajuste enviado para a V4' : 'Parecer enviado para a V4');
+}
+async function enviarComentario(id, motivo) {
+  const txt = $('#cmTxt').value.trim(); if (!txt) { $('#cmTxt').focus(); return false; }
+  const autor = $('#cmAutor').value.trim(); if (autor) ls.set('cp-autor', autor);
+  const p = pecas[id];
+  const c = { versao: ultima(p) + 1, motivo: motivo || '', trecho: trechoPendente ? trechoPendente.texto : '', texto: txt, autor: autor || (isAdm ? 'V4' : 'Cliente'), data: new Date().toISOString() };
+  const ok = await sbPost('post_comments', { client_slug: SLUG, post_key: K(id), author: c.autor, comment_text: montarComentario(c) });
+  if (!ok) return false;
+  (comentarios[K(id)] = comentarios[K(id)] || []).push(c);
+  trechoPendente = null;
+  verVersao[id] = ultima(p);
+  renderPeca(id); renderSide(id);
+  if (!motivo) toast('Comentário enviado');
+  return true;
+}
+function escolher(id, si, oi) {
+  const p = pecas[id], sec = p.versoes[ultima(p)].secoes[si];
+  const e = escolhas[K(id)] = escolhas[K(id)] || {};
+  e[sec.nome] = oi;
+  renderPeca(id);
+  campo(id, 'escolhas', JSON.stringify(e));
+}
+
+/* ---------- comentar trecho selecionado ---------- */
+const selBtn = $('#selBtn');
+function esconderSelBtn() { selBtn.hidden = true; }
+function checarSelecao() {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed) { esconderSelBtn(); return; }
+  const txt = sel.toString().trim();
+  const no = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
+  const bloco = no && no.closest('.txt');
+  if (!bloco || txt.length < 2 || !$('#doc')) { esconderSelBtn(); return; }
+  const r = sel.getRangeAt(0).getBoundingClientRect();
+  selBtn.style.top = Math.min(window.innerHeight - 140, r.bottom + 8) + 'px';
+  selBtn.style.left = Math.max(10, Math.min(window.innerWidth - 230, r.left)) + 'px';
+  selBtn.hidden = false;
+  selBtn._trecho = { texto: txt.replace(/\s+/g, ' ').slice(0, 300) };
+}
+document.addEventListener('mouseup', () => setTimeout(checarSelecao, 10));
+document.addEventListener('touchend', () => setTimeout(checarSelecao, 300));
+document.addEventListener('selectionchange', () => { const s = window.getSelection(); if (!s || s.isCollapsed) setTimeout(() => { const s2 = window.getSelection(); if (!s2 || s2.isCollapsed) esconderSelBtn(); }, 200); });
+selBtn.addEventListener('mousedown', e => e.preventDefault());
+selBtn.addEventListener('click', () => {
+  trechoPendente = selBtn._trecho; esconderSelBtn();
+  window.getSelection().removeAllRanges();
+  renderTrecho();
+  const t = $('#cmTxt'); if (t) { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.focus(); }
+});
+function renderTrecho() {
+  const q = $('#cmQ'); if (!q) return;
+  q.innerHTML = trechoPendente ? '<div class="cm-q"><span>“' + esc(trechoPendente.texto) + '”</span><button onclick="trechoPendente=null;renderTrecho()" title="Tirar o trecho">✕</button></div>' : '';
+}
+
+/* ---------- ajustes e reprovações ---------- */
+function renderAjustes() {
+  $('#decide').hidden = true;
+  const lista = visiveis().filter(p => st(p.id) === 'ajustes' || st(p.id) === 'naoaprova');
+  let h = '<div class="eyebrow">FibraNet · Portal de Copy</div><h1 class="pc-h1">Ajustes e reprovações</h1><p style="color:var(--muted);margin:-6px 0 18px">Peças marcadas como Em ajuste ou Não aprovado, com os comentários da versão atual.</p>' + barraFiltro(lista.length);
+  h += '<div class="no-print" style="margin-bottom:18px"><button class="btn line sm" onclick="window.print()">🖨 Baixar em PDF</button></div>';
+  if (!lista.length) h += '<div class="empty">Nenhum ajuste pendente.</div>';
+  lista.forEach(p => {
+    const v = ultima(p) + 1, s = st(p.id);
+    const cms = (comentarios[K(p.id)] || []).filter(c => (c.versao || 1) === v);
+    h += '<div class="card aj"><div class="pc-top"><span class="eyebrow">' + TIPOS[p.tipo].nome + ' · versão ' + v + '</span><span class="pill s-' + s + '">' + ST_LABEL[s] + '</span></div><h3>' + esc(p.titulo) + '</h3>' +
+      (cms.length ? cms.map(c => '<div class="cm"><div class="cm-a"><b>' + esc(c.autor || 'Sem nome') + '</b> · ' + fmtDH(c.data) + '</div>' + (c.trecho ? '<div class="cm-q"><span>“' + esc(c.trecho) + '”</span></div>' : '') + esc(c.texto) + '</div>').join('') : '<div class="cm">Sem comentário escrito.</div>') +
+      '<div class="no-print" style="margin-top:12px"><button class="btn line sm" onclick="ir(\'/p/' + p.id + '\')">Abrir peça</button></div></div>';
+  });
+  $('#main').innerHTML = h;
+}
+
+/* ---------- link e mensagem (V4) ---------- */
+const linkCliente = () => location.origin + location.pathname;
+function mensagemWhats() {
+  const lista = Object.values(pecas).filter(p => !p.removido && !p.rascunho);
+  const pend = lista.filter(p => pendente(p.id));
+  return 'Oie, Fábio! Tudo bem? As copies da FibraNet estão no portal para avaliação:\n' + linkCliente() + '\n\n' +
+    (pend.length ? 'Aguardando vocês (' + pend.length + '):\n' + pend.map(p => '• ' + p.titulo + (p.versoes.length > 1 ? ' (versão ' + p.versoes.length + ')' : '')).join('\n') + '\n\n' : '') +
+    'É só abrir, comentar o que quiser (dá para selecionar um trecho) e marcar Aprovado, Em ajuste ou Não aprovado. Qualquer dúvida, me chama!';
+}
+function copiar(txt, msg) {
+  const fim = () => toast(msg);
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(fim, () => fallback());
+  else fallback();
+  function fallback() { const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); fim(); } catch (e) { prompt('Copie:', txt); } t.remove(); }
+}
+
+/* ---------- editor (V4) ---------- */
+let edId = null;
+function abrirEditor(id) {
+  if (!isAdm) return;
+  edId = id || null;
+  const p = id ? pecas[id] : { tipo: 'meta', titulo: '', entrega: '', rascunho: true, contexto: {}, versoes: [{ secoes: clone(MODELOS.meta).map(s => Object.assign(s, { texto: '' })) }] };
+  const v = p.versoes[ultima(p)], c = p.contexto || {};
+  const inp = (rot, idc, val, full) => '<div' + (full ? ' class="full"' : '') + '><label class="f">' + rot + '</label><input id="' + idc + '" value="' + esc(val) + '"></div>';
+  let h = '<div class="mbox"><div class="eyebrow">Modo V4</div><h2>' + (id ? 'Editar peça' : 'Nova peça') + '</h2><div class="fg">' +
+    inp('Título da peça', 'edTitulo', p.titulo, true) +
+    '<div><label class="f">Tipo</label><select id="edTipo" onchange="trocaModelo()">' + ORDEM.map(t => '<option value="' + t + '"' + (t === p.tipo ? ' selected' : '') + '>' + TIPOS[t].nome + '</option>').join('') + '</select></div>' +
+    '<div><label class="f">Data (entrega prevista)</label><input id="edEntrega" type="date" value="' + esc(p.entrega || '') + '"></div>' +
+    inp('Situação atual', 'edSit', c.situacao) + inp('Mecanismo', 'edMec', c.mecanismo) +
+    inp('Resultado esperado', 'edRes', c.resultado) + inp('Objetivo', 'edObj', c.objetivo) +
+    inp('Para quem', 'edPub', c.publico) + inp('Onde vai aparecer', 'edCanal', c.canal) +
+    inp('Observação', 'edObs', c.observacao, true) +
+    '<div class="full"><label class="tgl"><input type="checkbox" id="edRasc"' + (p.rascunho ? ' checked' : '') + '> Rascunho (só a V4 vê; desmarque para liberar ao cliente)</label></div></div>' +
+    '<h3 class="ed-h">Partes do texto</h3><div style="font-size:13px;color:var(--muted)">Preencha a “Opção B” só quando quiser que o cliente escolha entre duas versões.</div>' +
+    '<div id="edSecs"></div><button class="btn line sm" style="margin-top:10px" onclick="addSecao()">+ Adicionar parte</button>' +
+    (id ? '<h3 class="ed-h">O que mudou</h3><div style="font-size:13px;color:var(--muted);margin-bottom:6px">Aparece para o cliente quando você salva como nova versão.</div><input id="edNota" placeholder="Ex.: Ajustei o título como a FibraNet pediu.">' : '') +
+    '<div class="m-act"><button class="btn ghost" onclick="fecharEditor()">Cancelar</button>' +
+    (id ? '<button class="btn line" onclick="salvarEditor(\'corrigir\')" title="Corrige a versão atual sem criar outra">Salvar na versão atual</button><button class="btn red" onclick="salvarEditor(\'nova\')">Salvar como nova versão</button>'
+        : '<button class="btn red" onclick="salvarEditor(\'criar\')">Criar peça</button>') + '</div></div>';
+  const m = $('#modal'); m.innerHTML = h; m.hidden = false;
+  renderSecoesForm(v.secoes);
+}
+function fecharEditor() { $('#modal').hidden = true; }
+$('#modal').addEventListener('mousedown', e => { if (e.target.id === 'modal') fecharEditor(); });
+function renderSecoesForm(secs) {
+  $('#edSecs').innerHTML = secs.map((s, i) => '<div class="ed-sec"><div class="ed-row">' +
+    '<div><label class="f">Nome da parte</label><input class="s-nome" value="' + esc(s.nome) + '"></div>' +
+    '<div><label class="f">Usar na prévia como</label><select class="s-chave">' + Object.keys(CHAVES).map(k => '<option value="' + k + '"' + ((s.chave || '') === k ? ' selected' : '') + '>' + CHAVES[k] + '</option>').join('') + '</select></div>' +
+    '<div><label class="f">Limite</label><input class="s-lim" type="number" min="0" value="' + (s.limite || '') + '"></div>' +
+    '<button class="btn ghost sm" onclick="remSecao(' + i + ')" title="Remover parte">✕</button></div>' +
+    '<input type="hidden" class="s-dica" value="' + (s.dica ? 1 : '') + '">' +
+    '<label class="f">Texto' + (s.opcoes ? ' (opção A)' : '') + '</label><textarea class="s-a" rows="3">' + esc(s.opcoes ? s.opcoes[0] : s.texto) + '</textarea>' +
+    '<label class="f" style="margin-top:8px">Opção B (opcional)</label><textarea class="s-b" rows="2" style="min-height:44px">' + esc(s.opcoes ? s.opcoes[1] || '' : '') + '</textarea></div>').join('');
+}
+function lerSecoesForm() {
+  return [...document.querySelectorAll('#edSecs .ed-sec')].map(el => {
+    const g = c => el.querySelector(c).value;
+    const s = { nome: g('.s-nome').trim() || 'Texto' };
+    if (g('.s-chave')) s.chave = g('.s-chave');
+    if (+g('.s-lim')) s.limite = +g('.s-lim');
+    if (g('.s-dica')) s.dica = true;
+    const a = g('.s-a'), b = g('.s-b');
+    if (b.trim()) s.opcoes = [a, b]; else s.texto = a;
+    return s;
+  });
+}
+function addSecao() { const s = lerSecoesForm(); s.push({ nome: 'Nova parte', texto: '' }); renderSecoesForm(s); }
+function remSecao(i) { const s = lerSecoesForm(); s.splice(i, 1); renderSecoesForm(s); }
+function trocaModelo() {
+  const atual = lerSecoesForm();
+  const vazio = atual.every(s => !(s.texto || '').trim() && !s.opcoes);
+  if (vazio || confirm('Trocar as partes pelo modelo deste tipo? O texto preenchido será apagado.')) renderSecoesForm(clone(MODELOS[$('#edTipo').value]).map(s => Object.assign(s, { texto: '' })));
+}
+async function salvarEditor(modo) {
+  const titulo = $('#edTitulo').value.trim(); if (!titulo) { $('#edTitulo').focus(); toast('Dê um título para a peça'); return; }
+  const secoes = lerSecoesForm(); if (!secoes.length) { toast('Adicione pelo menos uma parte'); return; }
+  let p;
+  if (modo === 'criar') {
+    const id = titulo.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) + '-' + Date.now().toString(36);
+    p = { id, contexto: {}, versoes: [{ data: hoje(), nota: '', secoes }] };
+  } else {
+    p = clone(pecas[edId]);
+    const nota = ($('#edNota') && $('#edNota').value.trim()) || '';
+    if (modo === 'nova') p.versoes.push({ data: hoje(), nota, secoes });
+    else { const v = p.versoes[ultima(p)]; v.secoes = secoes; if (nota) v.nota = nota; }
+  }
+  const g = s => $(s).value.trim();
+  Object.assign(p, { titulo, tipo: $('#edTipo').value, entrega: $('#edEntrega').value, rascunho: $('#edRasc').checked,
+    contexto: Object.assign({}, p.contexto, { situacao: g('#edSit'), mecanismo: g('#edMec'), resultado: g('#edRes'), objetivo: g('#edObj'), publico: g('#edPub'), canal: g('#edCanal'), observacao: g('#edObs') }) });
+  if (!(await campo(p.id, 'peca', JSON.stringify(p)))) return;
+  pecas[p.id] = p;
+  delete verVersao[p.id];
+  if (modo === 'nova') await admPosNovaVersao(p);
+  fecharEditor();
+  toast(modo === 'nova' ? 'Nova versão publicada' : 'Peça salva');
+  if (location.hash === '#/p/' + p.id) rota(); else ir('/p/' + p.id);
+}
+async function removerPeca(id) {
+  if (!confirm('Remover esta peça do portal? Ela some para o cliente também.')) return;
+  const p = clone(pecas[id]); p.removido = true;
+  if (!(await campo(id, 'peca', JSON.stringify(p)))) return;
+  pecas[id] = p; toast('Peça removida'); ir('');
+}
+
+/* ---------- MODO ADM V4 (13/11/2026): mesmos botões do portal de social media ----------
+   Painel da equipe na Home, status manuais (inclui "Aprovação de ajustes"), liberar/voltar rascunho,
+   copiar link direto e texto da peça, mudar data, liberar tudo. O cliente continua vendo o portal igual. */
+ST_LABEL.aprovajuste = 'Aprovação de ajustes';
+const pendente = id => !st(id) || st(id) === 'aprovajuste';
+contagem = function (lista) {
+  const n = { '': 0, aprovado: 0, ajustes: 0, naoaprova: 0, aprovajuste: 0 };
+  lista.forEach(p => { const s = st(p.id); n[s] = (n[s] || 0) + 1; });
+  n[''] += n.aprovajuste;
+  return n;
+};
+const linkPeca = id => linkCliente() + '#/p/' + id;
+const _msgOrig = mensagemWhats;
+mensagemWhats = function () {
+  const abre = _msgOrig().split('\n')[0];
+  const lista = Object.values(pecas).filter(p => !p.removido && !p.rascunho);
+  const novas = lista.filter(p => !st(p.id)), aj = lista.filter(p => st(p.id) === 'aprovajuste');
+  const linha = p => '• ' + p.titulo + (p.versoes.length > 1 ? ' (versão ' + p.versoes.length + ')' : '') + '\n' + linkPeca(p.id);
+  return abre + '\n' + linkCliente() + '\n\n' +
+    (novas.length ? 'Para avaliar (' + novas.length + '):\n' + novas.map(linha).join('\n') + '\n\n' : '') +
+    (aj.length ? 'Ajustes feitos, para aprovar (' + aj.length + '):\n' + aj.map(linha).join('\n') + '\n\n' : '') +
+    'É só abrir, comentar o que quiser (dá para selecionar um trecho) e marcar Aprovado, Em ajuste ou Não aprovado. Qualquer dúvida, me chama ❤️';
+};
+
+/* estilos do modo adm */
+(function () {
+  const css = '.pill.s-aprovajuste{background:rgba(37,99,235,.10);border-color:#2563EB;color:#2563EB}' +
+    '.adm-panel{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin:0 0 22px}@media(max-width:860px){.adm-panel{grid-template-columns:1fr}}' +
+    '.adm-box{background:var(--card,#fff);border:1px solid var(--line,#e5e5e5);border-radius:14px;padding:18px}' +
+    '.adm-box h2{font-size:17px;margin:0 0 4px}.adm-box .sub{font-size:13px;color:var(--muted);margin:0 0 12px}' +
+    '.adm-grp{margin-top:12px}.adm-grp-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}' +
+    '.adm-task{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:9px 12px;margin-bottom:6px;cursor:pointer;color:inherit;font:inherit}' +
+    '.adm-task:hover{border-color:var(--red)}.adm-task span{flex:1;min-width:0}.adm-task b{display:block;font-size:14px}.adm-task small{color:var(--muted);font-size:12px}.adm-task i{font-style:normal;color:var(--red);font-weight:700;font-size:13px;white-space:nowrap}' +
+    '.adm-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line,#e5e5e5);padding:9px 0;font-size:14px}.adm-row b{font-size:20px}' +
+    '.adm-msg{white-space:pre-wrap;font-size:12.5px;background:var(--bg,#f6f6f6);border-radius:10px;padding:10px;margin:12px 0;max-height:180px;overflow:auto}' +
+    '.adm-act{display:flex;flex-wrap:wrap;gap:8px}.adm-ok{color:var(--safe);font-size:14px;padding:8px 0}' +
+    '.adm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:rgba(37,99,235,.06);border:1px dashed #2563EB;border-radius:12px;padding:10px 12px;margin:0 0 16px}' +
+    '.adm-bar .lbl{font-size:12px;font-weight:700;color:#2563EB;letter-spacing:.04em;margin-right:4px}' +
+    '.st-btn[data-s="aprovajuste"].on{background:#2563EB;border-color:#2563EB;color:#fff}.st-btn[data-s=""].on{background:var(--text);color:var(--bg)}';
+  const el = document.createElement('style'); el.textContent = css; document.head.appendChild(el);
+})();
+
+/* Home: Painel da equipe */
+const _homeOrig = renderHome;
+renderHome = function () {
+  _homeOrig();
+  if (!isAdm) return;
+  const todas = Object.values(pecas).filter(p => !p.removido && passaFiltro(p));
+  const aj = todas.filter(p => !p.rascunho && (st(p.id) === 'ajustes' || st(p.id) === 'naoaprova'));
+  const rasc = todas.filter(p => p.rascunho);
+  const novas = todas.filter(p => !p.rascunho && !st(p.id)), apaj = todas.filter(p => !p.rascunho && st(p.id) === 'aprovajuste');
+  const ult = p => { const c = (comentarios[K(p.id)] || []).slice(-1)[0]; return c ? c.texto.slice(0, 80) : ''; };
+  const grupo = (titulo, itens, sub, cta) => itens.length ? '<div class="adm-grp"><div class="adm-grp-h">' + titulo + ' · ' + itens.length + '</div>' +
+    itens.map(p => '<button class="adm-task" onclick="ir(\'/p/' + p.id + '\')"><span><b>' + esc(p.titulo) + '</b><small>' + esc(sub(p)) + '</small></span><i>' + cta + ' →</i></button>').join('') + '</div>' : '';
+  const todo = grupo('Voltou com ajuste do cliente', aj, p => ST_LABEL[st(p.id)] + (ult(p) ? ' · “' + ult(p) + '”' : ''), 'Ajustar') +
+    grupo('Em rascunho, falta liberar', rasc, p => TIPOS[p.tipo].nome + (rotuloData(p) ? ' · ' + rotuloData(p) : ''), 'Revisar');
+  const msg = (novas.length || apaj.length) ? mensagemWhats() : '';
+  const painel = '<div class="adm-panel">' +
+    '<div class="adm-box"><h2>O que fazer agora</h2><p class="sub">Primeiro os ajustes do cliente, depois o que ainda está em rascunho.</p>' +
+      (todo || '<div class="adm-ok">Tudo em dia por aqui ✓</div>') +
+      (rasc.length ? '<div class="adm-act" style="margin-top:12px"><button class="btn line sm" onclick="admLiberarTudo()">Liberar os ' + rasc.length + ' rascunhos para o cliente</button></div>' : '') + '</div>' +
+    '<div class="adm-box"><h2>Esperando o cliente</h2><p class="sub">O que já está com o cliente.</p>' +
+      '<div class="adm-row"><span>Para avaliar</span><b>' + novas.length + '</b></div>' +
+      '<div class="adm-row"><span>Aprovação de ajustes</span><b>' + apaj.length + '</b></div>' +
+      (msg ? '<div class="adm-msg" id="admMsg">' + esc(msg) + '</div>' : '<div class="adm-ok">Nada parado com o cliente ✓</div>') +
+      '<div class="adm-act">' + (msg ? '<button class="btn red sm" onclick="copiar(document.getElementById(\'admMsg\').textContent,\'Mensagem copiada, é só colar no WhatsApp\')">Copiar mensagem</button>' : '') +
+      '<button class="btn line sm" onclick="copiar(linkCliente(),\'Link do cliente copiado\')">Copiar link do cliente</button></div></div></div>';
+  const nota = document.querySelector('#main .adm-note');
+  if (nota) { nota.innerHTML = '<b>Modo adm · só você vê.</b> Painel da equipe com tudo que precisa de você. Rascunhos só aparecem aqui até você liberar.'; nota.insertAdjacentHTML('afterend', painel); }
+  else document.querySelector('#main').insertAdjacentHTML('afterbegin', painel);
+};
+
+/* Peça: barra de ações da V4 */
+const _pecaOrig = renderPeca;
+renderPeca = function (id) {
+  _pecaOrig(id);
+  if (!isAdm) return;
+  const p = pecas[id];
+  const bar = '<div class="adm-bar no-print"><span class="lbl">V4</span>' +
+    (p.rascunho ? '<button class="btn red sm" onclick="admRascunho(\'' + id + '\',false)">Liberar para o cliente</button>' : '<button class="btn line sm" onclick="admRascunho(\'' + id + '\',true)">Voltar para rascunho</button>') +
+    '<button class="btn line sm" onclick="copiar(linkPeca(\'' + id + '\'),\'Link direto da peça copiado\')">Copiar link direto</button>' +
+    '<button class="btn line sm" onclick="admCopiaTexto(\'' + id + '\')">Copiar texto da peça</button>' +
+    '<button class="btn line sm" onclick="admMudaData(\'' + id + '\')">Mudar data</button></div>';
+  const meta = document.querySelector('#main .pc-meta');
+  if (meta) meta.insertAdjacentHTML('afterend', bar);
+};
+
+/* Barra de baixo: no adm, status manuais sem exigir comentário */
+const _decideOrig = renderDecide;
+const ST_ADM = [['aprovado', '✓', 'Aprovado'], ['ajustes', '↻', 'Em ajuste'], ['naoaprova', '✕', 'Não aprovado'], ['aprovajuste', '⟳', 'Aprovação de ajustes'], ['', '○', 'Pendente']];
+renderDecide = function (id) {
+  _decideOrig(id);
+  if (!isAdm) return;
+  const bar = $('#decide'), sp = bar.querySelector('.sp'); if (!sp) return;
+  while (sp.nextSibling) sp.nextSibling.remove();
+  const s = st(id);
+  sp.insertAdjacentHTML('afterend', '<span class="decide-lbl">Marcar como</span>' + ST_ADM.map(b => '<button class="st-btn' + (s === b[0] ? ' on' : '') + '" data-s="' + b[0] + '" onclick="admStatus(\'' + id + '\',\'' + b[0] + '\')"><i>' + b[1] + '</i>' + b[2] + '</button>').join(''));
+};
+
+async function admStatus(id, s) {
+  if (st(id) === s) return;
+  if (await setStatus(id, s)) toast('Status: ' + (ST_LABEL[s] || 'Pendente'));
+}
+async function admSalvaPeca(p, ok) {
+  if (!(await campo(p.id, 'peca', JSON.stringify(p)))) return false;
+  pecas[p.id] = p; toast(ok); rota(); return true;
+}
+function admRascunho(id, r) {
+  if (!r && !confirm('Liberar esta peça para o cliente ver no portal?')) return;
+  const p = clone(pecas[id]); p.rascunho = r;
+  admSalvaPeca(p, r ? 'Voltou para rascunho' : 'Liberada para o cliente');
+}
+async function admLiberarTudo() {
+  const rasc = Object.values(pecas).filter(p => !p.removido && p.rascunho && passaFiltro(p));
+  if (!rasc.length || !confirm('Liberar ' + rasc.length + ' peças em rascunho para o cliente?')) return;
+  let ok = 0;
+  for (const p0 of rasc) { const p = clone(p0); p.rascunho = false; if (await campo(p.id, 'peca', JSON.stringify(p))) { pecas[p.id] = p; ok++; } }
+  toast(ok + ' peças liberadas para o cliente'); rota();
+}
+function admMudaData(id) {
+  const atual = pecas[id].entrega || '';
+  const v = prompt('Nova data de entrega (DD/MM/AAAA). Deixe vazio para tirar a data.', atual ? atual.split('-').reverse().join('/') : '');
+  if (v === null) return;
+  let iso = '';
+  if (v.trim()) { const m = v.trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/); if (!m) { toast('Use o formato DD/MM/AAAA'); return; } iso = m[3] + '-' + m[2].padStart(2, '0') + '-' + m[1].padStart(2, '0'); }
+  const p = clone(pecas[id]); p.entrega = iso;
+  admSalvaPeca(p, iso ? 'Data alterada para ' + fmtD(iso) : 'Data removida');
+}
+function admCopiaTexto(id) {
+  const p = pecas[id], v = p.versoes[ultima(p)];
+  const t = p.titulo + '\n\n' + v.secoes.map(sec => sec.nome.toUpperCase() + '\n' + (sec.opcoes ? sec.opcoes.map((o, i) => 'Opção ' + 'AB'[i] + ': ' + o).join('\n') : (sec.texto || ''))).join('\n\n');
+  copiar(t, 'Texto da peça copiado');
+}
+/* nova versão (ajuste feito) = status "Aprovação de ajustes" + comentário com o que mudou e a data do pedido */
+async function admPosNovaVersao(p) {
+  await setStatus(p.id, 'aprovajuste');
+  const v = p.versoes[ultima(p)], cms = comentarios[K(p.id)] || [];
+  const pedido = cms.filter(c => c.autor !== 'V4' && (c.versao || 1) < p.versoes.length).slice(-1)[0];
+  const txt = 'Ajuste feito' + (v.nota ? ': ' + v.nota : '') + (pedido ? ' (pedido em ' + fmtD(pedido.data) + ')' : '') + '. Pode conferir a versão ' + p.versoes.length + '?';
+  const c = { versao: p.versoes.length, motivo: '', trecho: '', texto: txt, autor: 'V4', data: new Date().toISOString() };
+  if (await sbPost('post_comments', { client_slug: SLUG, post_key: K(p.id), author: 'V4', comment_text: montarComentario(c) })) (comentarios[K(p.id)] = comentarios[K(p.id)] || []).push(c);
+}
+
+carregar();
+</script>
+</body>
+</html>

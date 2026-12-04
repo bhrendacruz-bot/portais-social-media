@@ -1,0 +1,2131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lumina Clinic · Portal de Copy</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@75..100,400;75..100,500;75..100,600;75..100,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --surface:#F7F5F2; --soft:#FAFAF8; --strong:#FFFFFF;
+  --text:#141414; --muted:#6B6459; --line:rgba(20,15,10,.14);
+  --red:#E4241A; --red-soft:rgba(228,36,26,.09); --red-ink:#C21A12;
+  --safe:#1F9254; --care:#B4790C; --danger:#D64545;
+  --safe-soft:rgba(31,146,84,.12); --care-soft:rgba(180,121,12,.13); --danger-soft:rgba(214,69,69,.12);
+  --mark:#FFF0B8; --ins:#D9F5E6; --ins-ink:#0D6B43; --del:#FCE3E3; --del-ink:#9B2C2C;
+  --shadow:0 12px 32px rgba(20,15,10,.08); --r:24px;
+}
+:root[data-theme="dark"]{
+  --bg:#121212; --surface:#1E1E1E; --soft:#181818; --strong:#1A1A1A;
+  --text:#F2F2F2; --muted:rgba(242,242,242,.62); --line:rgba(255,255,255,.12);
+  --red:#FF3B57; --red-soft:rgba(255,59,87,.14); --red-ink:#FF6B80;
+  --safe:#34D399; --care:#F5B942; --danger:#FF6B6B;
+  --safe-soft:rgba(52,211,153,.14); --care-soft:rgba(245,185,66,.14); --danger-soft:rgba(255,107,107,.14);
+  --mark:rgba(245,185,66,.3); --ins:rgba(52,211,153,.2); --ins-ink:#6EE7B7; --del:rgba(255,107,107,.18); --del-ink:#FCA5A5;
+  --shadow:0 12px 32px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:500 15px/1.55 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;min-height:100vh;transition:background .25s,color .25s}
+h1,h2,h3{font-stretch:80%;font-weight:700;letter-spacing:-.02em;margin:0}
+button{font:inherit;cursor:pointer;color:inherit}
+a{color:var(--red)}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+
+/* ===== barra lateral ===== */
+.side{width:256px;flex:none;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;border-right:1px solid var(--line);background:var(--strong)}
+.brand{display:flex;align-items:center;gap:12px;padding:18px 18px 16px;border-bottom:1px solid var(--line)}
+.brand-img{display:block;height:44px;width:auto;max-width:150px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:4px 8px;flex:none}
+.brand-img.cheio{padding:0;width:44px;object-fit:cover}
+.mtop .brand-img{height:32px;max-width:84px}
+.mtop .brand-img.cheio{width:32px}
+.brand-logo{border:1px solid var(--line);border-radius:10px;padding:6px 10px;font:800 19px/1 "IBM Plex Sans";font-stretch:90%;letter-spacing:-.03em;background:var(--strong)}
+.brand-logo span{color:var(--red)}
+.brand b{display:block;font-size:13.5px;line-height:1.2}
+.brand small{font-size:12px;color:var(--muted)}
+.side-scroll{flex:1;overflow:auto;padding:16px 10px}
+.side-lbl{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 12px;margin:4px 0 8px}
+.nav-btn{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:10px 12px;color:var(--muted);font-weight:500;font-size:14px;margin-bottom:2px}
+.nav-btn svg{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav-btn:hover{color:var(--text);background:var(--soft)}
+.nav-btn.active{background:var(--red-soft);color:var(--red);font-weight:600}
+.nav-btn .n{margin-left:auto;min-width:22px;text-align:center;background:var(--surface);color:var(--muted);font-size:11px;font-weight:700;border-radius:99px;padding:1px 7px}
+.nav-btn.active .n,.nav-btn .n.alerta{background:var(--red);color:#fff}
+.nav-btn .chev{margin-left:6px;font-size:13px;opacity:.5;transition:transform .2s}
+.nav-btn.open .chev{transform:rotate(90deg)}
+.sub{margin:2px 0 10px 21px;padding-left:12px;border-left:1.5px solid var(--line);display:grid;gap:1px}
+.item{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:7px 10px;font-size:13px;line-height:1.3;color:var(--muted);font-weight:500}
+.item:hover{background:var(--soft);color:var(--text)}
+.item.active{background:var(--soft);color:var(--text);font-weight:700}
+.item .it-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;border:1.5px solid var(--muted);opacity:.6}
+.dot.s-aprovado{background:var(--safe);border-color:var(--safe);opacity:1}
+.dot.s-ajustes{background:var(--care);border-color:var(--care);opacity:1}
+.dot.s-naoaprova{background:var(--danger);border-color:var(--danger);opacity:1}
+.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.pcard{display:flex;flex-direction:column;gap:8px;text-align:left;padding:20px 22px;border-radius:20px;cursor:pointer;transition:transform .15s,border-color .15s}
+.pcard:hover{transform:translateY(-2px);border-color:var(--text)}
+.pcard .num{font-size:11.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.pcard h3{font-size:22px;line-height:1.1}
+.pcard .trecho{font-size:13.5px;color:var(--muted);font-weight:400;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:40px}
+.pcard .rod{display:flex;align-items:center;justify-content:space-between;margin-top:6px;padding-top:12px;border-top:1px solid var(--line)}
+.pcard .abrir{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.voltar{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;margin-bottom:14px;font-size:13px;font-weight:600;color:var(--muted)}
+.voltar:hover{color:var(--red)}
+.tag-r{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.05em;color:var(--muted);border:1px dashed var(--muted);border-radius:6px;padding:0 5px;margin-left:5px;vertical-align:1px}
+.side-foot{border-top:1px solid var(--line);padding:12px 18px 14px;display:grid;gap:10px}
+.side-adm{display:grid;gap:6px;padding:12px 10px 4px;margin-top:16px;border-top:1px dashed var(--line)}
+.adm-pill{justify-self:start;background:var(--text);color:var(--bg);font-size:10.5px;font-weight:700;letter-spacing:.08em;border-radius:99px;padding:3px 10px;margin:0 2px 4px}
+.fbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;border:1px solid var(--line);background:var(--soft);border-radius:16px;padding:10px 14px;margin:0 0 20px}
+.fbar.on{border-color:var(--red);background:var(--red-soft)}
+.fbar-t{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.fbar-t svg{width:17px;height:17px;stroke:var(--red);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fbar select,.fbar input{width:auto;padding:7px 10px;font-size:13px;border-radius:10px;background:var(--strong)}
+.fbar label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);font-weight:600}
+.fbar-n{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:600}
+.data-tag{font-size:12px;color:var(--muted);font-weight:500}
+.theme{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700}
+.switch{width:46px;height:24px;border-radius:99px;border:1px solid var(--line);background:var(--surface);position:relative;padding:0}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--red);transition:.2s}
+:root[data-theme="dark"] .switch::after{left:25px}
+.v4{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);letter-spacing:.04em}
+.v4 i{display:grid;place-items:center;width:18px;height:18px;border-radius:4px;background:var(--red);color:#fff;font:800 9px/1 "IBM Plex Sans";font-style:normal}
+
+/* topo no celular */
+.mtop{display:none}
+
+/* ===== área principal ===== */
+main{flex:1;min-width:0;padding:40px 48px 140px}
+.wrap{max-width:1120px;margin:0 auto}
+.card{background:var(--strong);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;padding:11px 20px;font-weight:700;font-size:13.5px;border:1.5px solid transparent;transition:.15s;background:none}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{filter:brightness(.93)}
+.btn.dark{background:var(--text);color:var(--bg)}
+.btn.line{border-color:var(--line);color:var(--text);background:var(--strong)}
+.btn.line:hover{border-color:var(--text)}
+.btn.sm{padding:7px 14px;font-size:12.5px}
+.btn.ghost{color:var(--muted)}
+.btn.ghost:hover{color:var(--text)}
+
+/* home */
+.hero{padding:40px 36px 34px}
+.hero h1{font-size:clamp(30px,4.4vw,44px);line-height:1.02;margin:12px 0 14px}
+.hero p{color:var(--muted);max-width:660px;margin:0 0 22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.step{border:1px solid var(--line);border-radius:16px;padding:14px 16px;background:var(--soft);font-size:13px;line-height:1.5;color:var(--muted)}
+.step b{display:block;color:var(--text);font-size:13.5px;margin-bottom:2px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
+.stat{border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:var(--strong)}
+.stat b{display:block;font-size:30px;font-stretch:80%;line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted)}
+.stat.s-aprovado b{color:var(--safe)} .stat.s-ajustes b{color:var(--care)} .stat.s-naoaprova b{color:var(--danger)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.gcard{display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;cursor:pointer;transition:transform .15s}
+.gcard:hover{transform:translateY(-3px)}
+.ill{aspect-ratio:16/9;background:var(--soft);display:grid;place-items:center;border-bottom:1px solid var(--line)}
+.ill svg{width:46%;height:auto}
+.gbody{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.gbody h3{font-size:19px}
+.gbody p{margin:0;font-size:13.5px;color:var(--muted)}
+.gstat{margin-top:auto;padding-top:10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.gstat.ok{color:var(--safe)}
+.sec-h2{font-size:22px;margin:34px 0 14px}
+.empty{border:1px dashed var(--line);border-radius:18px;padding:30px;text-align:center;color:var(--muted)}
+.adm-note{border:1px dashed var(--line);background:var(--soft);border-radius:16px;padding:12px 16px;margin-bottom:18px;font-size:13.5px;color:var(--muted)}
+.adm-note b{color:var(--text)}
+
+/* peça */
+.pc-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.pc-h1{font-size:clamp(28px,3.6vw,38px);line-height:1.05;margin:10px 0 14px}
+.pc-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.pill{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:6px 12px;border:1.5px solid var(--line);color:var(--muted)}
+.pill.s-aprovado{background:var(--safe-soft);border-color:var(--safe);color:var(--safe)}
+.pill.s-ajustes{background:var(--care-soft);border-color:var(--care);color:var(--care)}
+.pill.s-naoaprova{background:var(--danger-soft);border-color:var(--danger);color:var(--danger)}
+.vers{display:inline-flex;border:1.5px solid var(--line);border-radius:99px;padding:3px}
+.vers button{border:0;background:none;border-radius:99px;padding:5px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
+.vers button.on{background:var(--text);color:var(--bg)}
+.tgl{display:inline-flex;align-items:center;gap:7px;font-size:13px;cursor:pointer;user-select:none}
+.tgl input{accent-color:var(--red);width:16px;height:16px;margin:0}
+.ctx{margin-bottom:18px;border-radius:20px}
+.ctx summary{padding:14px 20px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:var(--muted)}
+.ctx-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 24px;padding:0 20px 18px}
+.ctx-g div{font-size:14px}
+.ctx-g span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
+.vnote{border-left:3px solid var(--red);background:var(--red-soft);border-radius:0 14px 14px 0;padding:11px 16px;font-size:14px;margin-bottom:16px}
+.old-note{border-left:3px solid var(--care);background:var(--care-soft);border-radius:0 14px 14px 0;padding:11px 16px;font-size:14px;margin-bottom:16px}
+.pc-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;align-items:start}
+.doc{padding:8px 34px 24px}
+.sec{padding:20px 0;border-bottom:1px solid var(--line)}
+.sec:last-child{border-bottom:0}
+.sec-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.sec-n{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.cnt{margin-left:auto;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cnt.over{color:var(--danger);font-weight:700}
+.cnt.dica{color:var(--care);font-weight:600}
+.txt{font-size:17px;line-height:1.7;white-space:pre-wrap;word-wrap:break-word;font-weight:400}
+.txt mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px;cursor:help}
+.txt ins{background:var(--ins);color:var(--ins-ink);text-decoration:none;border-radius:3px}
+.txt del{background:var(--del);color:var(--del-ink);border-radius:3px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ab-h{font-size:13px;color:var(--muted);margin:-2px 0 10px}
+.opt{border:1.5px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.opt.on{border-color:var(--safe);background:var(--safe-soft)}
+.opt-l{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.opt .txt{font-size:16px;flex:1}
+.opt .btn{align-self:flex-start}
+
+.pc-side{display:grid;gap:16px;position:sticky;top:24px}
+.panel{padding:16px 18px;border-radius:20px}
+.panel-t{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:flex;justify-content:space-between}
+.cm-q{background:var(--mark);border-left:3px solid var(--care);border-radius:6px;padding:6px 10px;font-size:13px;margin-bottom:8px;display:flex;gap:8px}
+.cm-q span{flex:1;font-style:italic}
+.cm-q button{background:none;border:0;color:var(--muted);padding:0 2px}
+textarea,input,select{font:inherit;font-weight:400;color:var(--text);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;width:100%;background:var(--bg)}
+textarea:focus,input:focus,select:focus{outline:none;border-color:var(--red)}
+textarea{resize:vertical;min-height:80px}
+.cm-row{display:flex;gap:8px;margin-top:8px}
+.hint{font-size:12px;color:var(--muted);margin-top:8px}
+.cms{display:grid;gap:10px;margin-top:14px;max-height:440px;overflow:auto}
+.cm{border-top:1px solid var(--line);padding-top:10px;font-size:14px;font-weight:400}
+.cm-a{font-size:12px;color:var(--muted);margin-bottom:3px;font-weight:500}
+.cm-a b{color:var(--text)}
+.cm-old{opacity:.55}
+.cm-st{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:99px;padding:1px 7px;margin-left:4px}
+.cm-st.s-ajustes{background:var(--care-soft);color:var(--care)}
+.cm-st.s-naoaprova{background:var(--danger-soft);color:var(--danger)}
+
+/* prévias (simulam as plataformas, por isso cores fixas) */
+.pv-meta{border:1px solid #DADDE1;border-radius:12px;overflow:hidden;font:13px/1.4 system-ui,Arial,sans-serif;background:#fff;color:#050505}
+.pv-h{display:flex;gap:8px;align-items:center;padding:10px}
+.pv-av{width:32px;height:32px;border-radius:50%;background:#141414;color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+.pv-h b{display:block;font-size:13px}
+.pv-h small{color:#65676B;font-size:11px}
+.pv-txt{padding:0 10px 10px;white-space:pre-wrap}
+.pv-img{aspect-ratio:4/5;background:linear-gradient(135deg,#F2F2F2,#E5E5E5);display:grid;place-items:center;color:#777;font-size:12px}
+.pv-img.pv-arte{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+.pv-arte{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px;text-align:center}
+.pv-arte .a-h{font:700 18px/1.15 "IBM Plex Sans",sans-serif;font-stretch:85%}
+.pv-arte .a-s{font-size:12px;opacity:.92;max-width:90%}
+.pv-arte .a-selo{background:rgba(255,255,255,.95);color:#141414;text-shadow:none;border-radius:99px;padding:3px 10px;font-size:11px;font-weight:700}
+.pv-arte .a-cta{border:1.5px solid #fff;border-radius:8px;padding:5px 12px;font-size:12px;font-weight:600}
+.pv-foot{display:flex;align-items:center;gap:8px;background:#F0F2F5;padding:9px 10px}
+.pv-foot div{flex:1;min-width:0}
+.pv-foot small{display:block;color:#65676B;font-size:11px;text-transform:uppercase}
+.pv-foot b{display:block;font-size:14px}
+.pv-foot span{color:#65676B;font-size:12px}
+.pv-cta{background:#E4E6EB;border-radius:6px;padding:7px 10px;font-weight:600;font-size:13px;white-space:nowrap}
+.pv-g{font:14px/1.45 Arial,sans-serif;background:#fff;color:#202124;border-radius:12px;padding:12px}
+.pv-g .u{color:#4D5156;font-size:12px;margin-bottom:2px}
+.pv-g .h{color:#1A0DAB;font-size:18px;line-height:1.3;margin-bottom:3px}
+.pv-g .d{color:#4D5156}
+.pv-wa{background:#E7DED5;border-radius:12px;padding:14px}
+.pv-wa div{background:#fff;color:#111;border-radius:0 8px 8px 8px;padding:8px 10px;font:14px/1.45 system-ui,sans-serif;white-space:pre-wrap;max-width:92%}
+.pv-wa small{display:block;text-align:right;color:#8696A0;font-size:11px;margin-top:2px}
+.pv-em{border:1px solid #DADDE1;border-radius:12px;padding:12px;font:14px/1.4 system-ui,sans-serif;background:#fff;color:#202124}
+.pv-em b{display:block}
+.pv-em .p{color:#5F6368;font-size:13px}
+.pv-cap{font-size:12px;color:var(--muted);margin-top:8px}
+
+/* ===== barra de parecer ===== */
+.decide{position:fixed;left:256px;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 32px}
+.decide-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.decide-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.decide .sp{flex:1}
+.nav-r{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--strong);font-size:20px;display:grid;place-items:center;flex:none}
+.nav-r:disabled{opacity:.35;cursor:default}
+.pos{font-size:12.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+.st-btn{display:inline-flex;align-items:center;gap:7px;padding:12px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--strong);font-weight:700;font-size:13.5px;transition:.15s;white-space:nowrap}
+.st-btn i{font-style:normal;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:12px;border:1.5px solid currentColor}
+.st-btn[data-s="aprovado"]{color:var(--safe)}
+.st-btn[data-s="ajustes"]{color:var(--care)}
+.st-btn[data-s="naoaprova"]{color:var(--danger)}
+.st-btn:hover{border-color:currentColor}
+.st-btn.on[data-s="aprovado"]{background:var(--safe);border-color:var(--safe);color:#fff}
+.st-btn.on[data-s="ajustes"]{background:var(--care);border-color:var(--care);color:#fff}
+.st-btn.on[data-s="naoaprova"]{background:var(--danger);border-color:var(--danger);color:#fff}
+
+.sel-btn{position:fixed;z-index:50;background:var(--red);color:#fff;border:0;border-radius:99px;padding:9px 16px;font-size:13px;font-weight:700;box-shadow:0 8px 24px rgba(228,36,26,.35)}
+
+/* ajustes */
+.aj{padding:18px 22px;margin-bottom:14px;border-radius:20px}
+.aj h3{font-size:20px;margin:6px 0 6px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(10,10,10,.55);display:flex;justify-content:center;align-items:flex-start;padding:30px 16px;overflow:auto}
+.modal[hidden]{display:none}
+.mbox{background:var(--strong);border-radius:24px;width:100%;max-width:820px;padding:26px 28px}
+.mbox h2{font-size:26px;margin:4px 0 16px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg .full{grid-column:1/-1}
+label.f{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.ed-sec{border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;background:var(--soft)}
+.ed-row{display:grid;grid-template-columns:1fr 170px 90px auto;gap:8px;align-items:end;margin-bottom:8px}
+.m-act{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:20px}
+.ed-h{font-size:18px;margin:22px 0 4px}
+
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:70;max-width:90vw;text-align:center}
+#toast.on{opacity:1;transform:translateX(-50%)}
+.loading{padding:80px;text-align:center;color:var(--muted)}
+
+@media (max-width:1180px){ .pc-grid{grid-template-columns:1fr} .pc-side{position:static} main{padding:32px 28px 150px} }
+@media (max-width:900px){
+  body{flex-direction:column}
+  .mtop{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:30;padding:10px 16px;background:var(--strong);border-bottom:1px solid var(--line)}
+  .mtop .brand-logo{font-size:16px;padding:5px 8px}
+  .mtop b{font-size:13px;flex:1}
+  .menu-btn{border:1.5px solid var(--line);background:var(--strong);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700}
+  .side{position:fixed;left:0;top:0;bottom:0;z-index:45;height:auto;transform:translateX(-100%);visibility:hidden;transition:.25s;max-width:85vw}
+  body.side-open .side{transform:none;visibility:visible;box-shadow:0 0 50px rgba(0,0,0,.25)}
+  body.side-open::after{content:"";position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:44}
+  main{padding:20px 16px 190px}
+  .hero{padding:26px 20px}
+  .steps,.stats{grid-template-columns:1fr 1fr}
+  .doc{padding:4px 18px 18px}
+  .ab,.fg,.ed-row{grid-template-columns:1fr}
+  .txt{font-size:16px}
+  .decide{left:0;padding:10px 12px}
+  .decide-in{flex-wrap:wrap;gap:8px}
+  .decide-lbl,.decide .sp{display:none}
+  .st-btn{flex:1 1 30%;justify-content:center;padding:11px 6px;font-size:12.5px}
+  .st-btn i{display:none}
+  .nav-r{width:36px;height:36px}
+  .pos{flex:1;text-align:center}
+  .nav-wrap{order:-1;display:flex!important;align-items:center;width:100%;gap:8px}
+}
+@media print{
+  .side,.mtop,.decide,.no-print,.sel-btn{display:none!important}
+  body{display:block;background:#fff;color:#000} main{padding:0}
+  .card{box-shadow:none}
+  .aj{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="mtop">
+  <button class="menu-btn" onclick="document.body.classList.toggle('side-open')">☰ Menu</button>
+  <img class="brand-img" src="data:image/png;base64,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" alt="Lumina Clinic"><b>Portal de Copy</b>
+</div>
+<aside class="side" id="side">
+  <div class="brand"><img class="brand-img" src="data:image/png;base64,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" alt="Lumina Clinic"><div><b>Lumina Clinic</b><small>Portal de Copy</small></div></div>
+  <div class="side-scroll" id="sideNav"></div>
+  <div class="side-foot">
+    <div class="theme">Tema escuro <button class="switch" onclick="trocaTema()" aria-label="Alternar tema escuro"></button></div>
+    <div class="v4"><i>V4</i>V4 Company</div>
+  </div>
+</aside>
+<main><div class="wrap" id="main"><div class="loading">Carregando as copies…</div></div></main>
+<div id="decide" class="decide" hidden></div>
+<button id="selBtn" class="sel-btn" hidden>💬 Comentar este trecho</button>
+<div id="modal" class="modal" hidden></div>
+<div id="toast"></div>
+
+<script>
+/* ============================================================
+   Portal de aprovação de COPY · Lumina Clinic
+   - Peças-base ficam em PECAS_BASE. Peças criadas/editadas pelo link V4
+     ficam no Supabase (post_fields, campo "peca") e têm prioridade.
+   - Status (post_status): '' aguardando · aprovado · ajustes · naoaprova
+     (mesmas chaves do portal de social media e da Central).
+   - Comentários: post_comments · Escolhas A/B: post_fields "escolhas".
+   - Peças com rascunho: true só aparecem no link V4 (?adm=TOKEN).
+   ============================================================ */
+const SLUG = 'lumina-clinic-copy';
+const PORTAL_ADM_TOKEN = '5d2b8f47';
+const SUPABASE_URL = 'https://srbhcspdixyxbffwrngo.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_0PgHqyX6Ifi7UChTGaJmKQ_nLFLCfNH';
+const SB_H = { apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json' };
+
+const TIPOS = {
+  meta:     { nome: 'Anúncio estático', grupo: 'Anúncios estáticos',  desc: 'Texto da arte e legenda dos posts e anúncios no Instagram e Facebook.' },
+  stories:  { nome: 'Stories',        grupo: 'Stories',          desc: 'Sequência de telas dos stories, com o texto de cada uma.' },
+  carrossel:{ nome: 'Carrossel',      grupo: 'Carrosséis',       desc: 'Carrosséis de captação e de topo de funil, card a card.' },
+  motion:   { nome: 'Motion',         grupo: 'Motion',           desc: 'Sequência das telas do vídeo em motion, com o texto de cada uma.' },
+  google:   { nome: 'Anúncio Google', grupo: 'Google Demand Gen', desc: 'Títulos e descrições dos anúncios no Google.' },
+  email:    { nome: 'E-mail',         grupo: 'E-mails',          desc: 'Assunto, pré-cabeçalho e banner dos e-mails para a base.' },
+  whatsapp: { nome: 'WhatsApp',       grupo: 'WhatsApp',         desc: 'Card e mensagem enviados aos clientes pelo WhatsApp.' },
+  offline:  { nome: 'Cartaz',         grupo: 'Cartaz de loja',   desc: 'Peças impressas para as lojas.' },
+  lp:       { nome: 'Landing page',   grupo: 'Landing pages',    desc: 'Textos das páginas, dobra por dobra.' },
+  roteiro:  { nome: 'Roteiro',        grupo: 'Roteiros de gravação', desc: 'Roteiros para a equipe da clínica gravar, cena a cena.' },
+  outro:    { nome: 'Regras',         grupo: 'Regras e pendências', desc: 'Regras de comunicação da Lumina Clinic e pontos para confirmar.' }
+};
+const ILUS = {
+  meta: '<svg viewBox="0 0 160 120" fill="none"><rect x="44" y="6" width="72" height="108" rx="10" stroke="var(--red)" stroke-width="5"/><rect x="54" y="18" width="52" height="52" rx="6" fill="var(--red)" opacity=".85"/><rect x="62" y="34" width="36" height="6" rx="3" fill="#fff"/><rect x="68" y="46" width="24" height="10" rx="5" fill="#fff" opacity=".9"/><rect x="54" y="80" width="52" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="54" y="92" width="34" height="6" rx="3" fill="var(--red)" opacity=".35"/></svg>',
+  motion: '<svg viewBox="0 0 160 120" fill="none"><rect x="52" y="4" width="56" height="112" rx="10" stroke="var(--red)" stroke-width="5"/><circle cx="80" cy="54" r="18" fill="var(--red)"/><path d="M75 45 L90 54 L75 63 Z" fill="#fff"/><rect x="62" y="86" width="36" height="6" rx="3" fill="var(--red)" opacity=".4"/><rect x="62" y="98" width="20" height="6" rx="3" fill="var(--red)" opacity=".85"/><rect x="18" y="40" width="22" height="6" rx="3" fill="var(--red)" opacity=".3"/><rect x="120" y="70" width="22" height="6" rx="3" fill="var(--red)" opacity=".3"/></svg>',
+  google: '<svg viewBox="0 0 160 120" fill="none"><rect x="14" y="20" width="132" height="26" rx="13" stroke="var(--red)" stroke-width="5"/><circle cx="32" cy="33" r="6" stroke="var(--red)" stroke-width="4"/><rect x="14" y="60" width="90" height="8" rx="4" fill="var(--red)"/><rect x="14" y="76" width="132" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="14" y="88" width="110" height="6" rx="3" fill="var(--red)" opacity=".35"/></svg>',
+  lp: '<svg viewBox="0 0 160 120" fill="none"><rect x="14" y="10" width="132" height="100" rx="10" stroke="var(--red)" stroke-width="5"/><path d="M14 28 H146" stroke="var(--red)" stroke-width="5"/><rect x="28" y="42" width="70" height="9" rx="4" fill="var(--red)"/><rect x="28" y="58" width="56" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="28" y="76" width="40" height="14" rx="7" fill="var(--red)" opacity=".85"/><rect x="106" y="40" width="28" height="52" rx="6" fill="var(--red)" opacity=".2"/></svg>',
+  email: '<svg viewBox="0 0 160 120" fill="none"><rect x="24" y="22" width="112" height="76" rx="10" stroke="var(--red)" stroke-width="5"/><path d="M28 28 L80 66 L132 28" stroke="var(--red)" stroke-width="5" stroke-linejoin="round"/></svg>',
+  whatsapp: '<svg viewBox="0 0 160 120" fill="none"><rect x="16" y="14" width="88" height="40" rx="14" fill="var(--red)" opacity=".25"/><rect x="56" y="62" width="88" height="40" rx="14" fill="var(--red)"/><rect x="70" y="76" width="56" height="6" rx="3" fill="#fff"/><rect x="30" y="28" width="56" height="6" rx="3" fill="var(--red)"/></svg>',
+  roteiro: '<svg viewBox="0 0 160 120" fill="none"><rect x="36" y="8" width="88" height="104" rx="10" stroke="var(--red)" stroke-width="5"/><rect x="48" y="24" width="50" height="8" rx="4" fill="var(--red)"/><rect x="48" y="42" width="64" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="48" y="54" width="56" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="48" y="72" width="64" height="6" rx="3" fill="var(--red)" opacity=".35"/><rect x="48" y="84" width="40" height="6" rx="3" fill="var(--red)" opacity=".35"/></svg>'
+};
+ILUS.outro = ILUS.roteiro; ILUS.carrossel = ILUS.meta; ILUS.stories = ILUS.motion; ILUS.offline = ILUS.lp;
+const CHAVES = { '': '—', arteTitulo: 'Headline da arte', arteSub: 'Sub da arte', arteSelo: 'Selo da arte', arteCta: 'Botão da arte', principal: 'Legenda / texto principal (Meta)', titulo: 'Título', descricao: 'Descrição', cta: 'Botão (CTA)', assunto: 'Assunto (e-mail)', preheader: 'Pré-cabeçalho', mensagem: 'Mensagem (WhatsApp)' };
+const MODELOS = {
+  meta: [ { nome: 'Headline (na arte)', chave: 'arteTitulo' }, { nome: 'Sub (na arte)', chave: 'arteSub' }, { nome: 'Selo (na arte)', chave: 'arteSelo' }, { nome: 'Botão (na arte)', chave: 'arteCta' }, { nome: 'Legenda', chave: 'principal', limite: 125, dica: true }, { nome: 'Direcionamento visual' } ],
+  motion: [ { nome: 'Referência' }, { nome: '0 a 2s' }, { nome: '2 a 6s' }, { nome: '6 a 9s' }, { nome: '9 a 12s' } ],
+  google: [ { nome: 'Título 1', chave: 'titulo', limite: 30 }, { nome: 'Título 2', chave: 'titulo', limite: 30 }, { nome: 'Título 3', chave: 'titulo', limite: 30 }, { nome: 'Descrição 1', chave: 'descricao', limite: 90 }, { nome: 'Descrição 2', chave: 'descricao', limite: 90 } ],
+  lp: [ { nome: 'Título (H1)' }, { nome: 'Subtítulo' }, { nome: 'Botão' }, { nome: 'Seção 2' } ],
+  email: [ { nome: 'Assunto', chave: 'assunto', limite: 50, dica: true }, { nome: 'Pré-cabeçalho', chave: 'preheader', limite: 90, dica: true }, { nome: 'Corpo do e-mail' } ],
+  whatsapp: [ { nome: 'Mensagem', chave: 'mensagem' } ],
+  roteiro: [ { nome: 'Gancho (0–3s)' }, { nome: 'Desenvolvimento' }, { nome: 'Chamada final (CTA)' }, { nome: 'Notas de gravação' } ],
+  stories: [ { nome: 'Tela 1' }, { nome: 'Tela 2' }, { nome: 'Tela 3' }, { nome: 'Botão / link' } ],
+  offline: [ { nome: 'Título' }, { nome: 'Destaque' }, { nome: 'Apoio' }, { nome: 'Rodapé' } ],
+  carrossel: [ { nome: 'Card 1 (capa) · título', chave: 'arteTitulo' }, { nome: 'Card 1 (capa) · apoio', chave: 'arteSub' }, { nome: 'Card 2' }, { nome: 'Card 3' }, { nome: 'Texto do anúncio', chave: 'principal', limite: 125, dica: true } ],
+  outro: [ { nome: 'Texto' } ]
+};
+
+/* ---------- Peças-base ---------- */
+const PECAS_BASE = [
+ {
+  "id": "regras",
+  "tipo": "outro",
+  "rascunho": true,
+  "entrega": "",
+  "titulo": "Regras da Lumina Clinic e pontos para confirmar",
+  "contexto": {
+   "objetivo": "Base de todas as peças deste portal. A copy usa só os serviços que a Lumina Clinic já publicou no Instagram (@souluminaclinic) até 12/11/2026.",
+   "publico": "Equipe Lumina Clinic e V4",
+   "canal": "Vale para todas as peças"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Regras",
+      "texto": "• Sempre \"Lumina Clinic\", nunca só \"Lumina\". \"Clínica de estética\" aparece no texto de todo anúncio.\n• Sem desconto e sem preço no anúncio. O valor é passado na avaliação, depois de entender o caso.\n• A manchete é o incômodo ou o que a paciente ganha. O nome do equipamento aparece no texto, nunca no título.\n• Toda peça leva para a avaliação: \"Agende sua avaliação\", pelo WhatsApp (41) 99212-8527.\n• Nada de antes e depois, de promessa de resultado ou de \"a melhor de Curitiba\". Rodapé fixo: \"Indicação feita na avaliação. Os resultados variam de pessoa para pessoa.\"\n• Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\". Nada de flores nem de rosto feminino de banco de imagem.\n• O ambiente histórico é cenário, nunca o argumento principal.\n• Serviços usados: Onda Pro (gordura localizada), Exion (flacidez), Exomind (foco e equilíbrio emocional), remoção de micropigmentação de sobrancelha a laser e AURA (avaliação com imagem 3D)."
+     },
+     {
+      "nome": "Para confirmar",
+      "texto": "1. Lista oficial de serviços (combinada para 13/11). Laser CO2, Ultraformer e Emsculpt, que estão na landing page, continuam no portfólio? Se sim, entram nos próximos lotes.\n2. Exomind: nome e registro do profissional responsável e quais benefícios podemos citar em anúncio. A copy usa só o que a clínica já publicou (foco, autocontrole, sono, energia e clareza) e não fala em tratar doença.\n3. Onda Pro: o post cita abdômen, flancos, culote e braços. Há outras áreas?\n4. Remoção de micropigmentação: só sobrancelha ou também lábios e olhos?\n5. AURA: a imagem 3D faz parte de toda avaliação ou é um serviço à parte? A copy trata como parte da avaliação.\n6. Campanha institucional: temos fotos da equipe com nome e registro e do espaço? Sem elas, o institucional usa os vídeos já publicados.\n7. Vídeos: os primeiros criativos usam os vídeos que a clínica gravou e publicou, com capa e texto na tela novos.\n8. As campanhas ainda não começaram a rodar, então os criativos de captação ainda não usam aprendizado de campanha. Quando houver dados, a copy é revisada."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cap-carrossel",
+  "tipo": "carrossel",
+  "rascunho": true,
+  "entrega": "2026-11-12",
+  "titulo": "Captação · Carrossel O que te incomoda hoje?",
+  "contexto": {
+   "objetivo": "Captar avaliações: cada card liga um incômodo comum ao tratamento da clínica, e o último leva para a avaliação.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Carrossel de 7 cards · Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[01][CA] Primeiro lote de carrosséis de captação"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Card 1 (capa) · título",
+      "texto": "O que te incomoda hoje?",
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Card 1 (capa) · apoio",
+      "texto": "Na Lumina Clinic, o cuidado começa pela conversa.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Card 2",
+      "texto": "Título: A gordura que não sai com treino.\nApoio: Micro-ondas que alcançam a gordura localizada enquanto a pele fica resfriada. Sem agulha e sem corte.\nRodapé do card: Onda Pro"
+     },
+     {
+      "nome": "Card 3",
+      "texto": "Título: A pele que foi perdendo a firmeza.\nApoio: Radiofrequência e ultrassom que estimulam colágeno, elastina e ácido hialurônico. Sem agulha e sem injetável.\nRodapé do card: Exion"
+     },
+     {
+      "nome": "Card 4",
+      "texto": "Título: A micropigmentação que não é mais a sua cara.\nApoio: O laser fragmenta o pigmento aos poucos, com os seus olhos protegidos durante toda a sessão.\nRodapé do card: Remoção de micropigmentação a laser"
+     },
+     {
+      "nome": "Card 5",
+      "texto": "Título: A cabeça que não desliga.\nApoio: Estimulação magnética para foco e autocontrole, sem agulha e sem medicação.\nRodapé do card: Exomind"
+     },
+     {
+      "nome": "Card 6",
+      "texto": "Título: E antes de tudo, a gente entende o seu caso.\nApoio: Na avaliação, o AURA cria uma imagem 3D do seu rosto e mostra textura, poros, manchas e linhas."
+     },
+     {
+      "nome": "Card 7 (CTA)",
+      "texto": "Título: Agende sua avaliação.\nApoio: Av. Jaime Reis, 152, São Francisco, Curitiba · WhatsApp (41) 99212-8527\nRodapé: Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto do anúncio",
+      "texto": "Gordura localizada, flacidez, uma micropigmentação antiga ou a cabeça que não desliga. Na Lumina Clinic, clínica de estética em Curitiba, cada incômodo tem um caminho, e ele começa por uma avaliação com tempo.\n\nA equipe entende o seu caso, mostra o que faz sentido e explica cada passo antes de indicar qualquer tratamento.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Agende sua avaliação",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Clínica de estética · São Francisco",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Capa só com tipografia sobre marfim. Cards 2 a 5 com um frame do vídeo que a clínica gravou de cada tratamento (aplicador na região, sem rosto). Card 6 com a tela do AURA. Card 7 com a fachada ou a porta da clínica.\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "topo-sem-agulha",
+  "tipo": "carrossel",
+  "rascunho": true,
+  "entrega": "2026-11-17",
+  "titulo": "Topo de funil · Carrossel Tem pavor de agulha?",
+  "contexto": {
+   "objetivo": "Apresentar a Lumina Clinic a quem ainda não conhece, com um tema que a pessoa quer salvar e mandar para uma amiga: tratamentos que não usam agulha.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Carrossel de 7 cards · Meta (Instagram e Facebook) · alcance e engajamento",
+   "observacao": "Todos os tratamentos citados foram descritos como \"sem agulha\" nos posts da própria clínica.",
+   "demanda": "[01][CA] Criativos de topo de funil"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Card 1 (capa) · título",
+      "texto": "Tem pavor de agulha?",
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Card 1 (capa) · apoio",
+      "texto": "4 tratamentos da Lumina Clinic que não usam nenhuma.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Card 2",
+      "texto": "Título: Para a gordura localizada.\nApoio: Micro-ondas que alcançam a gordura com a pele resfriada. Sem agulha, sem corte, e você volta para a rotina na hora.\nRodapé do card: Onda Pro"
+     },
+     {
+      "nome": "Card 3",
+      "texto": "Título: Para a flacidez.\nApoio: Radiofrequência e ultrassom que estimulam o colágeno, com a temperatura monitorada o tempo todo. Sem agulha e sem injetável.\nRodapé do card: Exion"
+     },
+     {
+      "nome": "Card 4",
+      "texto": "Título: Para a micropigmentação que você não quer mais.\nApoio: Laser que fragmenta o pigmento aos poucos, com os olhos protegidos.\nRodapé do card: Remoção a laser"
+     },
+     {
+      "nome": "Card 5",
+      "texto": "Título: Para a mente que não desliga.\nApoio: Estimulação magnética para foco e equilíbrio emocional. Sem agulha e sem medicação, em sessões de cerca de 30 minutos.\nRodapé do card: Exomind"
+     },
+     {
+      "nome": "Card 6",
+      "texto": "Título: E, antes de tudo, o seu rosto em 3D.\nApoio: Na avaliação, o AURA analisa textura, poros, manchas e linhas para a equipe indicar só o que faz sentido para você."
+     },
+     {
+      "nome": "Card 7 (fecho)",
+      "texto": "Título: Conhece alguém que foge de agulha? Manda para ela.\nApoio: Lumina Clinic · clínica de estética no São Francisco, Curitiba. Agende sua avaliação pelo WhatsApp (41) 99212-8527.\nRodapé: Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto do anúncio",
+      "texto": "Medo de agulha não precisa ser o motivo para adiar o cuidado com você.\n\nNa Lumina Clinic, clínica de estética em Curitiba, há tratamentos para gordura localizada, flacidez, remoção de micropigmentação e equilíbrio emocional que não usam nenhuma agulha. E tudo começa por uma avaliação com tempo, em que a equipe entende o seu caso antes de indicar qualquer coisa.\n\nSalve para lembrar e mande para quem também foge da agulha.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Estética sem agulha em Curitiba",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Lumina Clinic · São Francisco",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Saiba mais",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Capa com o título grande sobre bordô. Cards 2 a 5 com frames dos vídeos da clínica, um por tratamento. Card 6 com a tela do AURA. O fecho repete a capa em marfim.\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "l1-onda-pro",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-13",
+  "titulo": "Lote 1 · Gordura localizada (Onda Pro)",
+  "contexto": {
+   "objetivo": "Captar avaliações para gordura localizada. Gancho na frustração de quem treina e não vê aquela gordura sair.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[03][CA] Copies de criativos por serviço · Lote 1"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "Treino em dia. E aquela gordura continua no mesmo lugar.",
+       "Para a gordura que insiste em ficar."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Micro-ondas que alcançam a gordura localizada com a pele resfriada. Sem agulha e sem corte.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "Abdômen, flancos, culote, braços: tem gordura que não sai nem com treino nem com dieta.\n\nNa Lumina Clinic, clínica de estética em Curitiba, o Onda Pro usa micro-ondas que chegam até a gordura localizada enquanto a superfície da pele fica resfriada. Sem agulha, sem corte, e você volta para a rotina logo depois da sessão.\n\nOs resultados aparecem aos poucos, e o protocolo é montado na avaliação, para o seu corpo.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Gordura localizada sem agulha",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Avaliação na Lumina Clinic",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Frame do vídeo do Onda Pro que a clínica gravou: aplicador na região, sem rosto. Rodapé da arte: \"Onda Pro · tecnologia Coolwaves\".\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "l1-exion",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-13",
+  "titulo": "Lote 1 · Flacidez (Exion)",
+  "contexto": {
+   "objetivo": "Captar avaliações para flacidez. Gancho no espelho, que percebe a perda de firmeza antes da gente.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[03][CA] Copies de criativos por serviço · Lote 1"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "A pele foi perdendo firmeza? O cuidado começa por dentro.",
+       "Firmeza que vem de dentro."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Radiofrequência e ultrassom que estimulam colágeno, elastina e ácido hialurônico. Sem agulha.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "A flacidez chega devagar, e o espelho percebe antes de você.\n\nNa Lumina Clinic, clínica de estética em Curitiba, o Exion combina radiofrequência e ultrassom direcionado para estimular o que a pele já produz: colágeno, elastina e ácido hialurônico. Sem agulha e sem injetável, com a temperatura monitorada em tempo real durante toda a sessão.\n\nOs resultados são graduais, e a indicação sai da avaliação.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Flacidez sem agulha e sem injetável",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Avaliação na Lumina Clinic",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Frame do vídeo do Exion que a clínica gravou, com o aplicador em close. Rodapé da arte: \"Exion\".\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "l1-remocao-micro",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-13",
+  "titulo": "Lote 1 · Remoção de micropigmentação",
+  "contexto": {
+   "objetivo": "Captar avaliações para remoção de micropigmentação de sobrancelha. Gancho em quem fez micro há anos e hoje não se reconhece nela.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[03][CA] Copies de criativos por serviço · Lote 1"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "A micro que você fez anos atrás não precisa ficar.",
+       "Sobrancelha esverdeada, avermelhada ou fora do formato? Dá para tirar."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Remoção de micropigmentação de sobrancelha a laser, com os olhos protegidos.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "A cor mudou, o desenho saiu de moda ou a sobrancelha simplesmente não é mais a sua cara.\n\nNa Lumina Clinic, clínica de estética em Curitiba, o laser fragmenta o pigmento da micropigmentação aos poucos, com os seus olhos protegidos durante toda a sessão. O número de sessões depende do pigmento, da cor, da profundidade e da sua pele, e a equipe explica tudo na avaliação.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Remoção de micropigmentação a laser",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Avaliação na Lumina Clinic",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Frame do vídeo da remoção que a clínica gravou: close na sobrancelha durante a sessão, com a proteção dos olhos aparecendo. Sem mostrar resultado.\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "cap-aura",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-18",
+  "titulo": "Captação · Avaliação com imagem 3D (AURA)",
+  "contexto": {
+   "objetivo": "Captar avaliações com o diferencial que só a avaliação da Lumina Clinic tem: ver o próprio rosto em 3D antes de qualquer indicação. É a prova do \"aqui a gente conversa antes de indicar\".",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "Sem criativo de remarketing nesta etapa, como pede a task.",
+   "demanda": "[01][CA] Criativos de captação"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "Antes de tratar, a gente entende.",
+       "Você já viu o seu rosto em 3D?"
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Na avaliação, o AURA cria uma réplica digital do seu rosto e pescoço.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "Nada de protocolo genérico.\n\nNa Lumina Clinic, clínica de estética em Curitiba, a avaliação usa o AURA, um sistema de imagem 3D que cria uma réplica digital do seu rosto e pescoço. Ele mostra textura, poros, manchas, vermelhidão, linhas e proporções, e depois permite comparar a sua evolução ao longo do tratamento.\n\nCom isso, a equipe indica só o que faz sentido para você, e você entende cada passo antes de decidir.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Avaliação com imagem 3D do rosto",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Lumina Clinic · São Francisco",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Tela do AURA com a réplica 3D do rosto (da paciente que autorizou ou da demonstração do sistema). Se a tela não estiver disponível, frame do vídeo do AURA que a clínica publicou.\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "inst-casa",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-13",
+  "titulo": "Institucional · Rigor de clínica, acolhimento de casa",
+  "contexto": {
+   "objetivo": "Apresentar a Lumina Clinic: o espaço, a forma de atender e a proposta. Reforçar a marca com os diferenciais já validados (horário marcado, avaliação antes da indicação, tecnologia).",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp · também serve para Stories 9:16",
+   "observacao": "O ambiente histórico aparece como cenário da foto, não como argumento do texto.",
+   "demanda": "[01][CA] Campanha institucional"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "Rigor de clínica, acolhimento de casa.",
+       "Aqui ninguém é atendida às pressas."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Clínica de estética no São Francisco, em Curitiba. Com horário marcado.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "A Lumina Clinic é uma clínica de estética avançada num endereço que recebe como uma casa e cuida com o rigor de uma clínica.\n\nO atendimento tem horário marcado, sem sala de espera cheia. A equipe escuta antes de indicar, e cada tratamento começa por uma avaliação com imagem 3D do rosto.\n\nTecnologias para rosto, corpo e bem-estar, como Exion, Onda Pro e Exomind, sempre com indicação.\n\nAv. Jaime Reis, 152, São Francisco. Agende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Lumina Clinic, clínica de estética",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Av. Jaime Reis, 152",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Foto real do espaço: a porta da casa aberta ou a sala de atendimento, com luz quente de fim de tarde (abajur, sem flash). Se houver foto da equipe com nome e registro, ela entra numa variação. Assinatura: \"Beleza que permanece.\"\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "motion-exomind",
+  "tipo": "motion",
+  "rascunho": true,
+  "entrega": "2026-11-12",
+  "titulo": "Motion · E se o seu cérebro também pudesse treinar? (Exomind)",
+  "contexto": {
+   "objetivo": "Primeiro teste de campanha com motion: curiosidade no gancho e o Exomind como tratamento de bem-estar, com CTA para a avaliação.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Reels e Stories 9:16 · 15 s · legendado · Meta",
+   "observacao": "Produção: Vídeo (montagem com acervo), com frames do vídeo do Exomind que a clínica publicou e telas de texto animadas. A copy usa só os benefícios do post da clínica e não fala em tratar doença (ver item 2 de \"Para confirmar\").",
+   "demanda": "[01][CA] Criativos em motion"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Tela 1 · 0 a 2 s",
+      "texto": "Texto na tela: E se o seu cérebro também pudesse treinar?\nImagem: frame do vídeo da clínica, paciente na poltrona do Exomind, de perfil."
+     },
+     {
+      "nome": "Tela 2 · 2 a 5 s",
+      "texto": "Texto na tela: Foco. Autocontrole. Sono. (uma palavra por vez)\nImagem: close lento do aplicador."
+     },
+     {
+      "nome": "Tela 3 · 5 a 9 s",
+      "texto": "Texto na tela: Estimulação magnética, sem agulha e sem medicação.\nImagem: paciente relaxada durante a sessão."
+     },
+     {
+      "nome": "Tela 4 · 9 a 12 s",
+      "texto": "Texto na tela: Sessões de cerca de 30 minutos, com indicação feita na avaliação.\nImagem: sala de atendimento com luz quente."
+     },
+     {
+      "nome": "Tela 5 · 12 a 15 s",
+      "texto": "Texto na tela: Saúde mental também é autocuidado.\nLumina Clinic · Agende sua avaliação\nRodapé: Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto do anúncio",
+      "texto": "Você treina o corpo. E a cabeça, que não desliga nunca?\n\nNa Lumina Clinic, clínica de estética em Curitiba, o Exomind usa estimulação magnética transcraniana para trabalhar foco, autocontrole e equilíbrio emocional. Sem agulha e sem medicação, em sessões de cerca de 30 minutos.\n\nA indicação é feita na avaliação. Agende a sua pelo WhatsApp."
+     },
+     {
+      "nome": "Título",
+      "texto": "Bem-estar sem medicação"
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "l2-onda-pro",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-20",
+  "titulo": "Lote 2 · Gordura localizada sem pausa na rotina (Onda Pro)",
+  "contexto": {
+   "objetivo": "Novo argumento para o Onda Pro: responde à dúvida \"preciso parar alguma coisa depois?\". Fala com a mulher que não tem tempo para recuperação.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[03][CA] Copies de criativos por serviço · Lote 2"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "Sai da sessão e volta para a reunião.",
+       "Preciso parar a rotina depois? Não."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Gordura localizada tratada sem agulha, sem corte e sem pausa na agenda.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "Uma das primeiras perguntas na avaliação: vou precisar parar alguma coisa?\n\nCom o Onda Pro, não. As micro-ondas chegam até a gordura localizada com a superfície da pele resfriada, sem agulha e sem corte, e você volta para a rotina logo depois da sessão.\n\nNa Lumina Clinic, clínica de estética em Curitiba, o protocolo é montado na avaliação, conforme a área e o seu corpo. Os resultados aparecem aos poucos.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Gordura localizada, sem pausa",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Avaliação na Lumina Clinic",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Frame do vídeo do Onda Pro. Na variação para Stories, abrir com a paciente saindo da sala e pegando a bolsa (cena de \"volta para a rotina\").\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "l2-exion",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-20",
+  "titulo": "Lote 2 · Flacidez: dá para tratar sem agulha? (Exion)",
+  "contexto": {
+   "objetivo": "Novo argumento para o Exion: derruba a crença de que flacidez só se trata com agulha ou injetável e explica, em linguagem simples, como o tratamento funciona.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[03][CA] Copies de criativos por serviço · Lote 2"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "Flacidez sem agulha? Dá, sim.",
+       "Nem todo cuidado com a firmeza precisa de agulha."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Radiofrequência e ultrassom estimulam o que a sua pele já produz.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "Muita gente acha que tratar a flacidez exige agulha ou injetável.\n\nO Exion faz o caminho por dentro: combina radiofrequência e ultrassom direcionado para estimular colágeno, elastina e ácido hialurônico, que a pele produz naturalmente. A temperatura é monitorada em tempo real durante toda a sessão.\n\nOs resultados vêm aos poucos, no tempo da pele. Na Lumina Clinic, clínica de estética em Curitiba, a indicação sai da avaliação.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Flacidez sem agulha",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Avaliação na Lumina Clinic",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Close da tela do Exion com a temperatura aparecendo, ou frame do aplicador em uso.\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "l2-remocao-micro",
+  "tipo": "meta",
+  "rascunho": true,
+  "entrega": "2026-11-20",
+  "titulo": "Lote 2 · Quantas sessões para tirar a micro?",
+  "contexto": {
+   "objetivo": "Novo argumento para a remoção de micropigmentação: responde à dúvida mais comum (quantas sessões) com um conteúdo útil, que a pessoa salva.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Meta (Instagram e Facebook) · feed 1:1 e 4:5 · destino: WhatsApp",
+   "observacao": "",
+   "demanda": "[03][CA] Copies de criativos por serviço · Lote 2"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Headline (na arte)",
+      "opcoes": [
+       "Quantas sessões para tirar a micro? Depende de 4 coisas.",
+       "Tirar a micro leva quanto tempo? A resposta está em 4 pontos."
+      ],
+      "chave": "arteTitulo"
+     },
+     {
+      "nome": "Sub (na arte)",
+      "texto": "Pigmento, cor, profundidade e a sua pele. A gente avalia antes de começar.",
+      "chave": "arteSub"
+     },
+     {
+      "nome": "Botão (na arte)",
+      "texto": "Agende sua avaliação",
+      "chave": "arteCta"
+     },
+     {
+      "nome": "Rodapé (na arte)",
+      "texto": "Indicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     },
+     {
+      "nome": "Texto principal",
+      "texto": "É a pergunta que todo mundo faz, e a resposta honesta é: depende.\n\n1. Do pigmento usado.\n2. Da cor que ele tem hoje.\n3. Da profundidade em que foi aplicado.\n4. Da sua pele.\n\nNa Lumina Clinic, clínica de estética em Curitiba, a equipe avalia esses quatro pontos antes de começar. O laser fragmenta o pigmento aos poucos, com os seus olhos protegidos durante toda a sessão.\n\nAgende sua avaliação pelo WhatsApp.",
+      "chave": "principal",
+      "limite": 125,
+      "dica": true
+     },
+     {
+      "nome": "Título",
+      "texto": "Remoção de micropigmentação",
+      "chave": "titulo",
+      "limite": 40
+     },
+     {
+      "nome": "Descrição",
+      "texto": "Avaliação na Lumina Clinic",
+      "chave": "descricao",
+      "limite": 30
+     },
+     {
+      "nome": "Botão (CTA)",
+      "texto": "Enviar mensagem",
+      "chave": "cta"
+     },
+     {
+      "nome": "Direcionamento visual",
+      "texto": "Arte tipográfica com os 4 pontos numerados sobre marfim, e um frame pequeno do laser na sobrancelha. Formato que dá vontade de salvar.\n\nPaleta marfim e bordô, com dourado só em detalhe. Título em Cormorant Garamond, apoio em Jost. Nome do equipamento pequeno no rodapé da arte, nunca no título. Nada de flores nem de rosto feminino de banco de imagem. Foto que não for do espaço ou da equipe leva \"Imagem ilustrativa\"."
+     }
+    ]
+   }
+  ],
+  "pagina": "Lumina Clinic",
+  "dominio": "WhatsApp · (41) 99212-8527",
+  "fundo": "linear-gradient(160deg,#51131D,#2C0811)"
+ },
+ {
+  "id": "rv-aura",
+  "tipo": "roteiro",
+  "rascunho": true,
+  "entrega": "2026-11-17",
+  "titulo": "Roteiro 1 · POV: o seu rosto em 3D (AURA)",
+  "contexto": {
+   "objetivo": "Mostrar a avaliação com o AURA como ela é: a paciente vê o próprio rosto em 3D antes de qualquer indicação. Formato POV, que gera curiosidade e envio.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Reels e Stories 9:16 · 30 s · legendado",
+   "observacao": "Produção: Vídeo (gravado pelo cliente). Quem fala é a profissional que faz a avaliação.",
+   "demanda": "[03][RV] Roteiros para gravação de vídeos por serviço"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Como gravar",
+      "texto": "Celular na vertical, com luz quente (abajur ou janela) e sem flash. Takes curtos, de 3 a 5 segundos, e cada fala gravada duas vezes. A paciente que aparece precisa autorizar o uso da imagem. Mandar o material bruto, sem filtro, que a edição é feita pela V4."
+     },
+     {
+      "nome": "Cena 1 · 0 a 3 s",
+      "texto": "O que aparece: Paciente sentada no AURA, a câmera do sistema disparando.\nFala: \"Antes de indicar qualquer coisa, a gente olha a sua pele assim.\"\nTexto na tela: POV: você vê o seu rosto em 3D"
+     },
+     {
+      "nome": "Cena 2 · 3 a 8 s",
+      "texto": "O que aparece: A tela do computador com a réplica 3D girando.\nFala: \"Esse é o AURA. Ele cria uma réplica digital do rosto e do pescoço.\"\nTexto na tela: Réplica 3D do rosto e do pescoço"
+     },
+     {
+      "nome": "Cena 3 · 8 a 15 s",
+      "texto": "O que aparece: Zoom na tela, passando pelas análises.\nFala: \"Aqui aparecem textura, poros, manchas, vermelhidão e linhas. Coisas que o espelho nem sempre mostra.\"\nTexto na tela: Textura · poros · manchas · linhas"
+     },
+     {
+      "nome": "Cena 4 · 15 a 22 s",
+      "texto": "O que aparece: A profissional aponta na tela e explica para a paciente.\nFala: \"É com isso que eu te explico o que faz sentido para você. E o que não faz.\"\nTexto na tela: Nada de protocolo genérico"
+     },
+     {
+      "nome": "Cena 5 · 22 a 27 s",
+      "texto": "O que aparece: A tela de comparativo do sistema, sem mostrar resultado de paciente.\nFala: \"E, ao longo do tratamento, a gente compara uma avaliação com a outra.\"\nTexto na tela: Você acompanha a sua evolução"
+     },
+     {
+      "nome": "Cena 6 · 27 a 30 s",
+      "texto": "O que aparece: A porta da clínica se abrindo.\nFala: \"Quer ver o seu? Agende a sua avaliação na Lumina Clinic.\"\nTexto na tela: Agende sua avaliação · link na bio"
+     },
+     {
+      "nome": "Legenda",
+      "texto": "Antes de tratar, a gente entende.\n\nNa avaliação da Lumina Clinic, o AURA cria uma réplica 3D do seu rosto e pescoço e mostra textura, poros, manchas, vermelhidão e linhas. É com essa imagem que a equipe explica o que faz sentido para você.\n\nManda para aquela amiga que vive dizendo que não sabe por onde começar.\n\nAgende sua avaliação pelo link na bio ou pelo WhatsApp (41) 99212-8527.\n\nIndicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rv-remocao-micro",
+  "tipo": "roteiro",
+  "rascunho": true,
+  "entrega": "2026-11-17",
+  "titulo": "Roteiro 2 · A micro que você fez anos atrás",
+  "contexto": {
+   "objetivo": "Falar com quem tem uma micropigmentação antiga e não gosta mais dela. Formato erro comum + solução, com um gatilho de envio no fim.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Reels e Stories 9:16 · 30 s · legendado",
+   "observacao": "Produção: Vídeo (gravado pelo cliente). Quem fala é a profissional que faz a remoção.",
+   "demanda": "[03][RV] Roteiros para gravação de vídeos por serviço"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Como gravar",
+      "texto": "Celular na vertical, luz quente e sem flash. Mostrar só a região da sobrancelha da paciente, com autorização de imagem. Takes de 3 a 5 segundos, cada fala gravada duas vezes. Mandar o material bruto."
+     },
+     {
+      "nome": "Cena 1 · 0 a 3 s",
+      "texto": "O que aparece: Close na sobrancelha com a micro antiga.\nFala: \"Fez micro na sobrancelha e hoje ela está esverdeada, avermelhada ou com um formato que não é mais seu?\"\nTexto na tela: A micro antiga não precisa ficar"
+     },
+     {
+      "nome": "Cena 2 · 3 a 8 s",
+      "texto": "O que aparece: A profissional olhando para a câmera, na sala de atendimento.\nFala: \"Isso é mais comum do que parece. Com o tempo, o pigmento muda de cor.\"\nTexto na tela: O pigmento muda com o tempo"
+     },
+     {
+      "nome": "Cena 3 · 8 a 15 s",
+      "texto": "O que aparece: A paciente colocando a proteção dos olhos.\nFala: \"Aqui a gente remove com laser. Ele fragmenta o pigmento, e os seus olhos ficam protegidos o tempo todo.\"\nTexto na tela: Laser + olhos protegidos"
+     },
+     {
+      "nome": "Cena 4 · 15 a 23 s",
+      "texto": "O que aparece: O laser em ação na sobrancelha, sem mostrar resultado.\nFala: \"Quantas sessões? Depende de quatro coisas: o pigmento, a cor, a profundidade e a sua pele.\"\nTexto na tela: Pigmento · cor · profundidade · pele"
+     },
+     {
+      "nome": "Cena 5 · 23 a 30 s",
+      "texto": "O que aparece: A profissional de novo, sorrindo.\nFala: \"Por isso tudo começa pela avaliação. Manda esse vídeo para aquela amiga que esconde a sobrancelha com lápis todo dia.\"\nTexto na tela: Agende sua avaliação · link na bio"
+     },
+     {
+      "nome": "Legenda",
+      "texto": "A micro que você fez anos atrás não precisa ficar.\n\nNa Lumina Clinic, a remoção de micropigmentação de sobrancelha é feita a laser, que fragmenta o pigmento aos poucos, com os olhos protegidos durante toda a sessão. O número de sessões depende do pigmento, da cor, da profundidade e da sua pele.\n\nMarca aqui a amiga que precisa ver isso.\n\nAgende sua avaliação pelo link na bio ou pelo WhatsApp (41) 99212-8527.\n\nIndicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rv-exion",
+  "tipo": "roteiro",
+  "rascunho": true,
+  "entrega": "2026-11-17",
+  "titulo": "Roteiro 3 · Flacidez só se trata com agulha? (Exion)",
+  "contexto": {
+   "objetivo": "Desfazer a crença de que flacidez só se trata com agulha. Formato mito ou verdade, que prende pelo gancho e é fácil de compartilhar.",
+   "publico": "Mulheres de 30 a 65 anos, classes A e B, num raio de 10 km da clínica (São Francisco, Curitiba)",
+   "canal": "Reels e Stories 9:16 · 30 s · legendado",
+   "observacao": "Produção: Vídeo (gravado pelo cliente). Quem fala é a profissional que aplica o Exion.",
+   "demanda": "[03][RV] Roteiros para gravação de vídeos por serviço"
+  },
+  "versoes": [
+   {
+    "data": "2026-11-12",
+    "nota": "",
+    "secoes": [
+     {
+      "nome": "Como gravar",
+      "texto": "Celular na vertical, luz quente e sem flash. Gravar a aplicação em close, com autorização da paciente. Takes de 3 a 5 segundos, cada fala gravada duas vezes. Mandar o material bruto."
+     },
+     {
+      "nome": "Cena 1 · 0 a 3 s",
+      "texto": "O que aparece: A profissional olhando para a câmera.\nFala: \"Para tratar flacidez, precisa de agulha. Mito ou verdade?\"\nTexto na tela: Flacidez só com agulha?"
+     },
+     {
+      "nome": "Cena 2 · 3 a 6 s",
+      "texto": "O que aparece: Corte seco para o aplicador do Exion na mão dela.\nFala: \"Mito.\"\nTexto na tela: Mito."
+     },
+     {
+      "nome": "Cena 3 · 6 a 14 s",
+      "texto": "O que aparece: A aplicação na paciente, em close.\nFala: \"Aqui a gente usa o Exion. Ele junta radiofrequência e ultrassom para estimular o que a sua pele já produz: colágeno, elastina e ácido hialurônico.\"\nTexto na tela: Colágeno · elastina · ácido hialurônico"
+     },
+     {
+      "nome": "Cena 4 · 14 a 20 s",
+      "texto": "O que aparece: A tela do aparelho com a temperatura.\nFala: \"E a temperatura é monitorada em tempo real, a sessão inteira.\"\nTexto na tela: Temperatura monitorada em tempo real"
+     },
+     {
+      "nome": "Cena 5 · 20 a 26 s",
+      "texto": "O que aparece: A profissional de novo.\nFala: \"O resultado vem aos poucos, porque a pele leva tempo para se renovar. Sem agulha e sem injetável.\"\nTexto na tela: Sem agulha · sem injetável"
+     },
+     {
+      "nome": "Cena 6 · 26 a 30 s",
+      "texto": "O que aparece: A paciente se levantando da maca, tranquila.\nFala: \"Quer saber se é para você? Agende a sua avaliação na Lumina Clinic.\"\nTexto na tela: Agende sua avaliação · link na bio"
+     },
+     {
+      "nome": "Legenda",
+      "texto": "Flacidez só se trata com agulha? Mito.\n\nNa Lumina Clinic, o Exion combina radiofrequência e ultrassom para estimular colágeno, elastina e ácido hialurônico, com a temperatura monitorada em tempo real. Sem agulha e sem injetável, com resultados graduais.\n\nManda para quem ainda acha que só agulha resolve.\n\nAgende sua avaliação pelo link na bio ou pelo WhatsApp (41) 99212-8527.\n\nIndicação feita na avaliação. Os resultados variam de pessoa para pessoa."
+     }
+    ]
+   }
+  ]
+ }
+];
+
+/* ---------- utilidades ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const K = id => 'cp-' + id;
+const hoje = () => new Date().toISOString().slice(0, 10);
+const fmtD = iso => { if (!iso) return ''; const p = String(iso).slice(0, 10).split('-'); return p[2] + '/' + p[1]; };
+const fmtDH = iso => { try { const d = new Date(iso); return d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; } };
+const clone = o => JSON.parse(JSON.stringify(o));
+const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove('on'), 2600); }
+
+/* tema */
+if (ls.get('cp-tema') === 'dark') document.documentElement.dataset.theme = 'dark';
+function trocaTema() {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  if (dark) document.documentElement.dataset.theme = 'dark'; else delete document.documentElement.dataset.theme;
+  ls.set('cp-tema', dark ? 'dark' : 'light');
+}
+
+const isAdm = new URLSearchParams(location.search).get('adm') === PORTAL_ADM_TOKEN;
+
+/* ---------- estado ---------- */
+let pecas = {}, statusMap = {}, comentarios = {}, escolhas = {};
+let verVersao = {}, mostrarDiff = {}, trechoPendente = null;
+let filtroMes = ls.get('cp-mes') || '';   // '' = todos · 'AAAA-MM'
+let filtroDe = ls.get('cp-de') || '', filtroAte = ls.get('cp-ate') || '';
+const MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const dataDe = p => p.entrega || (p.versoes[0] && p.versoes[0].data) || '';
+const nomeMes = m => m ? MESES[+m.slice(5, 7) - 1] + ' ' + m.slice(0, 4) : 'Todos os meses';
+const rotuloData = p => p.entrega ? 'Entrega ' + fmtD(p.entrega) : (dataDe(p) ? 'Enviada em ' + fmtD(dataDe(p)) : '');
+const filtroAtivo = () => !!(filtroMes || filtroDe || filtroAte);
+function passaFiltro(p) {
+  const d = dataDe(p);
+  if (filtroMes && d.slice(0, 7) !== filtroMes) return false;
+  if (filtroDe && (!d || d < filtroDe)) return false;
+  if (filtroAte && (!d || d > filtroAte)) return false;
+  return true;
+}
+function mesesDisponiveis() {
+  const set = new Set(Object.values(pecas).filter(p => !p.removido && (isAdm || !p.rascunho)).map(p => dataDe(p).slice(0, 7)).filter(Boolean));
+  return [...set].sort().reverse();
+}
+function setFiltro(qual, v) {
+  if (qual === 'mes') { filtroMes = v; ls.set('cp-mes', v); }
+  if (qual === 'de') { filtroDe = v; ls.set('cp-de', v); }
+  if (qual === 'ate') { filtroAte = v; ls.set('cp-ate', v); }
+  rota();
+}
+function limpaFiltro() { filtroMes = filtroDe = filtroAte = ''; ['cp-mes', 'cp-de', 'cp-ate'].forEach(k => ls.set(k, '')); rota(); }
+function barraFiltro(qtd) {
+  const meses = mesesDisponiveis(), n = qtd == null ? visiveis().length : qtd;
+  return '<div class="fbar no-print' + (filtroAtivo() ? ' on' : '') + '"><span class="fbar-t"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Filtrar por data</span>' +
+    '<select onchange="setFiltro(\'mes\', this.value)" aria-label="Mês"><option value="">Todos os meses</option>' + meses.map(m => '<option value="' + m + '"' + (m === filtroMes ? ' selected' : '') + '>' + nomeMes(m) + '</option>').join('') + '</select>' +
+    '<label>De <input type="date" value="' + esc(filtroDe) + '" onchange="setFiltro(\'de\', this.value)"></label>' +
+    '<label>Até <input type="date" value="' + esc(filtroAte) + '" onchange="setFiltro(\'ate\', this.value)"></label>' +
+    (filtroAtivo() ? '<button class="btn line sm" onclick="limpaFiltro()">Limpar filtro</button>' : '') +
+    '<span class="fbar-n">' + n + (n === 1 ? ' peça' : ' peças') + '</span></div>';
+}
+
+/* ---------- Supabase ---------- */
+async function sbGet(path) {
+  try { const r = await fetch(SUPABASE_URL + '/rest/v1/' + path, { headers: SB_H }); return r.ok ? await r.json() : []; } catch (e) { return []; }
+}
+async function sbPost(table, body, upsert) {
+  try {
+    const r = await fetch(SUPABASE_URL + '/rest/v1/' + table, { method: 'POST', headers: Object.assign({}, SB_H, upsert ? { Prefer: 'resolution=merge-duplicates' } : {}), body: JSON.stringify(body) });
+    if (!r.ok) throw new Error(r.status);
+    return true;
+  } catch (e) { toast('Não consegui salvar agora. Confira a internet e tente de novo.'); return false; }
+}
+const campo = (id, nome, valor) => sbPost('post_fields', { client_slug: SLUG, post_key: K(id), field_name: nome, field_value: valor, updated_at: new Date().toISOString() }, true);
+
+function lerComentario(r) {
+  const m = /^(?:\[v(\d+)\]\s)?(?:\[(Em ajuste|Não aprovado)\]\s)?(?:“([\s\S]*?)”\s→\s)?([\s\S]*)$/.exec(r.comment_text || '');
+  return { versao: m[1] ? +m[1] : null, motivo: m[2] || '', trecho: m[3] || '', texto: m[4] || '', autor: r.author || '', data: r.created_at };
+}
+const montarComentario = c => '[v' + c.versao + '] ' + (c.motivo ? '[' + c.motivo + '] ' : '') + (c.trecho ? '“' + c.trecho + '” → ' : '') + c.texto;
+
+async function carregar() {
+  PECAS_BASE.forEach(p => { pecas[p.id] = clone(p); });
+  const q = 'client_slug=eq.' + encodeURIComponent(SLUG);
+  const [st, cm, fs] = await Promise.all([
+    sbGet('post_status?' + q + '&select=post_key,status'),
+    sbGet('post_comments?' + q + '&select=post_key,author,comment_text,created_at&order=created_at.asc'),
+    sbGet('post_fields?' + q + '&select=post_key,field_name,field_value')
+  ]);
+  st.forEach(r => { statusMap[r.post_key] = r.status || ''; });
+  cm.forEach(r => { if (/\[TESTE\]/.test(r.comment_text || '')) return; (comentarios[r.post_key] = comentarios[r.post_key] || []).push(lerComentario(r)); });
+  fs.forEach(r => {
+    try {
+      if (r.field_name === 'peca') { const p = JSON.parse(r.field_value); if (p && p.id) pecas[p.id] = p; }
+      else if (r.field_name === 'escolhas') escolhas[r.post_key] = JSON.parse(r.field_value) || {};
+    } catch (e) {}
+  });
+  rota();
+}
+
+/* ---------- dados derivados ---------- */
+const ORDEM = Object.keys(TIPOS);
+function visiveis() {
+  return Object.values(pecas).filter(p => !p.removido && (isAdm || !p.rascunho) && passaFiltro(p))
+    .sort((a, b) => ORDEM.indexOf(a.tipo) - ORDEM.indexOf(b.tipo) || String(a.entrega || '').localeCompare(String(b.entrega || '')) || a.titulo.localeCompare(b.titulo));
+}
+const st = id => statusMap[K(id)] || '';
+const ST_LABEL = { '': 'Aguardando avaliação', aprovado: 'Aprovado', ajustes: 'Em ajuste', naoaprova: 'Não aprovado' };
+const ST_BTN = [ ['aprovado', '✓', 'Aprovado'], ['ajustes', '↻', 'Em ajuste'], ['naoaprova', '✕', 'Não aprovado'] ];
+const ultima = p => p.versoes.length - 1;
+const versaoAberta = p => Math.min(verVersao[p.id] != null ? verVersao[p.id] : ultima(p), ultima(p));
+function escolhaDe(p, sec) { const e = escolhas[K(p.id)] || {}; return e[sec.nome]; }
+function textoFinal(p, sec) { return sec.opcoes ? sec.opcoes[escolhaDe(p, sec) || 0] || '' : sec.texto || ''; }
+function contagem(lista) { const n = { '': 0, aprovado: 0, ajustes: 0, naoaprova: 0 }; lista.forEach(p => { n[st(p.id)] = (n[st(p.id)] || 0) + 1; }); return n; }
+
+/* ---------- rotas ---------- */
+function ir(hash) { location.hash = hash; }
+window.addEventListener('hashchange', rota);
+document.addEventListener('click', e => { if (document.body.classList.contains('side-open') && !e.target.closest('.side') && !e.target.closest('.menu-btn')) document.body.classList.remove('side-open'); });
+function rota() {
+  document.body.classList.remove('side-open');
+  esconderSelBtn();
+  const h = location.hash.replace(/^#\/?/, '');
+  const [r, id] = h.split('/');
+  renderSide(r === 'p' ? id : r);
+  if (r === 'p' && pecas[id] && !pecas[id].removido && (isAdm || !pecas[id].rascunho)) renderPeca(id);
+  else if (r === 'ajustes') renderAjustes();
+  else if (r === 'g' && TIPOS[id]) renderGrupo(id);
+  else renderHome();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- barra lateral ---------- */
+const ICO = {
+  home: '<svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>',
+  meta: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><rect x="7" y="6" width="10" height="8" rx="1.5"/><path d="M7 17h6"/></svg>',
+  motion: '<svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 9.5l4 2.5-4 2.5z"/></svg>',
+  google: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>',
+  lp: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18"/></svg>',
+  email: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg>',
+  whatsapp: '<svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5z"/></svg>',
+  roteiro: '<svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>',
+  ajustes: '<svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>'
+};
+ICO.outro = ICO.roteiro; ICO.carrossel = ICO.meta; ICO.stories = ICO.motion; ICO.offline = ICO.lp;
+function renderSide() {
+  const [r, id] = location.hash.replace(/^#\/?/, '').split('/');
+  const pecaAtiva = r === 'p' ? id : null;
+  const grupoAtivo = r === 'g' ? id : (pecaAtiva && pecas[pecaAtiva] ? pecas[pecaAtiva].tipo : null);
+  const lista = visiveis(), n = contagem(lista);
+  const pendAj = n.ajustes + n.naoaprova;
+  let h = '<div class="side-lbl">Navegação</div>' +
+    '<button class="nav-btn' + (!r ? ' active' : '') + '" onclick="ir(\'\')">' + ICO.home + 'Home</button>';
+  ORDEM.forEach(t => {
+    const g = lista.filter(p => p.tipo === t);
+    if (!g.length) return;
+    const pend = g.filter(p => pendente(p.id)).length, aberto = grupoAtivo === t;
+    h += '<button class="nav-btn' + (r === 'g' && aberto ? ' active' : '') + (aberto ? ' open' : '') + '" onclick="ir(\'/g/' + t + '\')" title="' + (pend ? pend + ' aguardando avaliação' : 'Tudo avaliado') + '">' + ICO[t] + TIPOS[t].grupo +
+      '<span class="n">' + (pend || '✓') + '</span><span class="chev">›</span></button>';
+    if (aberto) {
+      h += '<div class="sub">' + g.map(p => '<button class="item' + (pecaAtiva === p.id ? ' active' : '') + '" onclick="ir(\'/p/' + p.id + '\')" title="' + esc(p.titulo + ' · ' + ST_LABEL[st(p.id)]) + '"><span class="dot s-' + st(p.id) + '"></span><span class="it-t">' + esc(p.titulo) + '</span>' + (p.rascunho ? '<span class="tag-r">R</span>' : '') + '</button>').join('') + '</div>';
+    }
+  });
+  h += '<button class="nav-btn' + (r === 'ajustes' ? ' active' : '') + '" onclick="ir(\'/ajustes\')">' + ICO.ajustes + 'Ajustes' + (pendAj ? '<span class="n alerta">' + pendAj + '</span>' : '') + '</button>';
+  if (isAdm) {
+    h += '<div class="side-adm"><span class="adm-pill">MODO V4</span><button class="btn red sm" onclick="abrirEditor()">+ Nova peça</button>' +
+      '<button class="btn line sm" onclick="copiar(linkCliente(), \'Link do cliente copiado\')">Copiar link do cliente</button>' +
+      '<button class="btn line sm" onclick="copiar(mensagemWhats(), \'Mensagem copiada, é só colar no WhatsApp\')">Copiar mensagem para o cliente</button></div>';
+  }
+  $('#sideNav').innerHTML = h;
+}
+
+/* ---------- home ---------- */
+function renderHome() {
+  $('#decide').hidden = true;
+  const lista = visiveis(), n = contagem(lista);
+  let h = '';
+  if (isAdm) h += '<div class="adm-note"><b>Você está no link da V4.</b> Peças em <b>rascunho</b> só aparecem aqui. Para liberar ao cliente, abra a peça → <b>Editar</b> → desmarque “Rascunho”.</div>';
+  h += '<section class="card hero"><div class="eyebrow">Lumina Clinic · Portal de Copy</div><h1>Bem-vindo ao seu portal</h1>' +
+    '<p>Aqui você lê e avalia os textos dos anúncios, vídeos e materiais antes de eles irem para o ar. Seus comentários chegam direto para o time da V4.</p>' +
+    '<div class="steps"><div class="step"><b>1. Leia a peça</b>Veja o texto, o objetivo e a prévia de como fica.</div>' +
+    '<div class="step"><b>2. Comente</b>Selecione um trecho com o mouse para comentar só ele.</div>' +
+    '<div class="step"><b>3. Dê seu parecer</b>Aprovado, Em ajuste ou Não aprovado.</div></div>' +
+    (n[''] ? '<div style="margin-top:22px"><button class="btn red" onclick="ir(\'/p/' + lista.find(p => pendente(p.id)).id + '\')">Começar a avaliar →</button></div>' : '') + '</section>';
+  h += '<div style="margin-top:22px"></div>' + barraFiltro();
+  h += '<div class="stats" style="margin-top:0"><div class="stat"><b>' + n[''] + '</b><span>Aguardando avaliação</span></div><div class="stat s-aprovado"><b>' + n.aprovado + '</b><span>Aprovadas</span></div><div class="stat s-ajustes"><b>' + n.ajustes + '</b><span>Em ajuste</span></div><div class="stat s-naoaprova"><b>' + n.naoaprova + '</b><span>Não aprovadas</span></div></div>';
+  const grupos = ORDEM.filter(t => lista.some(p => p.tipo === t));
+  if (!grupos.length) h += filtroAtivo() ? '<div class="empty">Nenhuma peça nesse período. <button class="btn line sm" onclick="limpaFiltro()">Limpar filtro</button></div>' : '<div class="empty">Ainda não há copies para avaliar. Assim que o time da V4 publicar, elas aparecem aqui.</div>';
+  else {
+    h += '<div class="cards">' + grupos.map(t => {
+      const g = lista.filter(p => p.tipo === t), pend = g.filter(p => pendente(p.id)).length;
+      return '<button class="card gcard" onclick="ir(\'/g/' + t + '\')"><div class="ill">' + ILUS[t] + '</div><div class="gbody"><h3>' + TIPOS[t].grupo + '</h3><p>' + TIPOS[t].desc + '</p>' +
+        '<div class="gstat' + (pend ? '' : ' ok') + '">' + (pend ? pend + ' aguardando sua avaliação →' : 'Tudo avaliado ✓') + '</div></div></button>';
+    }).join('') + '</div>';
+  }
+  $('#main').innerHTML = h;
+}
+
+/* ---------- grupo ---------- */
+function renderGrupo(t) {
+  $('#decide').hidden = true;
+  const g = visiveis().filter(p => p.tipo === t), n = contagem(g);
+  let h = '<button class="voltar" onclick="ir(\'\')">‹ Home</button><div class="eyebrow">Lumina Clinic · Portal de Copy</div><h1 class="pc-h1">' + esc(TIPOS[t].grupo) + '</h1>' +
+    '<p style="color:var(--muted);margin:-6px 0 6px">' + TIPOS[t].desc + '</p>' +
+    barraFiltro(g.length) + '<p style="font-size:13px;color:var(--muted);margin:0 0 18px"><b style="color:var(--text)">' + n[''] + '</b> aguardando · <b style="color:var(--safe)">' + n.aprovado + '</b> aprovadas · <b style="color:var(--care)">' + n.ajustes + '</b> em ajuste · <b style="color:var(--danger)">' + n.naoaprova + '</b> não aprovadas</p>';
+  if (!g.length) h += '<div class="empty">Nenhuma peça neste grupo' + (filtroAtivo() ? ' nesse período' : '') + '.</div>';
+  h += '<div class="pcards">' + g.map(p => {
+    const s = st(p.id), partes = p.titulo.split(' · ');
+    const num = partes.length > 1 ? partes[0] : TIPOS[p.tipo].nome, nome = partes.length > 1 ? partes.slice(1).join(' · ') : p.titulo;
+    const v = p.versoes[ultima(p)], prim = v.secoes.find(x => x.chave === 'arteTitulo') || v.secoes.find(x => (x.texto || '').trim() && x.nome !== 'Referência') || v.secoes[0];
+    const trecho = prim ? textoFinal(p, prim).replace(/^Texto na tela:\s*/, '').split('\n')[0] : '';
+    return '<button class="card pcard" onclick="ir(\'/p/' + p.id + '\')"><span class="num">' + esc(num) + (p.versoes.length > 1 ? ' · versão ' + p.versoes.length : '') + (p.rascunho ? ' <span class="tag-r">RASCUNHO</span>' : '') + '</span><h3>' + esc(nome) + '</h3>' +
+      '<div class="trecho">' + esc(trecho) + '</div><div class="data-tag">' + rotuloData(p) + '</div><div class="rod"><span class="pill s-' + s + '">' + ST_LABEL[s] + '</span><span class="abrir">' + (s ? 'Ver →' : 'Avaliar →') + '</span></div></button>';
+  }).join('') + '</div>';
+  $('#main').innerHTML = h;
+}
+
+/* ---------- peça ---------- */
+function renderPeca(id) {
+  const p = pecas[id];
+  let lista = visiveis(), pos = lista.findIndex(x => x.id === id);
+  if (pos < 0) { lista = [pecas[id]]; pos = 0; }
+  const vi = versaoAberta(p), v = p.versoes[vi], anterior = vi > 0 ? p.versoes[vi - 1] : null;
+  const diff = !!(mostrarDiff[id] && anterior);
+  const s = st(id);
+  const cms = comentarios[K(id)] || [];
+  const cmsVersao = cms.filter(c => (c.versao || 1) === vi + 1);
+
+  let h = '<button class="voltar no-print" onclick="ir(\'/g/' + p.tipo + '\')">‹ ' + TIPOS[p.tipo].grupo + '</button>' +
+    '<div class="pc-top"><span class="eyebrow">' + TIPOS[p.tipo].nome + ' · peça ' + (pos + 1) + ' de ' + lista.length + '</span>' +
+    (rotuloData(p) ? '<span class="data-tag">' + rotuloData(p) + '</span>' : '') +
+    (p.rascunho ? '<span class="tag-r">RASCUNHO · só a V4 vê</span>' : '') + '</div>';
+  h += '<h1 class="pc-h1">' + esc(p.titulo) + '</h1><div class="pc-meta"><span class="pill s-' + s + '">' + ST_LABEL[s] + '</span>';
+  if (p.versoes.length > 1) {
+    h += '<span class="vers">' + p.versoes.map((x, i) => '<button class="' + (i === vi ? 'on' : '') + '" onclick="trocaVersao(\'' + id + '\',' + i + ')">Versão ' + (i + 1) + '</button>').join('') + '</span>';
+    if (anterior) h += '<label class="tgl"><input type="checkbox" ' + (diff ? 'checked' : '') + ' onchange="mostrarDiff[\'' + id + '\']=this.checked;renderPeca(\'' + id + '\')"> Mostrar o que mudou</label>';
+  }
+  if (isAdm) h += '<span style="flex:1"></span><button class="btn line sm" onclick="abrirEditor(\'' + id + '\')">Editar</button><button class="btn ghost sm" onclick="removerPeca(\'' + id + '\')">Remover</button>';
+  h += '</div>';
+
+  const c = p.contexto || {};
+  const ctxItens = [['Situação atual', c.situacao], ['Mecanismo', c.mecanismo], ['Resultado esperado', c.resultado], ['Objetivo', c.objetivo], ['Para quem', c.publico], ['Onde vai aparecer', c.canal], ['Observação', c.observacao]].filter(x => x[1]);
+  if (ctxItens.length) h += '<details class="card ctx" open><summary>Sobre esta peça</summary><div class="ctx-g">' + ctxItens.map(x => '<div><span>' + x[0] + '</span>' + esc(x[1]) + '</div>').join('') + '</div></details>';
+
+  if (vi < ultima(p)) h += '<div class="old-note">Você está vendo a versão ' + (vi + 1) + ', que já foi substituída. <a href="javascript:trocaVersao(\'' + id + '\',' + ultima(p) + ')">Ver a versão atual</a></div>';
+  if (v.nota) h += '<div class="vnote"><b>O que mudou nesta versão:</b> ' + esc(v.nota) + '</div>';
+
+  h += '<div class="pc-grid"><article class="card doc" id="doc">';
+  v.secoes.forEach((sec, si) => {
+    const antes = anterior ? anterior.secoes.find(x => x.nome === sec.nome) : null;
+    h += '<section class="sec"><div class="sec-h"><span class="sec-n">' + esc(sec.nome) + '</span>' + (sec.opcoes ? '' : contador(sec, sec.texto)) + '</div>';
+    if (sec.opcoes) {
+      const e = escolhaDe(p, sec);
+      h += '<div class="ab-h">Teste com ' + sec.opcoes.length + ' opções. ' + (e == null ? 'Qual você prefere?' : 'Você escolheu a opção ' + 'AB'[e] + '.') + '</div><div class="ab">';
+      sec.opcoes.forEach((o, oi) => {
+        const ant = antes ? (antes.opcoes ? antes.opcoes[oi] : (oi === 0 ? antes.texto : null)) : null;
+        h += '<div class="opt' + (e === oi ? ' on' : '') + '"><div class="opt-l">Opção ' + 'AB'[oi] + contador(sec, o) + '</div><div class="txt">' + corpo(o, ant, diff, cmsVersao) + '</div>' +
+          (vi === ultima(p) ? '<button class="btn sm ' + (e === oi ? 'dark' : 'line') + '" onclick="escolher(\'' + id + '\',' + si + ',' + oi + ')">' + (e === oi ? '✓ Escolhida' : 'Escolher esta') + '</button>' : '') + '</div>';
+      });
+      h += '</div>';
+    } else {
+      const ant = antes ? (antes.opcoes ? antes.opcoes[0] : antes.texto) : null;
+      h += '<div class="txt">' + corpo(sec.texto, ant, diff, cmsVersao) + '</div>';
+    }
+    h += '</section>';
+  });
+  h += '</article><aside class="pc-side">';
+  const pv = previa(p, v);
+  if (pv) h += '<div class="card panel no-print"><div class="panel-t">Prévia</div>' + pv + '<div class="pv-cap">Simulação aproximada. A arte final é feita pelo design.</div></div>';
+  h += '<div class="card panel" id="cmPanel"><div class="panel-t"><span>Comentários</span><span>' + cms.length + '</span></div>' +
+    '<div id="cmQ"></div><textarea id="cmTxt" placeholder="Escreva aqui o que você quer mudar…"></textarea>' +
+    '<div class="cm-row"><input id="cmAutor" placeholder="Seu nome" value="' + esc(ls.get('cp-autor') || (isAdm ? 'V4' : '')) + '"><button class="btn dark sm" onclick="enviarComentario(\'' + id + '\')">Enviar</button></div>' +
+    '<div class="hint">Dica: selecione um trecho do texto para comentar só ele.</div>' +
+    '<div class="cms">' + cms.slice().reverse().map(c => '<div class="cm' + ((c.versao || 1) !== vi + 1 ? ' cm-old' : '') + '"><div class="cm-a"><b>' + esc(c.autor || 'Sem nome') + '</b> · ' + fmtDH(c.data) + ' · versão ' + (c.versao || 1) +
+      (c.motivo ? '<span class="cm-st s-' + (c.motivo === 'Em ajuste' ? 'ajustes' : 'naoaprova') + '">' + esc(c.motivo) + '</span>' : '') + '</div>' + (c.trecho ? '<div class="cm-q"><span>“' + esc(c.trecho) + '”</span></div>' : '') + esc(c.texto) + '</div>').join('') + '</div></div>';
+  h += '</aside></div>';
+  $('#main').innerHTML = h;
+  renderTrecho();
+  renderDecide(id);
+}
+
+function contador(sec, txt) {
+  if (!sec.limite) return '';
+  const n = (txt || '').length, over = n > sec.limite;
+  return '<span class="cnt' + (over ? (sec.dica ? ' dica' : ' over') : '') + '" title="' + (sec.dica ? 'Limite recomendado (o texto não é cortado, mas pode aparecer com “Ver mais”)' : 'Limite da plataforma') + '">' + n + ' / ' + sec.limite + (over && sec.dica ? ' · aparece com “Ver mais”' : '') + '</span>';
+}
+
+function corpo(txt, anterior, diff, cms) {
+  txt = txt || '';
+  if (diff && anterior != null && anterior !== txt) return diffHtml(anterior, txt);
+  let out = esc(txt);
+  cms.forEach(c => {
+    if (!c.trecho) return;
+    const t = esc(c.trecho), i = out.indexOf(t);
+    if (i < 0 || /<mark[^>]*>[^<]*$/.test(out.slice(0, i))) return;
+    out = out.slice(0, i) + '<mark title="' + esc(c.autor + ': ' + c.texto) + '">' + t + '</mark>' + out.slice(i + t.length);
+  });
+  return out;
+}
+
+function diffHtml(a, b) {
+  const A = a.split(/(\s+)/).filter(x => x !== ''), B = b.split(/(\s+)/).filter(x => x !== '');
+  const n = A.length, m = B.length, W = m + 1, dp = new Int32Array((n + 1) * W);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i * W + j] = A[i] === B[j] ? dp[(i + 1) * W + j + 1] + 1 : Math.max(dp[(i + 1) * W + j], dp[i * W + j + 1]);
+  const ops = [];
+  let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (A[i] === B[j]) { ops.push(['=', A[i]]); i++; j++; }
+    else if (dp[(i + 1) * W + j] >= dp[i * W + j + 1]) ops.push(['-', A[i++]]);
+    else ops.push(['+', B[j++]]);
+  }
+  while (i < n) ops.push(['-', A[i++]]);
+  while (j < m) ops.push(['+', B[j++]]);
+  // Junta trechos alterados vizinhos num bloco "antes" riscado + "depois" novo.
+  let out = '', k = 0;
+  const muda = x => x && x[0] !== '=';
+  while (k < ops.length) {
+    if (!muda(ops[k])) { out += esc(ops[k][1]); k++; continue; }
+    let del = '', ins = '';
+    while (k < ops.length && (muda(ops[k]) || (/^\s+$/.test(ops[k][1]) && muda(ops[k + 1]) && (del || ins)))) {
+      const [t, s] = ops[k];
+      if (t !== '+') del += s;
+      if (t !== '-') ins += s;
+      k++;
+    }
+    if (del.trim()) out += '<del>' + esc(del) + '</del>' + (ins.trim() ? ' ' : '');
+    if (ins.trim()) out += '<ins>' + esc(ins) + '</ins>';
+  }
+  return out;
+}
+
+function previa(p, v) {
+  const val = ch => v.secoes.filter(s => s.chave === ch).map(s => textoFinal(p, s)).filter(Boolean);
+  if (p.tipo === 'meta' || p.tipo === 'carrossel') {
+    const pri = val('principal')[0] || '';
+    const curto = pri.length > 125 ? esc(pri.slice(0, 125).trimEnd()) + '… <b style="color:#65676B">Ver mais</b>' : esc(pri);
+    const pag = p.pagina || 'Lumina Clinic';
+    const temArte = val('arteTitulo').length || val('arteSub').length || val('arteSelo').length;
+    const arte = temArte
+      ? '<div class="pv-img pv-arte" style="background:' + esc(p.fundo || 'linear-gradient(135deg,#141414,#E4241A)') + '">' +
+        (val('arteSelo')[0] ? '<span class="a-selo">' + esc(val('arteSelo')[0]) + '</span>' : '') +
+        '<div class="a-h">' + esc(val('arteTitulo')[0] || '') + '</div>' + (val('arteSub')[0] ? '<div class="a-s">' + esc(val('arteSub')[0]) + '</div>' : '') +
+        (val('arteCta')[0] ? '<span class="a-cta">' + esc(val('arteCta')[0]) + '</span>' : '') + '</div>'
+      : '<div class="pv-img">Arte do anúncio</div>';
+    return '<div class="pv-meta"><div class="pv-h"><div class="pv-av">' + esc(pag[0]) + '</div><div><b>' + esc(pag) + '</b><small>Patrocinado</small></div></div><div class="pv-txt">' + curto + '</div>' + arte +
+      '<div class="pv-foot"><div><small>' + esc(p.dominio || 'WhatsApp') + '</small><b>' + esc(val('titulo')[0] || '') + '</b><span>' + esc(val('descricao')[0] || '') + '</span></div><span class="pv-cta">' + esc(val('cta')[0] || 'Saiba mais') + '</span></div></div>';
+  }
+  if (p.tipo === 'google') return '<div class="pv-g"><small><b>Patrocinado</b></small><div class="u">souluminaclinic</div><div class="h">' + esc(val('titulo').join(' | ')) + '</div><div class="d">' + esc(val('descricao').join(' ')) + '</div></div>';
+  if (p.tipo === 'whatsapp') { const m = val('mensagem')[0]; return m ? '<div class="pv-wa"><div>' + esc(m) + '<small>10:32</small></div></div>' : ''; }
+  if (p.tipo === 'email') return '<div class="pv-em"><b>Lumina Clinic</b><b>' + esc(val('assunto')[0] || '') + '</b><div class="p">' + esc(val('preheader')[0] || '') + '</div></div>';
+  return '';
+}
+
+/* ---------- barra de parecer ---------- */
+function renderDecide(id) {
+  let lista = visiveis(), i = lista.findIndex(p => p.id === id); const p = pecas[id];
+  if (i < 0) { lista = [p]; i = 0; }
+  const prev = lista[i - 1], next = lista[i + 1];
+  const atual = versaoAberta(p) === ultima(p), s = st(id);
+  let h = '<div class="decide-in"><div class="nav-wrap" style="display:contents">' +
+    '<button class="nav-r" ' + (prev ? 'onclick="ir(\'/p/' + prev.id + '\')"' : 'disabled') + ' aria-label="Peça anterior">‹</button>' +
+    '<span class="pos">' + (i + 1) + ' de ' + lista.length + '</span>' +
+    '<button class="nav-r" ' + (next ? 'onclick="ir(\'/p/' + next.id + '\')"' : 'disabled') + ' aria-label="Próxima peça">›</button></div><span class="sp"></span>';
+  if (atual) {
+    h += '<span class="decide-lbl">Seu parecer</span>' + ST_BTN.map(b => '<button class="st-btn' + (s === b[0] ? ' on' : '') + '" data-s="' + b[0] + '" onclick="parecer(\'' + id + '\',\'' + b[0] + '\')"><i>' + b[1] + '</i>' + b[2] + '</button>').join('');
+  } else {
+    h += '<span class="pos">Volte para a versão atual para dar seu parecer.</span>';
+  }
+  h += '</div>';
+  const bar = $('#decide'); bar.innerHTML = h; bar.hidden = false;
+}
+function trocaVersao(id, i) { verVersao[id] = i; renderPeca(id); }
+
+/* ---------- ações ---------- */
+async function setStatus(id, s) {
+  statusMap[K(id)] = s;
+  renderSide(id);
+  if (location.hash.indexOf('/p/' + id) >= 0) renderPeca(id);
+  return sbPost('post_status', { client_slug: SLUG, post_key: K(id), status: s, updated_at: new Date().toISOString() }, true);
+}
+function proximaPendente(id) {
+  const lista = visiveis(), i = lista.findIndex(x => x.id === id);
+  return lista.slice(i + 1).concat(lista.slice(0, i)).find(x => pendente(x.id));
+}
+async function parecer(id, s) {
+  const p = pecas[id], vAtual = ultima(p) + 1;
+  if (st(id) === s) { await setStatus(id, ''); toast('Parecer desfeito'); return; }
+  const txt = $('#cmTxt').value.trim();
+  if (s === 'aprovado') {
+    const faltaEscolha = p.versoes[ultima(p)].secoes.some(x => x.opcoes && escolhaDe(p, x) == null);
+    if (faltaEscolha && !confirm('Tem uma parte com opção A e B sem escolha. Aprovar mesmo assim? (Vamos considerar a opção A.)')) return;
+    if (txt && !(await enviarComentario(id))) return;
+    if (!(await setStatus(id, 'aprovado'))) return;
+    const prox = proximaPendente(id);
+    toast(prox ? 'Aprovado ✓ Indo para a próxima' : 'Aprovado ✓ Tudo avaliado, obrigada!');
+    setTimeout(() => ir(prox ? '/p/' + prox.id : ''), 700);
+    return;
+  }
+  // Em ajuste e Não aprovado pedem um comentário
+  const temComentario = (comentarios[K(id)] || []).some(c => (c.versao || 1) === vAtual);
+  if (!txt && !temComentario) {
+    const t = $('#cmTxt');
+    t.placeholder = s === 'ajustes' ? 'Conte o que precisa ajustar…' : 'Conte por que não foi aprovado…';
+    t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.focus();
+    toast(s === 'ajustes' ? 'Escreva o que precisa ajustar e clique de novo em “Em ajuste”.' : 'Escreva o motivo e clique de novo em “Não aprovado”.');
+    return;
+  }
+  if (txt && !(await enviarComentario(id, ST_LABEL[s]))) return;
+  if (!(await setStatus(id, s))) return;
+  toast(s === 'ajustes' ? 'Ajuste enviado para a V4' : 'Parecer enviado para a V4');
+}
+async function enviarComentario(id, motivo) {
+  const txt = $('#cmTxt').value.trim(); if (!txt) { $('#cmTxt').focus(); return false; }
+  const autor = $('#cmAutor').value.trim(); if (autor) ls.set('cp-autor', autor);
+  const p = pecas[id];
+  const c = { versao: ultima(p) + 1, motivo: motivo || '', trecho: trechoPendente ? trechoPendente.texto : '', texto: txt, autor: autor || (isAdm ? 'V4' : 'Cliente'), data: new Date().toISOString() };
+  const ok = await sbPost('post_comments', { client_slug: SLUG, post_key: K(id), author: c.autor, comment_text: montarComentario(c) });
+  if (!ok) return false;
+  (comentarios[K(id)] = comentarios[K(id)] || []).push(c);
+  trechoPendente = null;
+  verVersao[id] = ultima(p);
+  renderPeca(id); renderSide(id);
+  if (!motivo) toast('Comentário enviado');
+  return true;
+}
+function escolher(id, si, oi) {
+  const p = pecas[id], sec = p.versoes[ultima(p)].secoes[si];
+  const e = escolhas[K(id)] = escolhas[K(id)] || {};
+  e[sec.nome] = oi;
+  renderPeca(id);
+  campo(id, 'escolhas', JSON.stringify(e));
+}
+
+/* ---------- comentar trecho selecionado ---------- */
+const selBtn = $('#selBtn');
+function esconderSelBtn() { selBtn.hidden = true; }
+function checarSelecao() {
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed) { esconderSelBtn(); return; }
+  const txt = sel.toString().trim();
+  const no = sel.anchorNode && (sel.anchorNode.nodeType === 1 ? sel.anchorNode : sel.anchorNode.parentElement);
+  const bloco = no && no.closest('.txt');
+  if (!bloco || txt.length < 2 || !$('#doc')) { esconderSelBtn(); return; }
+  const r = sel.getRangeAt(0).getBoundingClientRect();
+  selBtn.style.top = Math.min(window.innerHeight - 140, r.bottom + 8) + 'px';
+  selBtn.style.left = Math.max(10, Math.min(window.innerWidth - 230, r.left)) + 'px';
+  selBtn.hidden = false;
+  selBtn._trecho = { texto: txt.replace(/\s+/g, ' ').slice(0, 300) };
+}
+document.addEventListener('mouseup', () => setTimeout(checarSelecao, 10));
+document.addEventListener('touchend', () => setTimeout(checarSelecao, 300));
+document.addEventListener('selectionchange', () => { const s = window.getSelection(); if (!s || s.isCollapsed) setTimeout(() => { const s2 = window.getSelection(); if (!s2 || s2.isCollapsed) esconderSelBtn(); }, 200); });
+selBtn.addEventListener('mousedown', e => e.preventDefault());
+selBtn.addEventListener('click', () => {
+  trechoPendente = selBtn._trecho; esconderSelBtn();
+  window.getSelection().removeAllRanges();
+  renderTrecho();
+  const t = $('#cmTxt'); if (t) { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.focus(); }
+});
+function renderTrecho() {
+  const q = $('#cmQ'); if (!q) return;
+  q.innerHTML = trechoPendente ? '<div class="cm-q"><span>“' + esc(trechoPendente.texto) + '”</span><button onclick="trechoPendente=null;renderTrecho()" title="Tirar o trecho">✕</button></div>' : '';
+}
+
+/* ---------- ajustes e reprovações ---------- */
+function renderAjustes() {
+  $('#decide').hidden = true;
+  const lista = visiveis().filter(p => st(p.id) === 'ajustes' || st(p.id) === 'naoaprova');
+  let h = '<div class="eyebrow">Lumina Clinic · Portal de Copy</div><h1 class="pc-h1">Ajustes e reprovações</h1><p style="color:var(--muted);margin:-6px 0 18px">Peças marcadas como Em ajuste ou Não aprovado, com os comentários da versão atual.</p>' + barraFiltro(lista.length);
+  h += '<div class="no-print" style="margin-bottom:18px"><button class="btn line sm" onclick="window.print()">🖨 Baixar em PDF</button></div>';
+  if (!lista.length) h += '<div class="empty">Nenhum ajuste pendente.</div>';
+  lista.forEach(p => {
+    const v = ultima(p) + 1, s = st(p.id);
+    const cms = (comentarios[K(p.id)] || []).filter(c => (c.versao || 1) === v);
+    h += '<div class="card aj"><div class="pc-top"><span class="eyebrow">' + TIPOS[p.tipo].nome + ' · versão ' + v + '</span><span class="pill s-' + s + '">' + ST_LABEL[s] + '</span></div><h3>' + esc(p.titulo) + '</h3>' +
+      (cms.length ? cms.map(c => '<div class="cm"><div class="cm-a"><b>' + esc(c.autor || 'Sem nome') + '</b> · ' + fmtDH(c.data) + '</div>' + (c.trecho ? '<div class="cm-q"><span>“' + esc(c.trecho) + '”</span></div>' : '') + esc(c.texto) + '</div>').join('') : '<div class="cm">Sem comentário escrito.</div>') +
+      '<div class="no-print" style="margin-top:12px"><button class="btn line sm" onclick="ir(\'/p/' + p.id + '\')">Abrir peça</button></div></div>';
+  });
+  $('#main').innerHTML = h;
+}
+
+/* ---------- link e mensagem (V4) ---------- */
+const linkCliente = () => location.origin + location.pathname;
+function mensagemWhats() {
+  const lista = Object.values(pecas).filter(p => !p.removido && !p.rascunho);
+  const pend = lista.filter(p => pendente(p.id));
+  return 'Oie! Tudo bem? As copies da Lumina Clinic estão no portal para avaliação:\n' + linkCliente() + '\n\n' +
+    (pend.length ? 'Aguardando vocês (' + pend.length + '):\n' + pend.map(p => '• ' + p.titulo + (p.versoes.length > 1 ? ' (versão ' + p.versoes.length + ')' : '')).join('\n') + '\n\n' : '') +
+    'É só abrir, comentar o que quiser (dá para selecionar um trecho) e marcar Aprovado, Em ajuste ou Não aprovado. Qualquer dúvida, me chama!';
+}
+function copiar(txt, msg) {
+  const fim = () => toast(msg);
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(fim, () => fallback());
+  else fallback();
+  function fallback() { const t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); fim(); } catch (e) { prompt('Copie:', txt); } t.remove(); }
+}
+
+/* ---------- editor (V4) ---------- */
+let edId = null;
+function abrirEditor(id) {
+  if (!isAdm) return;
+  edId = id || null;
+  const p = id ? pecas[id] : { tipo: 'meta', titulo: '', entrega: '', rascunho: true, contexto: {}, versoes: [{ secoes: clone(MODELOS.meta).map(s => Object.assign(s, { texto: '' })) }] };
+  const v = p.versoes[ultima(p)], c = p.contexto || {};
+  const inp = (rot, idc, val, full) => '<div' + (full ? ' class="full"' : '') + '><label class="f">' + rot + '</label><input id="' + idc + '" value="' + esc(val) + '"></div>';
+  let h = '<div class="mbox"><div class="eyebrow">Modo V4</div><h2>' + (id ? 'Editar peça' : 'Nova peça') + '</h2><div class="fg">' +
+    inp('Título da peça', 'edTitulo', p.titulo, true) +
+    '<div><label class="f">Tipo</label><select id="edTipo" onchange="trocaModelo()">' + ORDEM.map(t => '<option value="' + t + '"' + (t === p.tipo ? ' selected' : '') + '>' + TIPOS[t].nome + '</option>').join('') + '</select></div>' +
+    '<div><label class="f">Data (entrega prevista)</label><input id="edEntrega" type="date" value="' + esc(p.entrega || '') + '"></div>' +
+    inp('Situação atual', 'edSit', c.situacao) + inp('Mecanismo', 'edMec', c.mecanismo) +
+    inp('Resultado esperado', 'edRes', c.resultado) + inp('Objetivo', 'edObj', c.objetivo) +
+    inp('Para quem', 'edPub', c.publico) + inp('Onde vai aparecer', 'edCanal', c.canal) +
+    inp('Observação', 'edObs', c.observacao, true) +
+    '<div class="full"><label class="tgl"><input type="checkbox" id="edRasc"' + (p.rascunho ? ' checked' : '') + '> Rascunho (só a V4 vê; desmarque para liberar ao cliente)</label></div></div>' +
+    '<h3 class="ed-h">Partes do texto</h3><div style="font-size:13px;color:var(--muted)">Preencha a “Opção B” só quando quiser que o cliente escolha entre duas versões.</div>' +
+    '<div id="edSecs"></div><button class="btn line sm" style="margin-top:10px" onclick="addSecao()">+ Adicionar parte</button>' +
+    (id ? '<h3 class="ed-h">O que mudou</h3><div style="font-size:13px;color:var(--muted);margin-bottom:6px">Aparece para o cliente quando você salva como nova versão.</div><input id="edNota" placeholder="Ex.: Ajustei o título como a Lumina Clinic pediu.">' : '') +
+    '<div class="m-act"><button class="btn ghost" onclick="fecharEditor()">Cancelar</button>' +
+    (id ? '<button class="btn line" onclick="salvarEditor(\'corrigir\')" title="Corrige a versão atual sem criar outra">Salvar na versão atual</button><button class="btn red" onclick="salvarEditor(\'nova\')">Salvar como nova versão</button>'
+        : '<button class="btn red" onclick="salvarEditor(\'criar\')">Criar peça</button>') + '</div></div>';
+  const m = $('#modal'); m.innerHTML = h; m.hidden = false;
+  renderSecoesForm(v.secoes);
+}
+function fecharEditor() { $('#modal').hidden = true; }
+$('#modal').addEventListener('mousedown', e => { if (e.target.id === 'modal') fecharEditor(); });
+function renderSecoesForm(secs) {
+  $('#edSecs').innerHTML = secs.map((s, i) => '<div class="ed-sec"><div class="ed-row">' +
+    '<div><label class="f">Nome da parte</label><input class="s-nome" value="' + esc(s.nome) + '"></div>' +
+    '<div><label class="f">Usar na prévia como</label><select class="s-chave">' + Object.keys(CHAVES).map(k => '<option value="' + k + '"' + ((s.chave || '') === k ? ' selected' : '') + '>' + CHAVES[k] + '</option>').join('') + '</select></div>' +
+    '<div><label class="f">Limite</label><input class="s-lim" type="number" min="0" value="' + (s.limite || '') + '"></div>' +
+    '<button class="btn ghost sm" onclick="remSecao(' + i + ')" title="Remover parte">✕</button></div>' +
+    '<input type="hidden" class="s-dica" value="' + (s.dica ? 1 : '') + '">' +
+    '<label class="f">Texto' + (s.opcoes ? ' (opção A)' : '') + '</label><textarea class="s-a" rows="3">' + esc(s.opcoes ? s.opcoes[0] : s.texto) + '</textarea>' +
+    '<label class="f" style="margin-top:8px">Opção B (opcional)</label><textarea class="s-b" rows="2" style="min-height:44px">' + esc(s.opcoes ? s.opcoes[1] || '' : '') + '</textarea></div>').join('');
+}
+function lerSecoesForm() {
+  return [...document.querySelectorAll('#edSecs .ed-sec')].map(el => {
+    const g = c => el.querySelector(c).value;
+    const s = { nome: g('.s-nome').trim() || 'Texto' };
+    if (g('.s-chave')) s.chave = g('.s-chave');
+    if (+g('.s-lim')) s.limite = +g('.s-lim');
+    if (g('.s-dica')) s.dica = true;
+    const a = g('.s-a'), b = g('.s-b');
+    if (b.trim()) s.opcoes = [a, b]; else s.texto = a;
+    return s;
+  });
+}
+function addSecao() { const s = lerSecoesForm(); s.push({ nome: 'Nova parte', texto: '' }); renderSecoesForm(s); }
+function remSecao(i) { const s = lerSecoesForm(); s.splice(i, 1); renderSecoesForm(s); }
+function trocaModelo() {
+  const atual = lerSecoesForm();
+  const vazio = atual.every(s => !(s.texto || '').trim() && !s.opcoes);
+  if (vazio || confirm('Trocar as partes pelo modelo deste tipo? O texto preenchido será apagado.')) renderSecoesForm(clone(MODELOS[$('#edTipo').value]).map(s => Object.assign(s, { texto: '' })));
+}
+async function salvarEditor(modo) {
+  const titulo = $('#edTitulo').value.trim(); if (!titulo) { $('#edTitulo').focus(); toast('Dê um título para a peça'); return; }
+  const secoes = lerSecoesForm(); if (!secoes.length) { toast('Adicione pelo menos uma parte'); return; }
+  let p;
+  if (modo === 'criar') {
+    const id = titulo.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) + '-' + Date.now().toString(36);
+    p = { id, contexto: {}, versoes: [{ data: hoje(), nota: '', secoes }] };
+  } else {
+    p = clone(pecas[edId]);
+    const nota = ($('#edNota') && $('#edNota').value.trim()) || '';
+    if (modo === 'nova') p.versoes.push({ data: hoje(), nota, secoes });
+    else { const v = p.versoes[ultima(p)]; v.secoes = secoes; if (nota) v.nota = nota; }
+  }
+  const g = s => $(s).value.trim();
+  Object.assign(p, { titulo, tipo: $('#edTipo').value, entrega: $('#edEntrega').value, rascunho: $('#edRasc').checked,
+    contexto: Object.assign({}, p.contexto, { situacao: g('#edSit'), mecanismo: g('#edMec'), resultado: g('#edRes'), objetivo: g('#edObj'), publico: g('#edPub'), canal: g('#edCanal'), observacao: g('#edObs') }) });
+  if (!(await campo(p.id, 'peca', JSON.stringify(p)))) return;
+  pecas[p.id] = p;
+  delete verVersao[p.id];
+  if (modo === 'nova') await admPosNovaVersao(p);
+  fecharEditor();
+  toast(modo === 'nova' ? 'Nova versão publicada' : 'Peça salva');
+  if (location.hash === '#/p/' + p.id) rota(); else ir('/p/' + p.id);
+}
+async function removerPeca(id) {
+  if (!confirm('Remover esta peça do portal? Ela some para o cliente também.')) return;
+  const p = clone(pecas[id]); p.removido = true;
+  if (!(await campo(id, 'peca', JSON.stringify(p)))) return;
+  pecas[id] = p; toast('Peça removida'); ir('');
+}
+
+/* ---------- MODO ADM V4 (13/11/2026): mesmos botões do portal de social media ----------
+   Painel da equipe na Home, status manuais (inclui "Aprovação de ajustes"), liberar/voltar rascunho,
+   copiar link direto e texto da peça, mudar data, liberar tudo. O cliente continua vendo o portal igual. */
+ST_LABEL.aprovajuste = 'Aprovação de ajustes';
+const pendente = id => !st(id) || st(id) === 'aprovajuste';
+contagem = function (lista) {
+  const n = { '': 0, aprovado: 0, ajustes: 0, naoaprova: 0, aprovajuste: 0 };
+  lista.forEach(p => { const s = st(p.id); n[s] = (n[s] || 0) + 1; });
+  n[''] += n.aprovajuste;
+  return n;
+};
+const linkPeca = id => linkCliente() + '#/p/' + id;
+const _msgOrig = mensagemWhats;
+mensagemWhats = function () {
+  const abre = _msgOrig().split('\n')[0];
+  const lista = Object.values(pecas).filter(p => !p.removido && !p.rascunho);
+  const novas = lista.filter(p => !st(p.id)), aj = lista.filter(p => st(p.id) === 'aprovajuste');
+  const linha = p => '• ' + p.titulo + (p.versoes.length > 1 ? ' (versão ' + p.versoes.length + ')' : '') + '\n' + linkPeca(p.id);
+  return abre + '\n' + linkCliente() + '\n\n' +
+    (novas.length ? 'Para avaliar (' + novas.length + '):\n' + novas.map(linha).join('\n') + '\n\n' : '') +
+    (aj.length ? 'Ajustes feitos, para aprovar (' + aj.length + '):\n' + aj.map(linha).join('\n') + '\n\n' : '') +
+    'É só abrir, comentar o que quiser (dá para selecionar um trecho) e marcar Aprovado, Em ajuste ou Não aprovado. Qualquer dúvida, me chama ❤️';
+};
+
+/* estilos do modo adm */
+(function () {
+  const css = '.pill.s-aprovajuste{background:rgba(37,99,235,.10);border-color:#2563EB;color:#2563EB}' +
+    '.adm-panel{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin:0 0 22px}@media(max-width:860px){.adm-panel{grid-template-columns:1fr}}' +
+    '.adm-box{background:var(--card,#fff);border:1px solid var(--line,#e5e5e5);border-radius:14px;padding:18px}' +
+    '.adm-box h2{font-size:17px;margin:0 0 4px}.adm-box .sub{font-size:13px;color:var(--muted);margin:0 0 12px}' +
+    '.adm-grp{margin-top:12px}.adm-grp-h{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}' +
+    '.adm-task{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:9px 12px;margin-bottom:6px;cursor:pointer;color:inherit;font:inherit}' +
+    '.adm-task:hover{border-color:var(--red)}.adm-task span{flex:1;min-width:0}.adm-task b{display:block;font-size:14px}.adm-task small{color:var(--muted);font-size:12px}.adm-task i{font-style:normal;color:var(--red);font-weight:700;font-size:13px;white-space:nowrap}' +
+    '.adm-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line,#e5e5e5);padding:9px 0;font-size:14px}.adm-row b{font-size:20px}' +
+    '.adm-msg{white-space:pre-wrap;font-size:12.5px;background:var(--bg,#f6f6f6);border-radius:10px;padding:10px;margin:12px 0;max-height:180px;overflow:auto}' +
+    '.adm-act{display:flex;flex-wrap:wrap;gap:8px}.adm-ok{color:var(--safe);font-size:14px;padding:8px 0}' +
+    '.adm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:rgba(37,99,235,.06);border:1px dashed #2563EB;border-radius:12px;padding:10px 12px;margin:0 0 16px}' +
+    '.adm-bar .lbl{font-size:12px;font-weight:700;color:#2563EB;letter-spacing:.04em;margin-right:4px}' +
+    '.st-btn[data-s="aprovajuste"].on{background:#2563EB;border-color:#2563EB;color:#fff}.st-btn[data-s=""].on{background:var(--text);color:var(--bg)}';
+  const el = document.createElement('style'); el.textContent = css; document.head.appendChild(el);
+})();
+
+/* Home: Painel da equipe */
+const _homeOrig = renderHome;
+renderHome = function () {
+  _homeOrig();
+  if (!isAdm) return;
+  const todas = Object.values(pecas).filter(p => !p.removido && passaFiltro(p));
+  const aj = todas.filter(p => !p.rascunho && (st(p.id) === 'ajustes' || st(p.id) === 'naoaprova'));
+  const rasc = todas.filter(p => p.rascunho);
+  const novas = todas.filter(p => !p.rascunho && !st(p.id)), apaj = todas.filter(p => !p.rascunho && st(p.id) === 'aprovajuste');
+  const ult = p => { const c = (comentarios[K(p.id)] || []).slice(-1)[0]; return c ? c.texto.slice(0, 80) : ''; };
+  const grupo = (titulo, itens, sub, cta) => itens.length ? '<div class="adm-grp"><div class="adm-grp-h">' + titulo + ' · ' + itens.length + '</div>' +
+    itens.map(p => '<button class="adm-task" onclick="ir(\'/p/' + p.id + '\')"><span><b>' + esc(p.titulo) + '</b><small>' + esc(sub(p)) + '</small></span><i>' + cta + ' →</i></button>').join('') + '</div>' : '';
+  const todo = grupo('Voltou com ajuste do cliente', aj, p => ST_LABEL[st(p.id)] + (ult(p) ? ' · “' + ult(p) + '”' : ''), 'Ajustar') +
+    grupo('Em rascunho, falta liberar', rasc, p => TIPOS[p.tipo].nome + (rotuloData(p) ? ' · ' + rotuloData(p) : ''), 'Revisar');
+  const msg = (novas.length || apaj.length) ? mensagemWhats() : '';
+  const painel = '<div class="adm-panel">' +
+    '<div class="adm-box"><h2>O que fazer agora</h2><p class="sub">Primeiro os ajustes do cliente, depois o que ainda está em rascunho.</p>' +
+      (todo || '<div class="adm-ok">Tudo em dia por aqui ✓</div>') +
+      (rasc.length ? '<div class="adm-act" style="margin-top:12px"><button class="btn line sm" onclick="admLiberarTudo()">Liberar os ' + rasc.length + ' rascunhos para o cliente</button></div>' : '') + '</div>' +
+    '<div class="adm-box"><h2>Esperando o cliente</h2><p class="sub">O que já está com o cliente.</p>' +
+      '<div class="adm-row"><span>Para avaliar</span><b>' + novas.length + '</b></div>' +
+      '<div class="adm-row"><span>Aprovação de ajustes</span><b>' + apaj.length + '</b></div>' +
+      (msg ? '<div class="adm-msg" id="admMsg">' + esc(msg) + '</div>' : '<div class="adm-ok">Nada parado com o cliente ✓</div>') +
+      '<div class="adm-act">' + (msg ? '<button class="btn red sm" onclick="copiar(document.getElementById(\'admMsg\').textContent,\'Mensagem copiada, é só colar no WhatsApp\')">Copiar mensagem</button>' : '') +
+      '<button class="btn line sm" onclick="copiar(linkCliente(),\'Link do cliente copiado\')">Copiar link do cliente</button></div></div></div>';
+  const nota = document.querySelector('#main .adm-note');
+  if (nota) { nota.innerHTML = '<b>Modo adm · só você vê.</b> Painel da equipe com tudo que precisa de você. Rascunhos só aparecem aqui até você liberar.'; nota.insertAdjacentHTML('afterend', painel); }
+  else document.querySelector('#main').insertAdjacentHTML('afterbegin', painel);
+};
+
+/* Peça: barra de ações da V4 */
+const _pecaOrig = renderPeca;
+renderPeca = function (id) {
+  _pecaOrig(id);
+  if (!isAdm) return;
+  const p = pecas[id];
+  const bar = '<div class="adm-bar no-print"><span class="lbl">V4</span>' +
+    (p.rascunho ? '<button class="btn red sm" onclick="admRascunho(\'' + id + '\',false)">Liberar para o cliente</button>' : '<button class="btn line sm" onclick="admRascunho(\'' + id + '\',true)">Voltar para rascunho</button>') +
+    '<button class="btn line sm" onclick="copiar(linkPeca(\'' + id + '\'),\'Link direto da peça copiado\')">Copiar link direto</button>' +
+    '<button class="btn line sm" onclick="admCopiaTexto(\'' + id + '\')">Copiar texto da peça</button>' +
+    '<button class="btn line sm" onclick="admMudaData(\'' + id + '\')">Mudar data</button></div>';
+  const meta = document.querySelector('#main .pc-meta');
+  if (meta) meta.insertAdjacentHTML('afterend', bar);
+};
+
+/* Barra de baixo: no adm, status manuais sem exigir comentário */
+const _decideOrig = renderDecide;
+const ST_ADM = [['aprovado', '✓', 'Aprovado'], ['ajustes', '↻', 'Em ajuste'], ['naoaprova', '✕', 'Não aprovado'], ['aprovajuste', '⟳', 'Aprovação de ajustes'], ['', '○', 'Pendente']];
+renderDecide = function (id) {
+  _decideOrig(id);
+  if (!isAdm) return;
+  const bar = $('#decide'), sp = bar.querySelector('.sp'); if (!sp) return;
+  while (sp.nextSibling) sp.nextSibling.remove();
+  const s = st(id);
+  sp.insertAdjacentHTML('afterend', '<span class="decide-lbl">Marcar como</span>' + ST_ADM.map(b => '<button class="st-btn' + (s === b[0] ? ' on' : '') + '" data-s="' + b[0] + '" onclick="admStatus(\'' + id + '\',\'' + b[0] + '\')"><i>' + b[1] + '</i>' + b[2] + '</button>').join(''));
+};
+
+async function admStatus(id, s) {
+  if (st(id) === s) return;
+  if (await setStatus(id, s)) toast('Status: ' + (ST_LABEL[s] || 'Pendente'));
+}
+async function admSalvaPeca(p, ok) {
+  if (!(await campo(p.id, 'peca', JSON.stringify(p)))) return false;
+  pecas[p.id] = p; toast(ok); rota(); return true;
+}
+function admRascunho(id, r) {
+  if (!r && !confirm('Liberar esta peça para o cliente ver no portal?')) return;
+  const p = clone(pecas[id]); p.rascunho = r;
+  admSalvaPeca(p, r ? 'Voltou para rascunho' : 'Liberada para o cliente');
+}
+async function admLiberarTudo() {
+  const rasc = Object.values(pecas).filter(p => !p.removido && p.rascunho && passaFiltro(p));
+  if (!rasc.length || !confirm('Liberar ' + rasc.length + ' peças em rascunho para o cliente?')) return;
+  let ok = 0;
+  for (const p0 of rasc) { const p = clone(p0); p.rascunho = false; if (await campo(p.id, 'peca', JSON.stringify(p))) { pecas[p.id] = p; ok++; } }
+  toast(ok + ' peças liberadas para o cliente'); rota();
+}
+function admMudaData(id) {
+  const atual = pecas[id].entrega || '';
+  const v = prompt('Nova data de entrega (DD/MM/AAAA). Deixe vazio para tirar a data.', atual ? atual.split('-').reverse().join('/') : '');
+  if (v === null) return;
+  let iso = '';
+  if (v.trim()) { const m = v.trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/); if (!m) { toast('Use o formato DD/MM/AAAA'); return; } iso = m[3] + '-' + m[2].padStart(2, '0') + '-' + m[1].padStart(2, '0'); }
+  const p = clone(pecas[id]); p.entrega = iso;
+  admSalvaPeca(p, iso ? 'Data alterada para ' + fmtD(iso) : 'Data removida');
+}
+function admCopiaTexto(id) {
+  const p = pecas[id], v = p.versoes[ultima(p)];
+  const t = p.titulo + '\n\n' + v.secoes.map(sec => sec.nome.toUpperCase() + '\n' + (sec.opcoes ? sec.opcoes.map((o, i) => 'Opção ' + 'AB'[i] + ': ' + o).join('\n') : (sec.texto || ''))).join('\n\n');
+  copiar(t, 'Texto da peça copiado');
+}
+/* nova versão (ajuste feito) = status "Aprovação de ajustes" + comentário com o que mudou e a data do pedido */
+async function admPosNovaVersao(p) {
+  await setStatus(p.id, 'aprovajuste');
+  const v = p.versoes[ultima(p)], cms = comentarios[K(p.id)] || [];
+  const pedido = cms.filter(c => c.autor !== 'V4' && (c.versao || 1) < p.versoes.length).slice(-1)[0];
+  const txt = 'Ajuste feito' + (v.nota ? ': ' + v.nota : '') + (pedido ? ' (pedido em ' + fmtD(pedido.data) + ')' : '') + '. Pode conferir a versão ' + p.versoes.length + '?';
+  const c = { versao: p.versoes.length, motivo: '', trecho: '', texto: txt, autor: 'V4', data: new Date().toISOString() };
+  if (await sbPost('post_comments', { client_slug: SLUG, post_key: K(p.id), author: 'V4', comment_text: montarComentario(c) })) (comentarios[K(p.id)] = comentarios[K(p.id)] || []).push(c);
+}
+
+carregar();
+</script>
+</body>
+</html>

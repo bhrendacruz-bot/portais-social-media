@@ -1,0 +1,510 @@
+[['2026-11-04-bc', 'Estático', 'Doce de leite, pistache ou avelã: qual é o seu?'], ['2026-11-05-tr', 'Estático', 'Seja revendedor Tropical: 3 motivos para ter na su'], ['2026-11-05-ap', 'Estático', 'Enquete: qual cor abre o rolê?'], ['2026-11-06-bc', 'Carrossel', 'Sexta de receber em casa: a mesa posta com Bem Cas'], ['2026-11-06-bem-casado', 'Carrossel', 'A lenda do Apito: o Guardião e as seis cores.'], ['2026-11-10-tr', 'Carrossel', 'Como revender Tropical: do primeiro contato à entr'], ['2026-11-12-tr', 'Estático', 'Onde tem Tropical: Adega do Fúlvio e Distribuidora'], ['2026-11-12-bc', 'Estático', 'Gelado é outro nível.'], ['2026-11-13-ap', 'Estático', 'Marca a turma: cada um é uma cor.'], ['2026-11-15-story', 'Story', 'Feriadão: qual Tropical vai pro gelo?'], ['2026-11-16-tr', 'Estático', 'Quer Tropical na sua adega? Fale com a gente.'], ['2026-11-17-ap', 'Carrossel', '3 copões com Apito para o feriadão.'], ['2026-11-18-bc', 'Carrossel', 'Onde encontrar Bem Casado perto de você.'], ['2026-11-18-tr', 'Carrossel', 'Black do lojista: condição especial por caixa e po'], ['2026-11-19-tr', 'Carrossel', 'Feriadão de sexta: o checklist da adega para não f'], ['2026-11-20-bc', 'Estático', 'Feriado é dia de pausa cremosa.'], ['2026-11-20-story', 'Story', 'Dia da Consciência Negra.'], ['2026-11-23-ap', 'Estático', 'Monte seu copão: escolha a cor, o gelo e a mistura'], ['2026-11-23-tr', 'Carrossel', 'Black Friday Tropical.'], ['2026-11-24-bc', 'Carrossel', 'Black da Resenha: o Kit Resenha com Bem Casado e A'], ['2026-11-25-tr', 'Estático', 'Estoque de fim de ano: adega que tem Tropical vend'], ['2026-11-26-ap', 'Carrossel', 'Black da Resenha: o kit da turma.'], ['2026-11-26-bc', 'Estático', 'Complete: a sobremesa de Natal perfeita tem ___.'], ['2026-11-26-tr', 'Carrossel', 'Kits de fim de ano para revender: o mix que vende '], ['2026-11-27-bc', 'Carrossel', 'Quem provou: o que vocês disseram sobre o Bem Casa'], ['2026-11-27-story', 'Story', 'Black Friday Tropical: é hoje.'], ['2026-11-30-ap', 'Estático', 'Onde o Apito toca em dezembro: a agenda dos DJs.'], ['2026-11-10-tr-b', 'Carrossel', 'O mix Tropical que gira na prateleira.']]
+
+######## pp-2026-11-04-tr 2026-11-04 Reel Tropical | Bastidor na adega parceira: do caminhão à prateleira.
+[OBJ] Frente: Conexão · Linha: Adegas parceiras · Mostrar gente real numa adega parceira recebendo e organizando os produtos Tropical. Vídeo gravado pela Joyce.
+[DIR] Produção: roteiro para o parceiro gravar (adega, bar ou creator), no jeito dele. Celular na vertical (9:16), luz do próprio lugar, takes curtos de 3 a 6 segundos e som ambiente limpo. Mandar os vídeos brutos para a V4, que edita e coloca os textos.
+
+Local de gravação: adega parceira (sugestão: Adega Fontes), na porta e na prateleira.
+Quem aparece: a Joyce gravando; o dono da adega e a equipe dele (com autorização).
+Duração: 20 a 25s
+Ordem de captação: chegada das caixas, abertura, prateleira sendo arrumada e prateleira pronta.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Caixas da Tropical chegando na porta da adega.
+Cena 2: Dono da adega abrindo uma caixa e tirando as garrafas.
+Cena 3: Mãos organizando Bem Casado e Apito na prateleira.
+Cena 4: Plano aberto da prateleira pronta.
+Cena 5: Dono da adega com uma garrafa na mão, falando para a câmera.
+
+Cuidados: só adultos com aparência acima de 25 anos; nada de "brisa", "viagem", efeito, coragem ou sedução; sem virar copo, sem quantidade, sem desafio de beber; "Beba com moderação" na tela. Marcar a adega em collab.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Do caminhão…
+
+Cena 2
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: …pro balcão…
+
+Cena 3
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: …pra prateleira.
+
+Cena 4
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Prateleira pronta para o fim de semana.
+
+Cena 5
+Fala: "Aqui na [nome da adega] tem Tropical. E o pessoal já chega pedindo Bem Casado e Apito."
+Texto na tela: Quer a sua assim? Fale com a Tropical.
+
+LEGENDA
+Do caminhão à prateleira, com quem vende de verdade. 🚚
+
+Fomos na [nome da adega] ver como o mix Tropical chega e é organizado para o fim de semana.
+
+Quer a sua prateleira assim? Fale com o comercial pelo link na bio.
+
+#TropicalMagic #RevendaDeBebidas #Adega #Distribuidora #BebidasParaRevenda
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-05-bc 2026-11-05 Reel Bem Casado | Buxo TV: o primeiro gole do Bem Casado gelado.
+[OBJ] Frente: Conexão · Linha: Creators e famosos · Primeiro roteiro semanal da Buxo TV com os 4 momentos, sem "eu indico" parado (alinhar com a Buxo antes, combinado em 28/10).
+[DIR] Produção: roteiro para o influenciador gravar, no jeito dele de falar. Celular na vertical (9:16), luz natural, takes curtos e reação de verdade. Pode adaptar as falas, desde que mantenha a mensagem e o produto em destaque. A edição pode ser dele ou da V4.
+
+Local de gravação: ambiente da Buxo TV (casa ou estúdio), com freezer ou balde de gelo.
+Quem aparece: o creator da Buxo TV.
+Duração: 20 a 30s
+Ordem de captação: os 4 momentos: tirar do gelo, servir, primeiro gole e convite.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Creator tirando a garrafa do freezer, olhando para a câmera.
+Cena 2: Servindo no copo com gelo, close na textura.
+Cena 3: Primeiro gole e a reação real.
+Cena 4: Creator chamando a câmera.
+
+Cuidados: só adultos com aparência acima de 25 anos; nada de "brisa", "viagem", efeito, coragem ou sedução; sem virar copo, sem quantidade, sem desafio de beber; "Beba com moderação" na tela. #publi na legenda; o creator pode falar do jeito dele, mantendo os 4 momentos.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: "Olha o que chegou aqui na Buxo TV: Bem Casado, direto do freezer."
+Texto na tela: Buxo TV + Bem Casado
+
+Cena 2
+Fala: "Olha essa textura… parece sobremesa."
+Texto na tela: Cremoso demais
+
+Cena 3
+Fala: "Gente… é doce de leite gelado. Que isso."
+
+Cena 4
+Fala: "Prova e me conta. Tem nas adegas parceiras, procura aí perto de você."
+Texto na tela: Beba com moderação
+
+LEGENDA
+O primeiro gole do Bem Casado gelado, pela Buxo TV. 🍶
+
+[texto do creator]
+
+Já provou? Conta aqui o seu sabor favorito. 👇
+
+#BemCasado #LicorCremoso #LicorDaVaquinha #TropicalMagic #PausaCremosa
+#publi
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-09-tr 2026-11-09 Reel Tropical | Por dentro da fábrica: 200 paletes de Apito já foram para as adegas.
+[OBJ] Frente: Comercial · Linha: Prova e datas do varejo · Usar a gravação na fábrica de Nova Odessa (marcada no ROPRE de 28/10) para provar volume e capacidade de entrega.
+[DIR] Produção: roteiro para a equipe do cliente gravar no dia a dia, com o celular na vertical (9:16), luz do ambiente acesa e takes curtos de 3 a 6 segundos. Gravar 2 ou 3 vezes cada cena e mandar tudo bruto: a edição fica com a V4.
+
+Local de gravação: fábrica da Tropical em Nova Odessa: linha de envase, área de paletes e doca.
+Quem aparece: equipe da fábrica (rosto só com autorização).
+Duração: 25 a 30s
+Ordem de captação: linha de envase funcionando primeiro; depois paletes, empilhadeira e a equipe reunida.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Porta da fábrica abrindo, plano aberto.
+Cena 2: Linha de envase enchendo garrafas de Apito em sequência.
+Cena 3: Paletes de Apito empilhados, câmera subindo devagar.
+Cena 4: Empilhadeira levando um palete para o caminhão.
+Cena 5: Equipe da fábrica em frente aos paletes.
+
+Cuidados: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte. confirmar com o Márcio o número de paletes antes de publicar.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Por dentro da fábrica Tropical.
+
+Cena 2
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Envase próprio, em Nova Odessa.
+
+Cena 3
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: 200 paletes de Apito já foram para as adegas.
+
+Cena 4
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: E o próximo pode ser o seu.
+
+Cena 5
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Quer Tropical na sua adega? Fale com o comercial.
+
+LEGENDA
+Por dentro da fábrica Tropical, em Nova Odessa. 🏭
+
+Envase próprio, equipe própria e 200 paletes de Apito da Floresta que já saíram para as adegas.
+
+O próximo palete pode ir para a sua. Fale com o comercial pelo link na bio.
+
+#TropicalMagic #RevendaDeBebidas #Adega #Distribuidora #BebidasParaRevenda
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-03-ap 2026-11-10 Reel Apito da Floresta | Qual cor do Apito é você?
+[OBJ] Frente: Conexão · Linha: Rolê e jogos · Levar o público para o quiz "Qual cor de Apito é você?" (link do quiz "Qual cor de Apito é você?" no link da bio).
+[DIR] Produção: humano + IA: fotos reais das seis garrafas animadas, com mãos reais girando as garrafas numa mesa de rolê.
+
+Visual geral: o duende Guardião (arte original do André, nunca redesenhada), a floresta, as seis cores e gente real no rolê. Tom divertido, de turma, com gíria leve.
+
+Cena 1: O Guardião sopra o apito e a tela acende.
+Cena 2: Seis garrafas passando rápido, uma por cor, com um traço de personalidade.
+Cena 3: Roleta das cores girando.
+Cena 4: A roleta para e aparece "faça o quiz".
+
+Regras: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte. arte de IA só com mãos, copos e bancadas reais por cima, para não ter cara de IA. Traços de personalidade iguais aos do quiz.
+[LEG] TEXTOS DO VÍDEO
+Cena 1: Qual cor do Apito é você?
+Cena 2: Watermelon: o animado. Frutas Vermelhas: o romântico. Frutas Tropicais: o do rolê. Frutas Cítricas: o sincero. Green Apple: o diferentão. Tradicional: o raiz.
+Cena 3: Ainda não sabe?
+Cena 4: Faz o quiz no link da bio e conta aqui.
+
+LEGENDA
+Qual cor do Apito é você? 🌈
+
+Faz o quiz no link da bio e volta aqui para contar o resultado. Vale marcar a turma inteira. 👇
+
+#ApitoDaFloresta #OuviOApito #QualCorÉVocê #ApitouBrindou #TropicalMagic
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-11-tr 2026-11-11 Reel Tropical | Envase na fábrica Tropical: a sua marca de bebida, feita em Nova Odessa.
+[OBJ] Frente: Comercial · Linha: Portfólio e mix · Abrir a campanha de envase para terceiros (pedido do Márcio no ROPRE de 28/10), usando as imagens da gravação na fábrica.
+[DIR] Produção: roteiro para a equipe do cliente gravar no dia a dia, com o celular na vertical (9:16), luz do ambiente acesa e takes curtos de 3 a 6 segundos. Gravar 2 ou 3 vezes cada cena e mandar tudo bruto: a edição fica com a V4.
+
+Local de gravação: fábrica da Tropical em Nova Odessa, na mesma diária do vídeo de 09/11.
+Quem aparece: equipe de envase e qualidade.
+Duração: 25 a 30s
+Ordem de captação: linha de envase, enchimento e tampas, conferência e paletes.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Garrafas vazias entrando na linha de envase.
+Cena 2: Close do enchimento e do fechamento das tampas.
+Cena 3: Rótulo genérico "SUA MARCA" aparecendo na garrafa (animação).
+Cena 4: Equipe conferindo as garrafas.
+Cena 5: Paletes prontos e o contato do comercial.
+
+Cuidados: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte. confirmar com o Márcio os tipos de bebida e os volumes mínimos de envase.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Tem uma receita de bebida e quer uma marca própria?
+
+Cena 2
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: A Tropical envasa para você.
+
+Cena 3
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Na nossa fábrica, em Nova Odessa.
+
+Cena 4
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Com equipe própria e controle de qualidade.
+
+Cena 5
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Fale com o comercial e conheça o envase Tropical.
+
+LEGENDA
+Tem uma bebida e quer lançar a sua marca? A Tropical envasa para você. 🏭
+
+Fábrica própria em Nova Odessa, linha de envase e equipe que já coloca Bem Casado e Apito nas adegas do país.
+
+Fale com o comercial pelo link na bio.
+
+#TropicalMagic #RevendaDeBebidas #Adega #Distribuidora #BebidasParaRevenda
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-12-ap 2026-11-12 Reel Apito da Floresta | Você ouviu o apito? O mistério das seis portas.
+[OBJ] Frente: Conexão · Linha: A lenda da floresta · Continuar o mistério que mais funcionou ("Seis portas", 106 mil visualizações), sem numerar como capítulo (o capítulo 2 sai em 02/12).
+[DIR] Produção: vídeo de storytelling feito pelo André, no mesmo estilo dos vídeos do Apito.
+
+Visual geral: o duende Guardião (arte original do André, nunca redesenhada), a floresta, as seis cores e gente real no rolê. Tom divertido, de turma, com gíria leve.
+
+Cena 1: Floresta escura, som de apito ao longe.
+Cena 2: Seis portas iluminadas aparecendo entre as árvores.
+Cena 3: Uma porta abre e sai luz colorida.
+Cena 4: O Guardião aparece na frente das portas.
+Cena 5: Tela escura com a pergunta.
+
+Regras: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte.
+[LEG] TEXTOS DO VÍDEO
+Cena 1: Você ouviu?
+Cena 2: Dizem que existem seis portas na floresta.
+Cena 3: Cada uma abre para uma cor.
+Cena 4: Só o Guardião sabe a ordem.
+Cena 5: Qual porta você abriria primeiro?
+
+LEGENDA
+Você ouviu o apito? 🌲
+
+Dizem que existem seis portas na floresta, e cada uma abre para uma cor. Só o Guardião sabe a ordem.
+
+Qual porta você abriria primeiro? Comenta. 👇
+
+#ApitoDaFloresta #OuviOApito #QualCorÉVocê #ApitouBrindou #TropicalMagic
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-13-bc 2026-11-13 Reel Bem Casado | A Vaquinha conta: de onde vem o licor cremoso.
+[OBJ] Frente: Conexão · Linha: Ritual e textura · Primeiro vídeo da série da Vaquinha, no estilo dos vídeos do Apito (decidido no ROPRE de 28/10, feito pelo André).
+[DIR] Produção: feito pelo André com IA, a partir da foto da vaquinha já fotografada, no estilo storytelling dos vídeos do Apito.
+
+Visual geral: a Vaquinha como personagem, num pasto ao entardecer que vira uma cozinha aconchegante, luz quente. No fim, garrafa real e mãos reais servindo.
+
+Cena 1: A Vaquinha olhando para a câmera no pasto, ao entardecer.
+Cena 2: Ela entrando numa cozinha antiga, panela de doce de leite no fogão.
+Cena 3: O doce de leite virando licor cremoso e caindo numa garrafa (animação).
+Cena 4: Corte para mãos reais servindo Bem Casado gelado no copo.
+Cena 5: A Vaquinha piscando ao lado da garrafa.
+
+Regras: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte. personagem lúdico, mas o post fala com adultos: sem linguagem infantil e sem estética de desenho para criança.
+[LEG] TEXTOS DO VÍDEO
+Cena 1: Dizem que tudo começou com uma vaquinha…
+Cena 2: …que sabia fazer o doce de leite mais cremoso da região.
+Cena 3: Um dia, ela resolveu guardar esse doce numa garrafa.
+Cena 4: E assim nasceu o Bem Casado.
+Cena 5: O licor cremoso da Vaquinha. Prova e me conta.
+
+LEGENDA
+Dizem que tudo começou com uma vaquinha… 🐄
+
+E que o doce de leite dela era tão cremoso que virou licor. Assim nasceu o Bem Casado.
+
+Quer o próximo capítulo da Vaquinha? Comenta 🐄 aqui.
+
+#BemCasado #LicorCremoso #LicorDaVaquinha #TropicalMagic #PausaCremosa
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-16-ap 2026-11-16 Reel Apito da Floresta | Jogo: adivinha a cor pelo sabor.
+[OBJ] Frente: Conexão · Linha: Rolê e jogos · Brincadeira da turma, de olhos vendados.
+[DIR] Produção: roteiro para o cliente gravar. Celular na vertical (9:16), lugar bem iluminado (de frente para a janela ou com a luz do ambiente acesa), áudio perto da boca (fone com microfone já resolve) e cada cena em um take curto, de 3 a 6 segundos. Gravar 2 ou 3 vezes cada cena e mandar tudo bruto: a edição fica com a V4.
+
+Local de gravação: mesa de rolê em casa ou num espaço da Tropical, com luz colorida.
+Quem aparece: turma de 4 a 5 adultos (aparência acima de 25 anos).
+Duração: 20 a 30s
+Ordem de captação: gravar 2 ou 3 rodadas e a V4 escolhe a melhor.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Turma em volta da mesa, um de olhos vendados.
+Cena 2: Copinho de Apito na mão de quem está vendado.
+Cena 3: Prova e o palpite.
+Cena 4: Turma revela a garrafa e reage.
+Cena 5: Próximo da turma colocando a venda.
+
+Cuidados: só adultos com aparência acima de 25 anos; nada de "brisa", "viagem", efeito, coragem ou sedução; sem virar copo, sem quantidade, sem desafio de beber; "Beba com moderação" na tela. Copinhos pequenos.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: "Valendo! Adivinha a cor pelo sabor."
+Texto na tela: Adivinha a cor pelo sabor
+
+Cena 2
+Fala: Turma: "Prova aí!"
+
+Cena 3
+Fala: "Hmm… é Frutas Vermelhas!"
+
+Cena 4
+Fala: Turma: "Erroooou! É Watermelon!"
+
+Cena 5
+Fala: "Agora é você. Comenta qual você acertaria."
+Texto na tela: Beba com moderação
+
+LEGENDA
+Adivinha a cor pelo sabor, versão turma. 🙈🌈
+
+Você acertaria de olhos fechados? Comenta e marca quem perderia feio.
+
+#ApitoDaFloresta #OuviOApito #QualCorÉVocê #ApitouBrindou #TropicalMagic
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-17-bc 2026-11-17 Reel Bem Casado | Adivinha o sabor, com famoso.
+[OBJ] Frente: Conexão · Linha: Creators e famosos · Famoso do guia da Angélica no formato "Adivinha o sabor", com os 4 momentos (fim do "eu indico" parado).
+[DIR] Produção: roteiro para o influenciador gravar, no jeito dele de falar. Celular na vertical (9:16), luz natural, takes curtos e reação de verdade. Pode adaptar as falas, desde que mantenha a mensagem e o produto em destaque. A edição pode ser dele ou da V4.
+
+Local de gravação: casa ou camarim do famoso (via Angélica).
+Quem aparece: o famoso (sugestão do Márcio: Dudu Nobre, a confirmar).
+Duração: 25 a 30s
+Ordem de captação: venda, três provas, revelação e convite.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Famoso com a venda nos olhos e três copinhos na mesa.
+Cena 2: Primeiro gole e o palpite.
+Cena 3: Segundo e terceiro goles, reações.
+Cena 4: Venda saindo e garrafa revelada.
+Cena 5: Famoso chamando o público.
+
+Cuidados: só adultos com aparência acima de 25 anos; nada de "brisa", "viagem", efeito, coragem ou sedução; sem virar copo, sem quantidade, sem desafio de beber; "Beba com moderação" na tela. #publi; copinhos pequenos; seguir o guia dos 8 roteiros enviado à Angélica.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: "Adivinha o sabor: Bem Casado edition. Valendo!"
+Texto na tela: Adivinha o sabor
+
+Cena 2
+Fala: "Esse aqui… é doce de leite."
+
+Cena 3
+Fala: "Esse é pistache, certeza. E esse… avelã?"
+
+Cena 4
+Fala: "Acertei? Olha só!"
+
+Cena 5
+Fala: "Qual você acertaria de primeira? Comenta aí."
+Texto na tela: Beba com moderação
+
+LEGENDA
+Adivinha o sabor, Bem Casado edition. 🙈
+
+[nome] provou de olhos vendados. Acertou?
+
+Qual sabor você acertaria de primeira? 👇
+
+#BemCasado #LicorCremoso #LicorDaVaquinha #TropicalMagic #PausaCremosa
+#publi
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-19-bc 2026-11-19 Reel Bem Casado | Feriadão em casa: a sobremesa de 10 segundos.
+[OBJ] Frente: Conexão · Linha: Momentos à mesa · Sobremesa rápida para o feriado de 20/11: sorvete com Bem Casado por cima.
+[DIR] Produção: roteiro para o cliente gravar. Celular na vertical (9:16), lugar bem iluminado (de frente para a janela ou com a luz do ambiente acesa), áudio perto da boca (fone com microfone já resolve) e cada cena em um take curto, de 3 a 6 segundos. Gravar 2 ou 3 vezes cada cena e mandar tudo bruto: a edição fica com a V4.
+
+Local de gravação: bancada de cozinha, vista de cima, luz natural.
+Quem aparece: só mãos.
+Duração: 10 a 15s
+Ordem de captação: seguir a ordem das cenas; gravar todas no mesmo dia para manter a luz e a roupa iguais.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: Taça com bolas de sorvete de creme.
+Cena 2: Bem Casado gelado caindo por cima, em câmera lenta.
+Cena 3: Colher pegando a primeira colherada.
+Cena 4: Taça pronta com a garrafa ao lado.
+
+Cuidados: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Sobremesa de feriadão em 10 segundos.
+
+Cena 2
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Sorvete + Bem Casado.
+
+Cena 3
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Só isso.
+
+Cena 4
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: Salva para o feriado.
+
+LEGENDA
+Feriadão pede sobremesa, e essa fica pronta em 10 segundos. 🍨
+
+Sorvete de creme com Bem Casado gelado por cima. Só isso.
+
+Salva para o feriado e marca quem vai dividir com você.
+
+#BemCasado #LicorCremoso #LicorDaVaquinha #TropicalMagic #PausaCremosa
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-24-tr 2026-11-24 Reel Tropical | Montagem do copão no balcão da adega parceira.
+[OBJ] Frente: Conexão · Linha: Adegas parceiras · Bastidor de balcão gravado pela Joyce: o adegueiro montando o copão de Apito, que vende junto.
+[DIR] Produção: roteiro para o parceiro gravar (adega, bar ou creator), no jeito dele. Celular na vertical (9:16), luz do próprio lugar, takes curtos de 3 a 6 segundos e som ambiente limpo. Mandar os vídeos brutos para a V4, que edita e coloca os textos.
+
+Local de gravação: balcão de uma adega parceira, à noite.
+Quem aparece: a Joyce gravando em POV; o atendente da adega (mãos) e um cliente adulto.
+Duração: 15 a 20s
+Ordem de captação: POV de quem pede, montagem do copão e entrega.
+
+DIRECIONAMENTO DAS CENAS
+Cena 1: POV: chegando ao balcão.
+Cena 2: Atendente enchendo o copo de gelo.
+Cena 3: Apito caindo no copo.
+Cena 4: Energético completando e o canudo.
+Cena 5: Copão entregue na mão do cliente.
+
+Cuidados: só adultos com aparência acima de 25 anos; nada de "brisa", "viagem", efeito, coragem ou sedução; sem virar copo, sem quantidade, sem desafio de beber; "Beba com moderação" na tela. Marcar a adega em collab.
+[LEG] FALAS E TEXTOS NA TELA
+Cena 1
+Fala: "Me vê um copão, por favor."
+Texto na tela: POV: você pediu um copão na [nome da adega]
+
+Cena 2
+Fala: Atendente: "Qual cor?"
+Texto na tela: Gelo até a boca…
+
+Cena 3
+Fala: "Frutas Tropicais!"
+Texto na tela: …Apito na cor que você escolheu…
+
+Cena 4
+Fala: sem fala (só imagem e som ambiente).
+Texto na tela: …e o resto é com a casa.
+
+Cena 5
+Fala: Atendente: "Tá aqui, bom rolê!"
+Texto na tela: Beba com moderação
+
+LEGENDA
+POV: você pediu um copão na [nome da adega]. 🧊
+
+Gelo, Apito na cor que você escolheu e o toque da casa. É o tipo de pedido que faz a adega vender mais de uma garrafa por noite.
+
+Quer Apito no seu balcão? Fale com o comercial pelo link na bio.
+
+#TropicalMagic #RevendaDeBebidas #Adega #Distribuidora #BebidasParaRevenda
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-27-ap 2026-11-27 Reel Apito da Floresta | A floresta acende na sexta.
+[OBJ] Frente: Conexão · Linha: A lenda da floresta · Vídeo de marca para a sexta da Black, com o Guardião e o brinde.
+[DIR] Produção: vídeo de storytelling feito pelo André, terminando com mãos reais brindando.
+
+Visual geral: o duende Guardião (arte original do André, nunca redesenhada), a floresta, as seis cores e gente real no rolê. Tom divertido, de turma, com gíria leve.
+
+Cena 1: Floresta apagada, sexta à noite.
+Cena 2: O Guardião sopra o apito.
+Cena 3: A floresta acende nas seis cores.
+Cena 4: Corte para copos reais brindando (adultos 25+).
+
+Regras: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte.
+[LEG] TEXTOS DO VÍDEO
+Cena 1: Sexta à noite. A floresta estava apagada.
+Cena 2: Até alguém soprar o apito.
+Cena 3: Seis cores. Uma turma.
+Cena 4: Apitou, brindou.
+
+LEGENDA
+Sexta à noite a floresta acende. 🌲✨
+
+Qual cor vai no seu brinde hoje? Comenta. 👇
+
+#ApitoDaFloresta #OuviOApito #QualCorÉVocê #ApitouBrindou #TropicalMagic
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
+
+######## pp-2026-11-30-tr 2026-11-30 Reel Tropical | Fim de ano chegando: Lilith, Annubis e Néctar Dourado na prateleira.
+[OBJ] Frente: Comercial · Linha: Portfólio e mix · Ponte da Black para o fim de ano (deck ROPRE): os licores de dezembro.
+[DIR] Produção: humano + IA: fotos reais das garrafas animadas, com mãos reais servindo em cenas gravadas na mesa.
+
+Visual geral: luz quente de fim de ano, mesa posta, garrafas reais em destaque, pouco texto.
+
+Cena 1: Garrafa de Lilith girando devagar, luz dourada.
+Cena 2: Annubis sendo servido em taça pequena.
+Cena 3: Néctar Dourado com reflexo dourado na luz.
+Cena 4: As três garrafas juntas numa prateleira de adega.
+Cena 5: Contato do comercial.
+
+Regras: só adultos com aparência acima de 25 anos, sem referência a adolescente, escola ou balada teen; nada de "brisa", "viagem", efeito, coragem ou sedução; "Beba com moderação" na tela ou na arte. arte de IA só com mãos, copos e bancadas reais por cima, para não ter cara de IA.
+[LEG] TEXTOS DO VÍDEO
+Cena 1: Lilith.
+Cena 2: Annubis.
+Cena 3: Néctar Dourado.
+Cena 4: Os licores do fim de ano, prontos para a sua prateleira.
+Cena 5: Peça antes das festas.
+
+LEGENDA
+Os licores do fim de ano já estão prontos para a sua prateleira. ✨
+
+Lilith, Annubis e Néctar Dourado: os que mais saem em dezembro.
+
+Peça antes das festas pelo link na bio.
+
+#TropicalMagic #RevendaDeBebidas #Adega #Distribuidora #BebidasParaRevenda
+Beba com moderação. Venda e consumo proibidos para menores de 18 anos.
