@@ -18,4 +18,4 @@ Cada pasta é um site publicado na Vercel (`<pasta>.vercel.app`).
 
 Dentro da pasta do portal: `vercel deploy --prod --yes`. Antes, confira se o endereço `<pasta>.vercel.app` pertence ao projeto de mesmo nome.
 
-⚠️ Repositório privado: o código tem os tokens adm de cada cliente.
+⚠️ Repositório público: não coloque senhas, chaves privadas nem dados pessoais de clientes aqui.
